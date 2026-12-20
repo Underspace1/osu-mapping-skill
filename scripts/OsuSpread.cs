@@ -91,6 +91,9 @@ namespace OsuMapping
                     plan["reference"] = pick.Key ?? cands.Last().Key;
                 }
                 if (J.Get(t, "style") != null) plan["style"] = t["style"];
+                // Atelier V3: preserve the target song, vary gestures per difficulty.
+                foreach (var key in new[] { "sections", "patterning", "seed" })
+                    if (J.Get(t, key) != null) plan[key] = J.Get(t, key);
                 // difficulte : table < plan global < cible
                 var diff = new Dictionary<string, object> { { "AR", Math.Round(st[1], 1) }, { "OD", Math.Round(st[2], 1) }, { "HP", Math.Round(st[3], 1) }, { "CS", Math.Round(st[4], 1) }, { "SM", Math.Round(st[5], 2) } };
                 bool styleGivesDiff = J.Get(plan, "style") != null && J.B(spec, "useStyleDifficulty", false);
@@ -197,7 +200,7 @@ namespace OsuMapping
                 written.Add(final);
                 if (refForOsz == null && J.Get(plan, "reference") != null) refForOsz = J.S(plan, "reference", null);
                 string a1; if (bmf.General.TryGetValue("AudioFilename", out a1) && !audioFiles.Contains(a1)) audioFiles.Add(a1);
-                var chk = OsuParser.Parse(final); var sr = StarCalc.Compute(chk); var stt = Analyzer.Analyze(chk, null);
+                var chk = OsuParser.Parse(final); log.AppendLine(Review.Check(chk).Summary()); var sr = StarCalc.Compute(chk); var stt = Analyzer.Analyze(chk, null);
                 log.AppendLine(string.Format(ci, "[{0}] cible {1:0.00}* -> {2:0.00}* (ref {12}, rythme {13}, espacement x{3:0.00}) | AR{4} OD{5} CS{6} | {7} objets, {8:0.0} obj/s | jumps {9:0} px | streams max {10}{11}",
                     name, target, sr.Stars, best, chk.AR, chk.OD, chk.CS, chk.Objects.Count, stt.Nps, double.IsNaN(stt.JumpDistR) ? 0 : stt.JumpDistR * chk.Radius, stt.LongestStream, note, Path.GetFileNameWithoutExtension(J.S(plan, "reference", "")).Split('[').Last().TrimEnd(']'), usedFilter));
             }

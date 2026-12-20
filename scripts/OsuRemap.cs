@@ -302,7 +302,7 @@ namespace OsuMapping
                 var bmOut = OsuParser.ParseLines(best.Lines, null);
                 string file = Path.Combine(dir, Sanitize(bmOut.Meta("Artist") + " - " + bmOut.Meta("Title") + " (" + creator + ") [" + name + "].osu"));
                 File.WriteAllLines(file, best.Lines, new UTF8Encoding(false));
-                written.Add(file);
+                written.Add(file); log.AppendLine(Review.Check(bmOut).Summary());
                 if (!srcDirs.Contains(Path.GetDirectoryName(source))) srcDirs.Add(Path.GetDirectoryName(source));
                 string a; if (audio == null && bmOut.General.TryGetValue("AudioFilename", out a)) audio = a;
                 string note = Math.Abs(best.Stars - target) > 0.25 ? (best.Stars < target ? "  (plafond : la diff source ne monte pas plus haut sans casser son placement)" : "  (plancher)") : "";
