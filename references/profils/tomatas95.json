@@ -1,0 +1,32 @@
+{
+  "label": "tomatas95",
+  "maps": 99,
+  "stars": { "median": 4.26, "min": 1.24, "max": 7.23 },
+  "bpm": 184,
+  "difficulty": { "HP": 4.5, "CS": 3.6, "OD": 7.8, "AR": 8.5, "SM": 1.6 },
+  "defaults": {
+    "jumpSpacing": 168,
+    "jumpShape": "sharp,triangle,square,sharp,triangle,sharp,triangle,sharp,triangle,sharp",
+    "shapeEvery": 4,
+    "accent": 1.35,
+    "jitter": 0.12,
+    "streamSpacing": 29,
+    "burstSpacing": 25,
+    "streamShape": "curved,linear,curved,linear,curved,curved,curved,curved,curved,curved",
+    "sliderShape": "curve,curve,curve,curve,curve,curve,line,line,line",
+    "sv": 0.96,
+    "nc": "half",
+    "refSliders": "keep"
+  },
+  "measures": {
+    "objetsParSeconde": 3.02, "partSliders": 0.52, "partKickSliders": 0.04, "comboMoyen": 3.0,
+    "jumpPx_p25_p75_p90": [118, 202, 245],
+    "angles_aller-retour_triangle_carre_large_lineaire": [0.53, 0.37, 0.06, 0.03, 0.00], "rotationMemeSens": 0.65,
+    "streamLongueur_p50_p90": [3, 5], "plusLongStreamMedian": 3,
+    "rythme": "1/2 79%, 1/4 11%, 1/1 8%, >2 1%, 2/1 1%",
+    "cellules": "s--. s--- x.x. ---. -.s- -.x. ---- x.s- x... -...",
+    "mesuresTypes": ["s--.|s--.|s--.|s--.", "s---|-.x.|s--.|s--.", "s---|-.x.|s---|-.s-", "s---|-.s-|-.s-|-.s-", "s---|-.x.|s---|-.x.", "s---|-.s-|---.|s--.", "x.x.|x.x.|x.x.|x.x.", "s---|----|----|---."],
+    "styles": "jump 63, slider/flow 23, standard 7, hybride 5, tech 1"
+  },
+  "sources": ["Asakura Kirika (CV: Akabane Kyouko) - Hallelujah! [Hard] (3.62*)", "Asakura Kirika (CV: Akabane Kyouko) - Hallelujah! [I'm created to be your wife and...S-Senpai, don't make me say more!] (4.76*)", "Asakura Kirika (CV: Akabane Kyouko) - Hallelujah! [Insane] (4.53*)", "Asakura Kirika (CV: Akabane Kyouko) - Hallelujah! [Light Insane] (4.27*)", "Asakura Kirika (CV: Akabane Kyouko) - Hallelujah! [Normal] (2.34*)", "Asakura Kirika (CV: Akabane Kyouko) - Hallelujah! [You, who are like a God, I'll be there for you every step of the way~] (5.24*)", "Asakura Kirika (CV: Akabane Kyouko) - new world [Hard] (3.20*)", "Asakura Kirika (CV: Akabane Kyouko) - new world [Insane] (3.68*)", "Asakura Kirika (CV: Akabane Kyouko) - new world [Light Insane] (3.50*)", "Asakura Kirika (CV: Akabane Kyouko) - new world [Normal] (2.01*)", "Asakura Kirika (CV: Akabane Kyouko) - new world [Our time together, towards a blissful tomorrow~] (3.88*)", "Asakura Kirika (CV: Akabane Kyouko) - new world [Senpai, I want to be closer to you with all my heart~] (3.85*)", "Faylan - Path to glory (Game Ver.) [Black Lotus] (5.65*)", "Faylan - Path to glory (Game Ver.) [Expert] (5.41*)", "Faylan - Path to glory (Game Ver.) [Extra] (5.51*)", "Faylan - Path to glory (Game Ver.) [Hard] (3.67*)", "Faylan - Path to glory (Game Ver.) [Insane] (4.52*)", "Faylan - Path to glory (Game Ver.) [Light Insane] (4.27*)", "Faylan - Path to glory (Game Ver.) [No. 999] (5.88*)", "Faylan - Path to glory (Game Ver.) [Normal] (2.57*)", "Faylan - Path to glory (Game Ver.) [Scarlet Vision] (6.13*)", "Harada Hitomi - RUN. EVE. RUN. [Hard] (3.14*)", "Harada Hitomi - RUN. EVE. RUN. [Insane] (3.62*)", "Harada Hitomi - RUN. EVE. RUN. [Light Insane] (3.55*)", "Harada Hitomi - RUN. EVE. RUN. [Normal] (2.06*)", "Harada Hitomi - RUN. EVE. RUN. [One Desire] (3.80*)", "Harada Hitomi - RUN. EVE. RUN. [One Dream] (3.76*)", "Harada Hitomi - RUN. EVE. RUN. [One Wish] (3.82*)", "Marie - Clover Heart's -New days recording- (Game Ver.) [Easy] (1.72*)", "Marie - Clover Heart's -New days recording- (Game Ver.) [Four-leaf Clover Promise] (4.49*)", "Marie - Clover Heart's -New days recording- (Game Ver.) [Hard] (3.31*)", "Marie - Clover Heart's -New days recording- (Game Ver.) [Insane] (4.06*)", "Marie - Clover Heart's -New days recording- (Game Ver.) [Light Insane] (3.63*)", "Marie - Clover Heart's -New days recording- (Game Ver.) [Normal] (2.18*)", "Matsushita - Koishichatta Mitai [Hard] (3.67*)", "Matsushita - Koishichatta Mitai [Innocent Desire] (5.33*)", "Matsushita - Koishichatta Mitai [Insane] (4.70*)", "Matsushita - Koishichatta Mitai [Light Insane] (4.19*)", "Matsushita - Koishichatta Mitai [Normal] (2.45*)", "Matsushita - Koishichatta Mitai [Opening Ceremony] (5.16*)"]
+}

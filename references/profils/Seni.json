@@ -1,0 +1,32 @@
+{
+  "label": "Seni",
+  "maps": 71,
+  "stars": { "median": 6.98, "min": 2.44, "max": 8.96 },
+  "bpm": 214,
+  "difficulty": { "HP": 5, "CS": 3.8, "OD": 9, "AR": 9.5, "SM": 1.8 },
+  "defaults": {
+    "jumpSpacing": 222,
+    "jumpShape": "sharp,triangle,square,sharp,triangle,sharp,triangle,sharp,triangle,sharp,sharp",
+    "shapeEvery": 4,
+    "accent": 1.20,
+    "jitter": 0.11,
+    "streamSpacing": 46,
+    "burstSpacing": 39,
+    "streamShape": "curved,linear,curved,curved,curved,curved,curved,curved,curved,curved",
+    "sliderShape": "curve,curve,curve,curve,line,line,line,line,s,s",
+    "sv": 1.05,
+    "nc": "pattern",
+    "refSliders": "keep"
+  },
+  "measures": {
+    "objetsParSeconde": 5.13, "partSliders": 0.27, "partKickSliders": 0.05, "comboMoyen": 4.0,
+    "jumpPx_p25_p75_p90": [166, 287, 352],
+    "angles_aller-retour_triangle_carre_large_lineaire": [0.56, 0.37, 0.05, 0.01, 0.00], "rotationMemeSens": 0.68,
+    "streamLongueur_p50_p90": [3, 10], "plusLongStreamMedian": 5,
+    "rythme": "1/2 50%, 1/4 46%, 1/1 2%, 1/3 1%, autre 0%",
+    "cellules": "x.x. s--. xxxx s--- -.x. x.s- ---. x... ---- -.s-",
+    "mesuresTypes": ["xxxx|xxxx|xxxx|xxxx", "x.x.|x.x.|x.x.|x.x.", "s---|-.x.|s--.|s--.", "s--.|s--.|s--.|s--.", "s---|-.x.|s---|-.x.", "s--.|x.x.|x.x.|x.x.", "s--.|s--.|x.x.|x.s-", "x.x.|x.x.|x.x.|s--."],
+    "styles": "jump 32, stream 16, hybride 12, slider/flow 8, standard 3"
+  },
+  "sources": ["bilbordy - sneg [dreams are the only thing that remains for me] (8.07*)", "Brian The Sun - Lonely Go (8 Bit Remix) [Seni's Extra] (6.03*)", "Bring Me The Horizon - Kingslayer (feat. BABYMETAL) [Hard] (3.59*)", "Bring Me The Horizon - Kingslayer (feat. BABYMETAL) [hs ~ fujinn / actiol] (5.06*)", "Bring Me The Horizon - Kingslayer (feat. BABYMETAL) [SYSTEM FAILURE] (6.75*)", "Diabolic Phantasma - Trinitarian Symphony [5Head Welcome Hell] (8.62*)", "Draw the Emotional - Sad spring [Seni's Hard] (3.95*)", "Draw the Emotional - Sad spring [Seni's Melody of a Beautiful Conclusion] (7.17*)", "Draw The Emotional & Foreground Eclipse - Sad Spring [Red Flows Down With This Abominable Spring's Melody] (7.37*)", "EXODIA - 666 [another] (5.45*)", "EXODIA - 666 [collab hard] (3.59*)", "EXODIA - 666 [enough pain to sate the world] (7.71*)", "EXODIA - 666 [extra] (6.28*)", "EXODIA - 666 [insane] (4.86*)", "Feint - Time Bomb (feat. Veela & Boyinaband) [dddddd] (7.29*)", "Foreground Eclipse - Are You Ready To Fall Into Falls & Fall Of Tears [Tears Will Become Melodies Tonight] (5.80*)", "Foreground Eclipse - From Under Cover (Caught Up In A Love Song) [Hard] (3.54*)", "Foreground Eclipse - From Under Cover (Caught Up In A Love Song) [I've Stopped Time and Everything is at My Mercy] (7.05*)", "Foreground Eclipse - From Under Cover (Caught Up In A Love Song) [Lunatic] (5.03*)", "Foreground Eclipse - I Bet You'll Forget That Even If You Noticed That [Each And Every Word Leaves Me Here Alone] (7.32*)", "Foreground Eclipse - I Bet You'll Forget That Even If You Noticed That [Extra] (6.18*)", "Foreground Eclipse - I Bet You'll Forget That Even If You Noticed That [Hard] (3.69*)", "Foreground Eclipse - I Bet You'll Forget That Even If You Noticed That [Lunatic] (5.01*)", "Foreground Eclipse - In A Night When Her Sorrow Resounds Around [A Gentle Rain To Wash Away My Overflowing Tears] (5.83*)", "Foreground Eclipse - Songs Compilation [I Won't Say \"Farewell\"; Someday, We'll Meet Again] (8.14*)", "Foreground Eclipse - Songs Compilation II [Can You See The Distant Journey Awaiting Us] (6.10*)", "Foreground Eclipse - Storytellers [Hard] (3.61*)", "Foreground Eclipse - Storytellers [Lunatic] (4.97*)", "Foreground Eclipse - Storytellers [Stories That Last Through The Sleepless Nights] (6.64*)", "Foreground Eclipse - THE DISTANT JOURNEY TO YOU [We Will Protect Our Shining Tomorrow] (7.16*)", "Foreground Eclipse - Truths, Ironies, The Secret Lyrics [Hard] (3.89*)", "Foreground Eclipse - Truths, Ironies, The Secret Lyrics [Lunatic] (5.40*)", "Fujikawa Chiai - Gomi no Hi (Televisional Proportions) [ddddd] (8.96*)", "GET IN THE RING - Moonscraper [AR 9.5] (7.52*)", "GET IN THE RING - Moonscraper [Collab with Yusomi] (7.52*)", "Imperial Circus Dead Decadence - Yomi Yori [ddssddsd] (7.60*)", "Imperial Circus Dead Decadence - Yomi Yori [emfaroz] (7.90*)", "Imperial Circus Dead Decadence - Yomi Yori [expert] (5.80*)", "Imperial Circus Dead Decadence - Yomi Yori [extra] (7.13*)", "Imperial Circus Dead Decadence - Yomi Yori [extreme] (7.22*)"]
+}

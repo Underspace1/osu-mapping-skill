@@ -1,0 +1,32 @@
+{
+  "label": "Astronic",
+  "maps": 85,
+  "stars": { "median": 6.03, "min": 1.72, "max": 8.48 },
+  "bpm": 194,
+  "difficulty": { "HP": 5.5, "CS": 3.8, "OD": 9, "AR": 9.4, "SM": 1.8 },
+  "defaults": {
+    "jumpSpacing": 171,
+    "jumpShape": "sharp,triangle,square,sharp,triangle,sharp,triangle,sharp,triangle,sharp",
+    "shapeEvery": 4,
+    "accent": 1.30,
+    "jitter": 0.15,
+    "streamSpacing": 50,
+    "burstSpacing": 42,
+    "streamShape": "curved,linear,curved,linear,curved,curved,curved,curved,curved,curved",
+    "sliderShape": "curve,curve,curve,line,line,line,line,line,line,s",
+    "sv": 1,
+    "nc": "pattern",
+    "refSliders": "keep"
+  },
+  "measures": {
+    "objetsParSeconde": 5.38, "partSliders": 0.41, "partKickSliders": 0.16, "comboMoyen": 5.2,
+    "jumpPx_p25_p75_p90": [140, 209, 252],
+    "angles_aller-retour_triangle_carre_large_lineaire": [0.48, 0.38, 0.09, 0.04, 0.01], "rotationMemeSens": 0.56,
+    "streamLongueur_p50_p90": [5, 12], "plusLongStreamMedian": 10,
+    "rythme": "1/4 58%, 1/2 30%, 1/3 5%, 1/1 3%, autre 1%",
+    "cellules": "s--. xxxx s--- x.x. -.x. x... x.s- xxs- -.s- ---.",
+    "mesuresTypes": ["xxxx|xxxx|xxxx|xxxx", "s--.|s--.|s--.|s--.", "s---|s--.|s---|s--.", "s--.|s--.|x.xx|s--.", "s---|s---|s---|s---", "s---|-.x.|s--.|s--.", "s--.|x.x.|s--.|s--.", "s---|s--.|s--.|s--."],
+    "styles": "stream 56, standard 11, tech 7, hybride 6, slider/flow 3, jump 2"
+  },
+  "sources": ["44teru-k - F.I [Astronic's Normal] (2.43*)", "AAAA + Hino Isuka - ha@ppy s@mmer v@c@tion!! (Long ver.) [Be@utif@l S@nshine] (6.85*)", "BABYMETAL - Road of Resistance [United Resolve] (6.95*)", "BLANKFIELD - Entanglement [Astronic's Extra] (5.37*)", "Demetori - Shinkou wa Hakanaki Ningen no Tame ni ~ Arr.Demetori [Collab Insane] (4.81*)", "Demetori - Shinkou wa Hakanaki Ningen no Tame ni ~ Arr.Demetori [Faith] (8.47*)", "Demetori - Shinkou wa Hakanaki Ningen no Tame ni ~ Arr.Demetori [Normal] (2.63*)", "Dragon Guardian - Tenkai e no Kippu [Our Ascension to Heaven] (6.31*)", "egaSyeliR - egging funfair [astronic's extra] (5.99*)", "EPICA - Victims of Contingency [Astronic's Insane] (5.45*)", "Fellowship - Glory Days [Astronic's Insane] (4.91*)", "Hino Isuka - Dreamin' attraction!! (Extended) [Astronic's Extreme!!] (7.66*)", "HUNTR/X - Golden [Easy] (1.72*)", "HUNTR/X - Golden [Extra] (5.59*)", "HUNTR/X - Golden [Hard] (3.63*)", "HUNTR/X - Golden [Honmoon] (6.41*)", "HUNTR/X - Golden [Insane] (4.54*)", "HUNTR/X - Golden [Normal] (2.53*)", "Ice - Amber Wishes (Deemo edit) [Aspiration] (7.03*)", "Imperial Circus Dead Decadence - Jashin no Konrei, Gi wa Ai to Shiru. [Our Shared Lament] (7.58*)", "Jeff Williams feat. Casey Lee Williams - Die (TV Size) [Extra] (5.89*)", "Jeff Williams feat. Casey Lee Williams - Die (TV Size) [Hard] (3.92*)", "Jeff Williams feat. Casey Lee Williams - Die (TV Size) [Insane] (4.85*)", "Jeff Williams feat. Casey Lee Williams - Die (TV Size) [Normal] (2.61*)", "Jeff Williams feat. Casey Lee Williams - Die (TV Size) [Retribution] (7.18*)", "Jun Ishikawa - Green Greens [Astronic's Expert] (6.12*)", "katagiri - Breakcore Kakumei Zen'ya [Revolution (130bpm)] (3.77*)", "katagiri - Breakcore Kakumei Zen'ya [Revolution (200bpm)] (5.32*)", "katagiri - Breakcore Kakumei Zen'ya [Revolution (210bpm)] (5.56*)", "katagiri - Breakcore Kakumei Zen'ya [Revolution (220bpm)] (5.79*)", "katagiri - Breakcore Kakumei Zen'ya [Revolution (230bpm)] (6.03*)", "katagiri - Breakcore Kakumei Zen'ya [Revolution (240bpm)] (6.31*)", "katagiri - Breakcore Kakumei Zen'ya [Revolution (250bpm)] (6.57*)", "katagiri - Breakcore Kakumei Zen'ya [Revolution (270bpm)] (7.16*)", "katagiri - Breakcore Kakumei Zen'ya [Revolution (280bpm)] (7.44*)", "katagiri - Breakcore Kakumei Zen'ya [Revolution (290bpm)] (7.71*)", "katagiri - Breakcore Kakumei Zen'ya [Revolution (300bpm)] (8.07*)", "katagiri - Breakcore Kakumei Zen'ya [Revolution] (6.89*)", "ke-ji feat. Nanahira - Ange du Blanc Pur [Extra] (6.23*)", "ke-ji feat. Nanahira - Ange du Blanc Pur [Hard] (3.71*)"]
+}

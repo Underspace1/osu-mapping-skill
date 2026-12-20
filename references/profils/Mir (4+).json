@@ -1,0 +1,32 @@
+{
+  "label": "Mir (4+)",
+  "maps": 68,
+  "stars": { "median": 6.11, "min": 4.40, "max": 8.76 },
+  "bpm": 175,
+  "difficulty": { "HP": 5, "CS": 4, "OD": 8.7, "AR": 9.3, "SM": 2 },
+  "defaults": {
+    "jumpSpacing": 178,
+    "jumpShape": "sharp,triangle,square,wide,sharp,triangle,sharp,triangle,sharp",
+    "shapeEvery": 4,
+    "accent": 1.43,
+    "jitter": 0.23,
+    "streamSpacing": 60,
+    "burstSpacing": 51,
+    "streamShape": "curved,zigzag,linear,curved,zigzag,curved,curved,curved,curved,curved",
+    "sliderShape": "curve,curve,curve,curve,curve,line,line,line,s,s",
+    "sv": 1.2,
+    "nc": "half",
+    "refSliders": "keep"
+  },
+  "measures": {
+    "objetsParSeconde": 4.76, "partSliders": 0.42, "partKickSliders": 0.31, "comboMoyen": 3.2,
+    "jumpPx_p25_p75_p90": [130, 230, 288],
+    "angles_aller-retour_triangle_carre_large_lineaire": [0.44, 0.34, 0.13, 0.07, 0.01], "rotationMemeSens": 0.56,
+    "streamLongueur_p50_p90": [4, 7], "plusLongStreamMedian": 10,
+    "rythme": "1/4 53%, 1/2 30%, 1/6 5%, 1/3 4%, 1/8 3%",
+    "cellules": "x.x. s--- s--. s-s- x.s- xxxx -.x. ---. -.s- x...",
+    "mesuresTypes": ["x.x.|x.x.|x.x.|x.x.", "s--.|s--.|s--.|s--.", "xxxx|xxxx|xxxx|xxxx", "-.x.|x.x.|x.x.|x.x.", "---.|x.x.|x.x.|x.s-", "s---|s---|s---|s---", "s-s-|s-s-|s-s-|s-s-", "s---|-.s-|---.|s---"],
+    "styles": "stream 22, tech 22, jump 12, hybride 11, standard 1"
+  },
+  "sources": ["40mP feat. yuikonnu - Ame to Asphalt [Mir's Insane] (4.50*)", "ak+q - Excelsia [Mir's Extra] (5.86*)", "Akiri feat. Celadon - Project: Spacefarers [Expanse] (7.92*)", "Amamiya Sora - Eternal [Mir's Expert] (6.03*)", "aran - Mazy Metroplex [Routing] (5.86*)", "Camellia - Backbeat Maniac [Flipnote] (6.11*)", "Camellia - LORELEI [Mir's Chrysallis] (7.25*)", "Camellia - Newspapers for Magicians [Harmonious] (7.04*)", "Camellia - Operation: Zenithfall [FINAL MISSION] (8.76*)", "Camellia - WE ARE *NOT* CURZED [Revelation] (6.70*)", "Camellia - We Magicians Still Alive in 2021 [Unification] (7.00*)", "Camellia feat. Nanahira - Amor De Verao [Mir's Extra] (6.50*)", "Camellia feat. Nanahira - Bassdrop Freaks (2018 \"Redrop\" ver.) [Beisu Doroppu] (7.00*)", "Camellia feat. Nanahira - Bassdrop Freaks (2018 \"Redrop\" ver.) [Hyper] (4.41*)", "Camellia feat. Nanahira - Honey Trap [Chu~] (6.00*)", "Camellia vs. Tsukasa Kaminose - Gunkyouzouteki Soseiriron [Mir's Demon Dance] (7.20*)", "FELT - Lost / Lies in Reality [Forsaken] (7.90*)", "GARNiDELiA - Yakusoku -Promise code- [Mir's Insane] (5.09*)", "Getter Jaani - Rockefeller Street (Nightcore Mix) [Mir's Insane] (5.01*)", "Himeringo - Yuudachi no Ribbon [Mir's Extra] (5.84*)", "jioyi - Platinum [Mir's Extra] (6.23*)", "Kaneko Chiharu - - FALLEN - [Mir's ADVANCED] (4.86*)", "Kobaryo - Invisible Frenzy (Camellia's \"593: Insanely Fluctuated\" Remix) [Infinity] (8.49*)", "Kou! - Frost Walker [Frigid Tempest] (8.24*)", "LiSA - Catch the Moment -Radio Edit ver.- [Mir's Insane] (4.53*)", "Luna Fozer - Overjoy * OVERDOSE!! [Collab EXTRA!!] (5.60*)", "Luna Fozer - Overjoy * OVERDOSE!! [OVERDOSE!!] (6.26*)", "Meguro Shoji - specialist (\"NEVER MORE\" P4D-EDIT ver.) [Mir's Another] (4.86*)", "Mia REGINA - My Sweet Maiden (TV-size) [Insane] (4.68*)", "Mia REGINA - My Sweet Maiden (TV-size) [Lucifer] (6.49*)", "Mori Calliope - end of a life [lament] (5.07*)", "MYUKKE. - ViViTAL MONO [InSaNE] (5.22*)", "MYUKKE. - ViViTAL MONO [ViViTAL MEOW] (6.87*)", "Nakiri Ayame - Good-bye sengen [Extra] (6.07*)", "Nakiri Ayame - Good-bye sengen [Nakirium Overdose] (6.21*)", "Nanahira - Chikatto Chika Chika [Mir's Insane] (4.96*)", "Nanahoshi Kangengakudan - IMAGINARY LIKE THE JUSTICE [Mir's Insane] (5.44*)", "Nobuo Uematsu/Masashi Hamauzu/Yasunori Nishiki - One-Winged Angel - Rebirth [Apotheosis] (7.66*)", "Nogizaka46 - Tsuki no Ookisa (TV Size) [Mir's Extra] (5.62*)", "onoken feat. b - anqad [Mir's Extra] (5.48*)"]
+}

@@ -1,0 +1,32 @@
+{
+  "label": "Log Off Now (4+)",
+  "maps": 72,
+  "stars": { "median": 5.42, "min": 4.29, "max": 7.93 },
+  "bpm": 190,
+  "difficulty": { "HP": 5, "CS": 3.8, "OD": 9, "AR": 9.2, "SM": 1.4 },
+  "defaults": {
+    "jumpSpacing": 189,
+    "jumpShape": "sharp,triangle,square,sharp,triangle,sharp,triangle,sharp,triangle,sharp",
+    "shapeEvery": 4,
+    "accent": 1.22,
+    "jitter": 0.15,
+    "streamSpacing": 48,
+    "burstSpacing": 41,
+    "streamShape": "curved,curved,curved,curved,curved,curved,curved,curved,curved,curved",
+    "sliderShape": "curve,curve,curve,curve,curve,curve,curve,line,line,line,s",
+    "sv": 1.1,
+    "nc": "pattern",
+    "refSliders": "keep"
+  },
+  "measures": {
+    "objetsParSeconde": 3.95, "partSliders": 0.41, "partKickSliders": 0.03, "comboMoyen": 4.2,
+    "jumpPx_p25_p75_p90": [156, 228, 267],
+    "angles_aller-retour_triangle_carre_large_lineaire": [0.54, 0.39, 0.06, 0.01, 0.00], "rotationMemeSens": 0.63,
+    "streamLongueur_p50_p90": [3, 10], "plusLongStreamMedian": 3,
+    "rythme": "1/2 78%, 1/4 16%, 1/1 3%, autre 1%, 1/3 1%",
+    "cellules": "s--. x.x. s--- -.x. x.s- ---. -.s- x... xxxx ----",
+    "mesuresTypes": ["s---|-.x.|s--.|s--.", "s--.|s--.|s--.|s--.", "x.x.|x.x.|x.x.|x.x.", "s---|----|-.x.|s--.", "s---|-.x.|x.x.|s--.", "s--.|s--.|x.x.|x.x.", "xxxx|xxxx|xxxx|xxxx", "x.x.|x.x.|x.x.|s--."],
+    "styles": "jump 56, hybride 12, stream 3, tech 1"
+  },
+  "sources": ["AmaLee - Santa Senpai (Cut Ver.) [Log Off Now's Extra] (5.21*)", "Asakura Kirika (CV: Akabane Kyouko) - Hallelujah! [Log Off Now's Kiseki] (4.97*)", "BABYMETAL - Divine Attack - Shingeki - (Cut Ver.) [Extra] (5.69*)", "BABYMETAL - Divine Attack - Shingeki - (Cut Ver.) [The Time Has Come] (6.62*)", "BAD NERVES - ANTIDOTE [EXTREME] (6.58*)", "BAD NERVES - ANTIDOTE [HEAL MY BROKEN HEART] (7.21*)", "Brad Breeck - Gravity Falls Theme Song (TV Size) [Log Off Now's Mystery Shack] (5.20*)", "carolesdaughter - My Mother Wants Me Dead [Log Off Now's Mommy Issues] (5.42*)", "chano & 40mP - Natsukoi Hanabi (Sped Up Ver.) [Paintings of the Night] (5.26*)", "Dizzy Sunfist - Decided (TV Size) [Log Off Now's Extreme] (6.43*)", "EGOIST - Ame, Kimi o Tsurete [Log Off Now's Extra] (5.78*)", "Faylan - Path to glory (Game Ver.) [Log Off Now's Extra] (5.39*)", "HARU NEMURI - Trust Nothing but Love [Log Off Now's Ultra] (7.93*)", "Hechizeros Band x Koji Kondo - El Sonidito x Athletic Theme (DitzyFlama Mashup) [Log Off Now's EXTREMELY SPICY TACOS] (5.17*)", "Hikarinonakani - Daijobu [Girl with an Acoustic Guitar and Clouds and Scrap Metal] (6.16*)", "Ice Spice - Big Guy (from \"The SpongeBob Movie: Search for SquarePants\") [spongebob big guy pants ok] (6.41*)", "James Sharp - Kickin' It With You (TV Size) [Log Off Now's Extreme] (6.10*)", "Ke$ha - Die Young (Nightcore Mix) [Log Off Now's Extra] (5.19*)", "KISIDA KYODAN & THE AKEBOSI ROCKETS - Colorful (Cut Ver.) [Log Off Now's Extra] (5.78*)", "KISIDA KYODAN & THE AKEBOSI ROCKETS - Tensei Shitara Ken Deshita (TV Size) [Log Off Now's Extreme] (6.32*)", "konoco x Kobashiri. Sound produced by MIMI - Bullets [Extra] (5.19*)", "konoco x Kobashiri. Sound produced by MIMI - Bullets [Insane] (4.61*)", "konoco x Kobashiri. Sound produced by MIMI - Bullets [Tomorrow] (5.86*)", "Kyaru (CV: Tachibana Rika) - Absolute Secret (ED Ver.) [Log Off Now's Extra] (5.42*)", "Leah Kate - 10 Things I Hate About You (Sped Up & Cut Ver.) [Extra] (6.04*)", "Leah Kate - 10 Things I Hate About You (Sped Up & Cut Ver.) [Insane] (5.07*)", "Leah Kate - 10 Things I Hate About You (Sped Up & Cut Ver.) [Mommy Issues] (6.45*)", "Leah Kate - Life Sux (Sped Up Ver.) [Extra] (5.80*)", "Leah Kate - Life Sux (Sped Up Ver.) [Insane] (5.10*)", "Leah Kate - Life Sux (Sped Up Ver.) [Mommy Sucks] (6.57*)", "Leah Kate - Twinkle Twinkle (Sped Up & Cut Ver.) [Extra] (5.66*)", "Leah Kate - Twinkle Twinkle (Sped Up & Cut Ver.) [Insane] (5.00*)", "MIMI - Magic Maid feat. Kasane Teto [Insane] (4.56*)", "MIMI - Magic Maid feat. Kasane Teto [Simple] (5.39*)", "MIMI (feat. wanko) - Minimum [Sweetest Dreams] (5.78*)", "MIMI feat. Hatsune Miku - Ai no Sukima [Extra] (5.16*)", "MIMI feat. Hatsune Miku - Ai no Sukima [Insane] (4.43*)", "MIMI feat. Hatsune Miku - Ai no Sukima [Radiance] (5.51*)", "MIMI feat. Hatsune Miku - Marshmary [Horizon] (5.34*)", "MIMI feat. Hatsune Miku - Marshmary [Insane] (4.87*)"]
+}

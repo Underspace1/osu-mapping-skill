@@ -1,0 +1,29 @@
+{
+  "label": "Dafiely (4+)",
+  "maps": 101,
+  "stars": { "median": 5.21, "min": 3.89, "max": 9.65 },
+  "bpm": 170,
+  "difficulty": { "HP": 0, "CS": 4, "OD": 8, "AR": 9.2, "SM": 3 },
+  "defaults": {
+    "jumpSpacing": 240,
+    "jumpShape": "sharp,square,triangle,sharp,square,sharp,sharp,sharp,sharp,sharp",
+    "shapeEvery": 4,
+    "accent": 1.09,
+    "jitter": 0.08,
+    "sliderShape": "curve,curve,curve,curve,curve,curve,curve,curve,curve,line",
+    "sv": 0.5,
+    "nc": "half",
+    "refSliders": "short-to-circles"
+  },
+  "measures": {
+    "objetsParSeconde": 4.74, "partSliders": 0.00, "partKickSliders": 0.00, "comboMoyen": 2.0,
+    "jumpPx_p25_p75_p90": [187, 315, 371],
+    "angles_aller-retour_triangle_carre_large_lineaire": [0.69, 0.15, 0.16, 0.00, 0.00], "rotationMemeSens": 0.54,
+    "streamLongueur_p50_p90": [3, 3], "plusLongStreamMedian": 0,
+    "rythme": "1/2 97%, 1/1 1%, >2 1%, 2/3 0%, 2/1 0%",
+    "cellules": "x.x. x... ..x. x..x ...x .x.x .x..",
+    "mesuresTypes": ["x.x.|x.x.|x.x.|x.x.", "x...|....|x.x.|x.x.", "x.x.|x.x.|x...|....", "x...|x...|x..x|..x.", "x.x.|x.x.|x.x.|....", "x.x.|x...|....|....", "x.x.|x.x.|....|....", "x.x.|....|....|...."],
+    "styles": "jump 100, tech 1"
+  },
+  "sources": ["Various Artists - Jump Patterns Training [[140 BPM] Horizontals High Spacing] (4.36*)", "Various Artists - Jump Patterns Training [[140 BPM] Horizontals Highest Spacing] (5.21*)", "Various Artists - Jump Patterns Training [[140 BPM] Horizontals Medium Spacing] (3.89*)", "Various Artists - Jump Patterns Training [[140 BPM] Snowflakes High Spacing] (4.14*)", "Various Artists - Jump Patterns Training [[140 BPM] Snowflakes Highest Spacing] (4.59*)", "Various Artists - Jump Patterns Training [[140 BPM] Squares High Spacing] (6.17*)", "Various Artists - Jump Patterns Training [[140 BPM] Squares Highest Spacing] (6.83*)", "Various Artists - Jump Patterns Training [[140 BPM] Squares Medium Spacing] (5.36*)", "Various Artists - Jump Patterns Training [[140 BPM] Verticals High Spacing] (4.09*)", "Various Artists - Jump Patterns Training [[140 BPM] Verticals Highest Spacing] (4.56*)", "Various Artists - Jump Patterns Training [[150 BPM] Horizontals High Spacing] (4.61*)", "Various Artists - Jump Patterns Training [[150 BPM] Horizontals Highest Spacing] (5.57*)", "Various Artists - Jump Patterns Training [[150 BPM] Horizontals Medium Spacing] (4.15*)", "Various Artists - Jump Patterns Training [[150 BPM] Snowflakes High Spacing] (4.44*)", "Various Artists - Jump Patterns Training [[150 BPM] Snowflakes Highest Spacing] (4.90*)", "Various Artists - Jump Patterns Training [[150 BPM] Snowflakes Medium Spacing] (4.11*)", "Various Artists - Jump Patterns Training [[150 BPM] Squares High Spacing] (6.82*)", "Various Artists - Jump Patterns Training [[150 BPM] Squares Highest Spacing] (7.52*)", "Various Artists - Jump Patterns Training [[150 BPM] Squares Low Spacing] (5.02*)", "Various Artists - Jump Patterns Training [[150 BPM] Squares Medium Spacing] (5.88*)", "Various Artists - Jump Patterns Training [[150 BPM] Verticals High Spacing] (4.38*)", "Various Artists - Jump Patterns Training [[150 BPM] Verticals Highest Spacing] (4.88*)", "Various Artists - Jump Patterns Training [[160 BPM] Horizontals High Spacing] (4.90*)", "Various Artists - Jump Patterns Training [[160 BPM] Horizontals Highest Spacing] (5.89*)", "Various Artists - Jump Patterns Training [[160 BPM] Horizontals Low Spacing] (4.11*)", "Various Artists - Jump Patterns Training [[160 BPM] Horizontals Medium Spacing] (4.42*)", "Various Artists - Jump Patterns Training [[160 BPM] Snowflakes High Spacing] (4.68*)", "Various Artists - Jump Patterns Training [[160 BPM] Snowflakes Highest Spacing] (5.20*)", "Various Artists - Jump Patterns Training [[160 BPM] Snowflakes Medium Spacing] (4.38*)", "Various Artists - Jump Patterns Training [[160 BPM] Squares High Spacing] (7.23*)", "Various Artists - Jump Patterns Training [[160 BPM] Squares Highest Spacing] (7.98*)", "Various Artists - Jump Patterns Training [[160 BPM] Squares Low Spacing] (5.33*)", "Various Artists - Jump Patterns Training [[160 BPM] Squares Medium Spacing] (6.25*)", "Various Artists - Jump Patterns Training [[160 BPM] Verticals High Spacing] (4.61*)", "Various Artists - Jump Patterns Training [[160 BPM] Verticals Highest Spacing] (5.18*)", "Various Artists - Jump Patterns Training [[160 BPM] Verticals Medium Spacing] (4.29*)", "Various Artists - Jump Patterns Training [[170 BPM] Horizontals High Spacing] (5.18*)", "Various Artists - Jump Patterns Training [[170 BPM] Horizontals Highest Spacing] (6.24*)", "Various Artists - Jump Patterns Training [[170 BPM] Horizontals Low Spacing] (4.37*)", "Various Artists - Jump Patterns Training [[170 BPM] Horizontals Medium Spacing] (4.65*)"]
+}

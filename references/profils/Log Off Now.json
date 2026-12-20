@@ -1,0 +1,32 @@
+{
+  "label": "Log Off Now",
+  "maps": 118,
+  "stars": { "median": 4.87, "min": 2.15, "max": 7.93 },
+  "bpm": 190,
+  "difficulty": { "HP": 4.8, "CS": 3.6, "OD": 8, "AR": 9, "SM": 1.4 },
+  "defaults": {
+    "jumpSpacing": 184,
+    "jumpShape": "sharp,triangle,square,sharp,triangle,sharp,triangle,sharp,triangle,sharp",
+    "shapeEvery": 4,
+    "accent": 1.22,
+    "jitter": 0.14,
+    "streamSpacing": 49,
+    "burstSpacing": 42,
+    "streamShape": "curved,curved,curved,curved,curved,curved,curved,curved,curved,curved",
+    "sliderShape": "curve,curve,curve,curve,curve,curve,curve,line,line,line,s",
+    "sv": 1,
+    "nc": "pattern",
+    "refSliders": "keep"
+  },
+  "measures": {
+    "objetsParSeconde": 3.51, "partSliders": 0.45, "partKickSliders": 0.02, "comboMoyen": 4.2,
+    "jumpPx_p25_p75_p90": [145, 224, 264],
+    "angles_aller-retour_triangle_carre_large_lineaire": [0.52, 0.39, 0.08, 0.01, 0.00], "rotationMemeSens": 0.63,
+    "streamLongueur_p50_p90": [3, 10], "plusLongStreamMedian": 3,
+    "rythme": "1/2 73%, 1/4 12%, 1/1 11%, autre 1%, 2/1 1%",
+    "cellules": "s--. s--- x.x. x... -.x. ---. -... x.s- -.s- ----",
+    "mesuresTypes": ["s---|-.x.|s--.|s--.", "s--.|s--.|s--.|s--.", "s---|-...|s---|-...", "s---|----|-.x.|s--.", "s---|----|-...|x...", "s---|----|-...|....", "x.x.|x.x.|x.x.|x.x.", "s---|-...|x...|x..."],
+    "styles": "jump 58, standard 23, slider/flow 21, hybride 12, stream 3, tech 1"
+  },
+  "sources": ["AmaLee - Santa Senpai (Cut Ver.) [Log Off Now's Extra] (5.21*)", "Asakura Kirika (CV: Akabane Kyouko) - Hallelujah! [Log Off Now's Kiseki] (4.97*)", "BABYMETAL - Divine Attack - Shingeki - (Cut Ver.) [Extra] (5.69*)", "BABYMETAL - Divine Attack - Shingeki - (Cut Ver.) [Hard] (4.17*)", "BABYMETAL - Divine Attack - Shingeki - (Cut Ver.) [Normal] (2.60*)", "BABYMETAL - Divine Attack - Shingeki - (Cut Ver.) [The Time Has Come] (6.62*)", "BAD NERVES - ANTIDOTE [EASY] (2.39*)", "BAD NERVES - ANTIDOTE [EXTREME] (6.58*)", "BAD NERVES - ANTIDOTE [HEAL MY BROKEN HEART] (7.21*)", "BAD NERVES - ANTIDOTE [NORMAL] (3.00*)", "Brad Breeck - Gravity Falls Theme Song (TV Size) [Log Off Now's Mystery Shack] (5.20*)", "carolesdaughter - My Mother Wants Me Dead [Log Off Now's Mommy Issues] (5.42*)", "chano & 40mP - Natsukoi Hanabi (Sped Up Ver.) [Hard] (3.52*)", "chano & 40mP - Natsukoi Hanabi (Sped Up Ver.) [Normal] (2.33*)", "chano & 40mP - Natsukoi Hanabi (Sped Up Ver.) [Paintings of the Night] (5.26*)", "Dizzy Sunfist - Decided (TV Size) [Log Off Now's Extreme] (6.43*)", "EGOIST - Ame, Kimi o Tsurete [Log Off Now's Extra] (5.78*)", "Faylan - Path to glory (Game Ver.) [Log Off Now's Extra] (5.39*)", "HARU NEMURI - Trust Nothing but Love [Log Off Now's Ultra] (7.93*)", "Hechizeros Band x Koji Kondo - El Sonidito x Athletic Theme (DitzyFlama Mashup) [Log Off Now's EXTREMELY SPICY TACOS] (5.17*)", "Hikarinonakani - Daijobu [Collab Hard] (3.59*)", "Hikarinonakani - Daijobu [Girl with an Acoustic Guitar and Clouds and Scrap Metal] (6.16*)", "Ice Spice - Big Guy (from \"The SpongeBob Movie: Search for SquarePants\") [spongebob big guy pants ok] (6.41*)", "James Sharp - Kickin' It With You (TV Size) [Log Off Now's Extreme] (6.10*)", "Ke$ha - Die Young (Nightcore Mix) [Log Off Now's Extra] (5.19*)", "KISIDA KYODAN & THE AKEBOSI ROCKETS - Colorful (Cut Ver.) [Log Off Now's Extra] (5.78*)", "KISIDA KYODAN & THE AKEBOSI ROCKETS - Tensei Shitara Ken Deshita (TV Size) [Log Off Now's Extreme] (6.32*)", "konoco x Kobashiri. Sound produced by MIMI - Bullets [Extra] (5.19*)", "konoco x Kobashiri. Sound produced by MIMI - Bullets [Hard] (3.35*)", "konoco x Kobashiri. Sound produced by MIMI - Bullets [Insane] (4.61*)", "konoco x Kobashiri. Sound produced by MIMI - Bullets [Normal] (2.66*)", "konoco x Kobashiri. Sound produced by MIMI - Bullets [Tomorrow] (5.86*)", "Kyaru (CV: Tachibana Rika) - Absolute Secret (ED Ver.) [Log Off Now's Extra] (5.42*)", "Leah Kate - 10 Things I Hate About You (Sped Up & Cut Ver.) [Extra] (6.04*)", "Leah Kate - 10 Things I Hate About You (Sped Up & Cut Ver.) [Hard] (3.65*)", "Leah Kate - 10 Things I Hate About You (Sped Up & Cut Ver.) [Insane] (5.07*)", "Leah Kate - 10 Things I Hate About You (Sped Up & Cut Ver.) [Mommy Issues] (6.45*)", "Leah Kate - 10 Things I Hate About You (Sped Up & Cut Ver.) [Normal] (2.42*)", "Leah Kate - Life Sux (Sped Up Ver.) [Extra] (5.80*)", "Leah Kate - Life Sux (Sped Up Ver.) [Hard] (3.94*)"]
+}

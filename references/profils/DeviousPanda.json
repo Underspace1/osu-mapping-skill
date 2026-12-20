@@ -1,0 +1,32 @@
+{
+  "label": "DeviousPanda",
+  "maps": 83,
+  "stars": { "median": 6.21, "min": 1.51, "max": 8.85 },
+  "bpm": 170,
+  "difficulty": { "HP": 4, "CS": 4, "OD": 8.9, "AR": 9, "SM": 2 },
+  "defaults": {
+    "jumpSpacing": 173,
+    "jumpShape": "sharp,triangle,square,wide,linear,sharp,triangle,square,sharp,triangle,sharp",
+    "shapeEvery": 4,
+    "accent": 1.43,
+    "jitter": 0.19,
+    "streamSpacing": 57,
+    "burstSpacing": 49,
+    "streamShape": "curved,zigzag,linear,curved,curved,curved,curved,curved,curved,curved,curved",
+    "sliderShape": "curve,curve,curve,curve,curve,curve,line,line,s,s",
+    "sv": 1.12,
+    "nc": "half",
+    "refSliders": "keep"
+  },
+  "measures": {
+    "objetsParSeconde": 4.95, "partSliders": 0.40, "partKickSliders": 0.31, "comboMoyen": 3.1,
+    "jumpPx_p25_p75_p90": [125, 228, 287],
+    "angles_aller-retour_triangle_carre_large_lineaire": [0.36, 0.30, 0.16, 0.11, 0.08], "rotationMemeSens": 0.70,
+    "streamLongueur_p50_p90": [3, 8], "plusLongStreamMedian": 11,
+    "rythme": "1/4 49%, 1/2 19%, 1/6 8%, autre 6%, 1/3 6%",
+    "cellules": "s--- x.x. s-s- xxxx x... s--x ---- x.s- x.xx s-xx",
+    "mesuresTypes": ["x.x.|x.x.|x.x.|x.xx", "x.s-|----|..s-|--..", "x.s-|--..|....|.x..", "x...|x...|x...|x...", "xxxx|xxxx|xxxx|xxxx", "s-s-|s-s-|xxxx|xxxx", "s---|s-s-|--s-|s---", "s--x|s-s-|xxxx|xxxx"],
+    "styles": "tech 38, stream 20, standard 18, hybride 4, jump 2, slider/flow 1"
+  },
+  "sources": ["ak+q - Excelsia [DeviousPanda's Eternity] (7.10*)", "ak+q - Excelsia [DeviousPanda's Extra] (5.95*)", "A-One feat. Hanatan - Break The Hierarchie [Insane] (4.62*)", "A-One feat. Hanatan - Break The Hierarchie [Limit Break (WIP)] (6.96*)", "Applesoda vs MAX - Desaparecer [Expert] (6.02*)", "ARM (IOSYS) + Brasscapsule - Jazz is Rad [Collab Extravaganza] (6.39*)", "ARM (IOSYS) + Brasscapsule - Jazz is Rad [Insane] (4.64*)", "ARM (IOSYS) + Brasscapsule - Jazz is Rad [Normal] (2.28*)", "Beyonce - CUFF IT [Effervescent] (5.53*)", "Camellia - Kamah (Scythe) [PBC COLLAB] (8.12*)", "Co shu Nie - asura [Expert] (5.97*)", "Co shu Nie - Yume o Kin'iro ni Somete [DeviousPanda's Aberration] (8.56*)", "cosMo@BousouP - Badass GigaForte [Duality] (7.65*)", "Eguchi Takahiro - silver temple [mirage (AR5)] (6.42*)", "Eguchi Takahiro - silver temple [mirage] (6.42*)", "Ekcle - Crafted In Ice [Multifaceted] (8.03*)", "II-L - Asteroid Field of DECAPLETS [X] (8.85*)", "II-L - COMPOSITE-NUMBER 57 [BEYOND] (8.74*)", "II-L - COMPOSITE-NUMBER 57 [EXTREME] (8.14*)", "II-L - COMPOSITE-NUMBER 57 [HARD] (3.14*)", "II-L - COMPOSITE-NUMBER 57 [LIGHT INSANE] (3.93*)", "II-L - COMPOSITE-NUMBER 57 [NORMAL] (2.17*)", "II-L - EXPLORER-1 [Beyond Moist] (6.83*)", "II-L - SPUTNIK-3 [Advanced] (2.42*)", "II-L - SPUTNIK-3 [Beyond OWC] (6.83*)", "II-L - SPUTNIK-3 [Expert] (5.69*)", "II-L - SPUTNIK-3 [Hard] (3.50*)", "II-L - SPUTNIK-3 [Insane] (4.72*)", "II-L - SPUTNIK-3 [Normal] (2.13*)", "II-L - VOSTOK-6 [Beyond (OD 10)] (7.24*)", "II-L - VOSTOK-6 [Beyond] (7.24*)", "II-L ft.amelie xoxo - THE EARTH [Expedition (ar10 cs4.8)] (6.21*)", "II-L ft.amelie xoxo - THE EARTH [Expedition (ar9 cs4.8)] (6.21*)", "II-L ft.amelie xoxo - THE EARTH [Expedition to the Stars] (6.25*)", "Ironmouse & Camellia - Waifu Jam (osu! edit) [EXTRAVAGANZA] (7.37*)", "Ironmouse & Camellia - Waifu Jam (osu! edit) [DeviousPanda's Extravaganza] (7.40*)", "kamome sano - Elemental Creation (kamome sano Remix) [Biometric Polarity] (8.45*)", "kamome sano - Elemental Creation (kamome sano Remix) [Hard] (2.90*)", "kamome sano - Elemental Creation (kamome sano Remix) [Normal] (2.74*)", "Kaneko Chiharu - - FALLEN - [DeviousPanda's INFINITE] (6.32*)"]
+}

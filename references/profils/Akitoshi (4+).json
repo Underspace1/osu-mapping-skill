@@ -1,0 +1,32 @@
+{
+  "label": "Akitoshi (4+)",
+  "maps": 64,
+  "stars": { "median": 5.71, "min": 4.40, "max": 6.96 },
+  "bpm": 192,
+  "difficulty": { "HP": 5.8, "CS": 3.9, "OD": 8.5, "AR": 9.2, "SM": 1.7 },
+  "defaults": {
+    "jumpSpacing": 175,
+    "jumpShape": "triangle,sharp,square,triangle,sharp,triangle,sharp,triangle,triangle",
+    "shapeEvery": 4,
+    "accent": 1.16,
+    "jitter": 0.08,
+    "streamSpacing": 40,
+    "burstSpacing": 34,
+    "streamShape": "curved,linear,curved,linear,curved,curved,curved,curved,curved,curved",
+    "sliderShape": "curve,curve,curve,curve,curve,curve,line,line,s,s",
+    "sv": 0.97,
+    "nc": "pattern",
+    "refSliders": "keep"
+  },
+  "measures": {
+    "objetsParSeconde": 4.07, "partSliders": 0.41, "partKickSliders": 0.05, "comboMoyen": 4.5,
+    "jumpPx_p25_p75_p90": [135, 212, 246],
+    "angles_aller-retour_triangle_carre_large_lineaire": [0.34, 0.51, 0.10, 0.04, 0.00], "rotationMemeSens": 0.63,
+    "streamLongueur_p50_p90": [3, 7], "plusLongStreamMedian": 9,
+    "rythme": "1/2 70%, 1/4 23%, 1/1 2%, autre 1%, 2/3 1%",
+    "cellules": "s--. x.x. s--- x.s- -.x. ---. -.s- xxxx x.xx x...",
+    "mesuresTypes": ["s--.|s--.|x.x.|s--.", "s--.|s--.|x.x.|x.s-", "s---|----|-.x.|s--.", "s--.|s--.|x.x.|x.x.", "s---|s--.|x.x.|s--.", "---.|s--.|x.x.|x.x.", "---.|s--.|x.x.|s--.", "s---|-.x.|s--.|s--."],
+    "styles": "jump 36, hybride 15, stream 7, tech 6"
+  },
+  "sources": ["3R2 - Adventure Starts Here (Sped Up Ver.) [Akitoshi's Ancient Mist] (5.83*)", "AKINO with bless4 - Yuki no Youni [Akitoshi's Extra] (5.16*)", "AliA - impulse [Akitoshi's Extreme] (6.06*)", "AmaLee - Santa Senpai (Cut Ver.) [Akitoshi's Expert] (5.22*)", "Aqours - Aozora Jumping Heart [Akitoshi's Extreme!!] (6.48*)", "BABYMETAL - Divine Attack - Shingeki - (Cut Ver.) [Akitoshi's Extreme] (5.93*)", "ClariS - border (TV Size) [Akitoshi's Extra] (5.13*)", "cosMo@BousouP - Last Piece ni Shukufuku to Eikou o [Akitoshi's EXPERT] (6.64*)", "DECO*27 - First Storm feat. Hatsune Miku [Akitoshi's Insane] (5.14*)", "DM DOKURO - SAVE (Encore) [Akitoshi's Extra] (5.74*)", "Draw the Emotional - Sad spring [Akitoshi's Expert] (5.93*)", "Foreground Eclipse - From Under Cover (Caught Up In A Love Song) [Akitoshi's Extreme] (6.63*)", "Foreground Eclipse - I Bet You'll Forget That Even If You Noticed That [Akitoshi's Extreme] (6.56*)", "Foreground Eclipse - Storytellers [Akitoshi's Extra] (5.96*)", "Foreground Eclipse - Truths, Ironies, The Secret Lyrics [Akitoshi's Expert] (6.02*)", "Gekidan Hitotose - Curtain Call!!!!! [Akitoshi's Expert] (6.02*)", "Goku Rakujo-kai - Oato ga Yoroshikutte... yo! (TV Size) [Akitoshi's Extreme!] (5.61*)", "HAG - Colorful [Akitoshi's Extra] (5.74*)", "HO-KAGO TEA TIME - Kira Kira Days [Akitoshi's Extra] (5.77*)", "HO-KAGO TEA TIME - Tenshi ni Fureta yo! (Asterisk DnB Remix) [Akitoshi's Insane] (5.04*)", "ILLENIUM - Eyes Wide Shut (with Avril Lavigne & Travis Barker) (Cut Ver.) [Akitoshi's Expert] (5.15*)", "KANA-BOON - Song of the Dead (TV Size) [Akitoshi's Light Extra] (5.02*)", "Kano - Dear Brave (TV Size) [Akitoshi's Extra] (5.45*)", "Kano - Sakura no Zenya [Akitoshi's Insane] (4.88*)", "Kawada Mami - as x sist ~Amae Beta na Watashi Nari ni~ [Ex] (5.49*)", "Kawada Mami - as x sist ~Amae Beta na Watashi Nari ni~ [Insane] (4.80*)", "Kawada Mami - Hishoku no Sora (TV Size) [Akitoshi's Crimson Sky] (5.55*)", "Kawada Mami - Serment [Akitoshi's Extra] (6.71*)", "Kawada Mami - u/n (Cut Ver.) [Akitoshi's Insane] (4.57*)", "kessoku band - Guitar to Kodoku to Aoi Hoshi [Akitoshi's Extreme] (6.53*)", "KISIDA KYODAN & THE AKEBOSI ROCKETS - Tensei Shitara Ken Deshita (TV Size) [Akitoshi's Expert] (5.55*)", "Last Note. feat. mirin - Fake out [Akitoshi's Extra] (5.78*)", "LilDeuceDeuce - EVERYBODY DO THE FLOP [Akitoshi's Extra] (5.83*)", "LiSA - Datte Atashi no Hero. -TV ver.- [Akitoshi's Insane] (5.11*)", "LiSA - Thrill, Risk, Heartless [Akitoshi's Insane] (5.21*)", "Mika Kobayashi - Through My Blood [Akitoshi's Insane] (4.88*)", "Mio Yamazaki - Noise (English ver.) [Expert] (5.67*)", "Mio Yamazaki - Noise (English ver.) [Extreme] (6.96*)", "MYTH & ROID - Paradisus-Paradoxum [Akitoshi's Extra] (5.71*)", "Niji no Conquistador - Zutto Summer de Koishiteru [Akitoshi's Extreme] (6.60*)"]
+}

@@ -1,0 +1,184 @@
+{
+    "outputDir":  "<dossier de travail>\\osu-maps-generees\\Nail Gun + Crazy Banger (Julaaaan Mashup) - Penguin Jumps",
+    "osz":  "Charlie Darker \u0026 Far Too Loud + Kagetora. - Nail Gun + Crazy Banger (Julaaaan Mashup) (Claude)",
+    "background":  "<dossier de travail>\\osu-mapping-workspace\\nail-gun-crazy-banger\\base\\PIDGEON.jpg",
+    "creator":  "Claude",
+    "mode":  "uniform",
+    "tags":  "inspired_by:PENGUINS_(waywern2012) linear_cross-screen",
+    "targets":  [
+                    {
+                        "stars":  8,
+                        "name":  "Rivets",
+                        "source":  "<dossier de travail>\\osu-mapping-workspace\\online\\nail-gun-crazy-banger\\aligne\\3309354 [LazerDynamiX\u0027s Speed Basher].osu",
+                        "starOffset":  0.12,
+                        "minScale":  0.8,
+                        "maxScale":  1.3,
+                        "splice":  [
+                                       {
+                                           "from":  "<dossier de travail>\\osu-mapping-workspace\\online\\penguins-sur-mashup\\aligne\\Kagetora. - Crazy banger (waywern2012) [PENGUINS].osu",
+                                           "startMs":  46489,
+                                           "endMs":  71989
+                                       }
+                                   ],
+                        "difficulty":  {
+                                           "CS":  4,
+                                           "OD":  9.3,
+                                           "AR":  9.8,
+                                           "HP":  5
+                                       },
+                        "sections":  [
+                                         {
+                                             "link":  "snake",
+                                             "spacing":  115,
+                                             "angle":  0,
+                                             "notes":  4,
+                                             "turn":  9,
+                                             "endMs":  29989,
+                                             "rowStart":  -110,
+                                             "startMs":  23989,
+                                             "pattern":  "lines",
+                                             "rowStep":  80
+                                         }
+                                     ]
+                    },
+                    {
+                        "stars":  8.5,
+                        "name":  "Nail Gun",
+                        "source":  "<dossier de travail>\\osu-mapping-workspace\\online\\nail-gun-crazy-banger\\aligne\\3010329 [quantumvortex\u0027s Unstoppable Banger].osu",
+                        "starOffset":  0.01,
+                        "minScale":  0.7,
+                        "maxScale":  1.25,
+                        "splice":  [
+                                       {
+                                           "from":  "<dossier de travail>\\osu-mapping-workspace\\online\\penguins-sur-mashup\\aligne\\Kagetora. - Crazy banger (waywern2012) [PENGUINS].osu",
+                                           "startMs":  46489,
+                                           "endMs":  71989
+                                       }
+                                   ],
+                        "difficulty":  {
+                                           "CS":  3.6,
+                                           "OD":  9.5,
+                                           "AR":  9.9,
+                                           "HP":  5
+                                       },
+                        "sections":  [
+                                         {
+                                             "link":  "return",
+                                             "spacing":  95,
+                                             "angle":  0,
+                                             "notes":  4,
+                                             "turn":  8,
+                                             "endMs":  41989,
+                                             "rowStart":  -120,
+                                             "startMs":  35989,
+                                             "pattern":  "lines",
+                                             "rowStep":  115
+                                         }
+                                     ]
+                    },
+                    {
+                        "stars":  9,
+                        "name":  "Crazy Banger",
+                        "source":  "<dossier de travail>\\osu-mapping-workspace\\nail-gun-crazy-banger\\base\\Charlie Darker \u0026 Far Too Loud + Kagetora. - Nail Gun + Crazy Banger (Julaaaan Mashup) (Claude) [base].osu",
+                        "starOffset":  0.33,
+                        "minScale":  0.6,
+                        "maxScale":  1.25,
+                        "difficulty":  {
+                                           "CS":  3,
+                                           "OD":  9.7,
+                                           "AR":  10,
+                                           "HP":  5
+                                       },
+                        "sections":  [
+                                         {
+                                             "link":  "alternate",
+                                             "spacing":  100,
+                                             "angle":  15,
+                                             "notes":  4,
+                                             "turn":  10,
+                                             "endMs":  83989,
+                                             "startMs":  77989,
+                                             "pattern":  "lines",
+                                             "rowStep":  125
+                                         }
+                                     ]
+                    },
+                    {
+                        "stars":  9.5,
+                        "name":  "Penguin Artillery",
+                        "source":  "<dossier de travail>\\osu-mapping-workspace\\online\\nail-gun-crazy-banger\\aligne\\3010829 [None1637\u0027s NJbSSaHS].osu",
+                        "starOffset":  0.53,
+                        "minScale":  0.6,
+                        "maxScale":  1.25,
+                        "splice":  [
+                                       {
+                                           "from":  "<dossier de travail>\\osu-mapping-workspace\\online\\penguins-sur-mashup\\aligne\\Kagetora. - Crazy banger (waywern2012) [PENGUINS].osu",
+                                           "startMs":  46489,
+                                           "endMs":  71989
+                                       }
+                                   ],
+                        "difficulty":  {
+                                           "CS":  3.2,
+                                           "OD":  9.8,
+                                           "AR":  10,
+                                           "HP":  5
+                                       },
+                        "sections":  [
+                                         {
+                                             "rotate":  52,
+                                             "endMs":  35989,
+                                             "spacing":  120,
+                                             "ring":  0.95,
+                                             "pattern":  "cross",
+                                             "phase":  190,
+                                             "notes":  3,
+                                             "startMs":  29989
+                                         }
+                                     ]
+                    },
+                    {
+                        "stars":  10,
+                        "name":  "Absolute Banger",
+                        "source":  "<dossier de travail>\\osu-mapping-workspace\\online\\nail-gun-crazy-banger\\aligne\\3012839 [CursorDance\u0027s Can\u0027t Stop Won\u0027t Stop].osu",
+                        "starOffset":  0.46,
+                        "minScale":  0.6,
+                        "maxScale":  1.25,
+                        "splice":  [
+                                       {
+                                           "from":  "<dossier de travail>\\osu-mapping-workspace\\online\\penguins-sur-mashup\\aligne\\Kagetora. - Crazy banger (waywern2012) [PENGUINS].osu",
+                                           "startMs":  46489,
+                                           "endMs":  71989
+                                       }
+                                   ],
+                        "difficulty":  {
+                                           "CS":  3.6,
+                                           "OD":  10,
+                                           "AR":  10,
+                                           "HP":  5
+                                       },
+                        "sections":  [
+                                         {
+                                             "link":  "alternate",
+                                             "spacing":  140,
+                                             "angle":  -20,
+                                             "notes":  4,
+                                             "turn":  12,
+                                             "endMs":  29989,
+                                             "startMs":  23989,
+                                             "pattern":  "lines",
+                                             "rowStep":  125
+                                         },
+                                         {
+                                             "rotate":  58,
+                                             "endMs":  106489,
+                                             "spacing":  125,
+                                             "ring":  0.9,
+                                             "pattern":  "cross",
+                                             "phase":  225,
+                                             "notes":  2,
+                                             "startMs":  101989
+                                         }
+                                     ]
+                    }
+                ]
+}

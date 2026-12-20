@@ -1,0 +1,32 @@
+{
+  "label": "Lasse",
+  "maps": 172,
+  "stars": { "median": 5.31, "min": 1.56, "max": 8.44 },
+  "bpm": 197,
+  "difficulty": { "HP": 5, "CS": 4, "OD": 8, "AR": 9, "SM": 1.6 },
+  "defaults": {
+    "jumpSpacing": 152,
+    "jumpShape": "triangle,sharp,square,wide,triangle,sharp,square,triangle,sharp",
+    "shapeEvery": 4,
+    "accent": 1.28,
+    "jitter": 0.14,
+    "streamSpacing": 40,
+    "burstSpacing": 34,
+    "streamShape": "curved,linear,curved,linear,curved,curved,curved,curved,curved,curved",
+    "sliderShape": "curve,curve,curve,curve,line,line,line,s,s,s",
+    "sv": 0.99,
+    "nc": "pattern",
+    "refSliders": "keep"
+  },
+  "measures": {
+    "objetsParSeconde": 3.90, "partSliders": 0.42, "partKickSliders": 0.06, "comboMoyen": 4.0,
+    "jumpPx_p25_p75_p90": [113, 197, 245],
+    "angles_aller-retour_triangle_carre_large_lineaire": [0.33, 0.34, 0.18, 0.13, 0.02], "rotationMemeSens": 0.57,
+    "streamLongueur_p50_p90": [3, 7], "plusLongStreamMedian": 7,
+    "rythme": "1/2 56%, 1/4 28%, 1/1 10%, 1/3 1%, 2/1 1%",
+    "cellules": "s--. s--- x.x. x... ---. x.s- -.s- -.x. -... ----",
+    "mesuresTypes": ["x.x.|x.x.|x.x.|x.x.", "s---|----|----|-...", "s---|-...|s---|-...", "s---|-.x.|s--.|s--.", "s---|-.s-|---.|s--.", "s--.|s--.|s--.|s--.", "s---|-.s-|---.|x...", "s---|-.s-|---.|x.x."],
+    "styles": "jump 37, hybride 36, tech 27, stream 24, standard 24, slider/flow 24"
+  },
+  "sources": ["40mP feat. yuikonnu - Ame to Asphalt [Lasse's Extra] (5.44*)", "-45 - System Sun [Hard] (3.68*)", "-45 - System Sun [Insane] (4.92*)", "96neko - Buriki no Dance [Advanced] (2.49*)", "96neko - Buriki no Dance [Delusion] (6.11*)", "96neko - Buriki no Dance [Expert] (6.22*)", "96neko - Buriki no Dance [Hard] (3.70*)", "96neko - Buriki no Dance [Insane] (5.30*)", "96neko - Buriki no Dance [Normal] (2.13*)", "ABSOLUTE CASTAWAY - Shinsou Shintouron [Extra] (6.18*)", "ABSOLUTE CASTAWAY - Shinsou Shintouron [Hard] (3.72*)", "ABSOLUTE CASTAWAY - Shinsou Shintouron [Insane] (5.19*)", "ABSOLUTE CASTAWAY - Shinsou Shintouron [Petal] (6.85*)", "AIHISNA - Seisou Shoujo no Chuuyuu Gensoukyoku [Illusion] (8.44*)", "Ayaponzu* - Streaming Heart [Ambiguity] (6.52*)", "Ayaponzu* - Streaming Heart [Easy] (1.90*)", "Ayaponzu* - Streaming Heart [Expert] (5.55*)", "Ayaponzu* - Streaming Heart [Extra] (6.12*)", "Ayaponzu* - Streaming Heart [Hard] (3.50*)", "Ayaponzu* - Streaming Heart [Insane] (5.17*)", "Ayaponzu* - Streaming Heart [Normal] (2.54*)", "Ayumi. - Deciding the future [Extra] (6.16*)", "Ayumi. - Deciding the future [Hard] (3.93*)", "Ayumi. - Deciding the future [Insane] (5.06*)", "Ayumi. - Deciding the future [Normal] (2.73*)", "Ayumi. - Deciding the future [Resolve] (7.06*)", "BUD VIRGIN LOGIC - x Senritsu -Schlehit Melodie- [Lasse's Bud Light Extra] (6.95*)", "Camellia feat. Nanahira - Bassdrop Freaks (2018 \"Redrop\" ver.) [Lasse's Extra] (6.11*)", "ClariS - SHIORI (TV Size) [Lasse's Expert] (5.89*)", "Colors*Slash - Colors Power ni Omakasero! [Lasse's Extra] (5.96*)", "Denkishiki Karen Ongaku Shuudan - Aoki Kodoku [Agony] (6.67*)", "Denkishiki Karen Ongaku Shuudan - Distorted Pain [Despair] (6.31*)", "Denkishiki Karen Ongaku Shuudan - Natsu no Owari [Easy] (1.93*)", "Denkishiki Karen Ongaku Shuudan - Natsu no Owari [Hard] (3.77*)", "Denkishiki Karen Ongaku Shuudan - Natsu no Owari [Insane] (4.51*)", "Denkishiki Karen Ongaku Shuudan - Natsu no Owari [Normal] (2.44*)", "Denkishiki Karen Ongaku Shuudan - Natsu no Owari (Soleily Remix) [Conclusion] (5.89*)", "Denkishiki Karen Ongaku Shuudan - Natsu no Owari (Soleily Remix) [Easy] (1.72*)", "Denkishiki Karen Ongaku Shuudan - Natsu no Owari (Soleily Remix) [Hard] (3.24*)", "Denkishiki Karen Ongaku Shuudan - Natsu no Owari (Soleily Remix) [Insane] (4.79*)"]
+}

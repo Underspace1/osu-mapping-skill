@@ -1,0 +1,32 @@
+{
+  "label": "Monstrata (4+)",
+  "maps": 77,
+  "stars": { "median": 5.60, "min": 3.93, "max": 12.12 },
+  "bpm": 175,
+  "difficulty": { "HP": 5, "CS": 4, "OD": 8, "AR": 9.2, "SM": 1.77 },
+  "defaults": {
+    "jumpSpacing": 163,
+    "jumpShape": "sharp,triangle,square,wide,sharp,triangle,sharp,triangle,sharp,triangle",
+    "shapeEvery": 4,
+    "accent": 1.29,
+    "jitter": 0.14,
+    "streamSpacing": 52,
+    "burstSpacing": 44,
+    "streamShape": "curved,linear,zigzag,curved,curved,curved,curved,curved,curved,curved",
+    "sliderShape": "curve,curve,curve,curve,line,line,line,line,line,s",
+    "sv": 1.05,
+    "nc": "pattern",
+    "refSliders": "keep"
+  },
+  "measures": {
+    "objetsParSeconde": 4.40, "partSliders": 0.49, "partKickSliders": 0.28, "comboMoyen": 4.3,
+    "jumpPx_p25_p75_p90": [138, 198, 245],
+    "angles_aller-retour_triangle_carre_large_lineaire": [0.45, 0.38, 0.10, 0.06, 0.01], "rotationMemeSens": 0.63,
+    "streamLongueur_p50_p90": [3, 6], "plusLongStreamMedian": 10,
+    "rythme": "1/2 45%, 1/4 45%, 1/3 3%, 1/1 3%, autre 1%",
+    "cellules": "s--. x.x. s-s- s--- -.x. xxxx x.s- s--x -.s- ---.",
+    "mesuresTypes": ["s--.|s--.|s--.|s--.", "x.x.|x.x.|x.x.|x.x.", "s---|-.x.|s--.|s--.", "s--.|x.s-|-.x.|s--.", "xxxx|xxxx|xxxx|xxxx", "s--.|s--.|x.x.|x.x.", "s---|-.s-|---.|s--.", "s---|s---|s---|s---"],
+    "styles": "jump 26, stream 20, hybride 15, tech 13, standard 2, slider/flow 1"
+  },
+  "sources": ["Asterisk - Rain [Monsoon] (5.90*)", "BABYMETAL - Road of Resistance [Rebellion] (7.83*)", "BABYMETAL - Tales of The Destinies [Predator] (8.29*)", "BLUE ENCOUNT - HOPE [INSANE] (5.69*)", "BLUE ENCOUNT - HOPE [NINO'S EXTRA] (7.03*)", "BLUE ENCOUNT - HOPE [SURVIVOR] (7.84*)", "Brian The Sun - Lonely Go! (TV Size) [Monstrata's Insane] (4.55*)", "Camellia - Chimera Dragons [DRAGON] (12.12*)", "CHiCO with HoneyWorks - Pride Kakumei [Darkness] (5.63*)", "CHiCO with HoneyWorks - Pride Kakumei [Insane] (4.58*)", "Chihara Minori - Aitakatta Sora [Dream World] (5.45*)", "ClariS - SHIORI -TV size mix- [Apex] (5.24*)", "ClariS - SHIORI -TV size mix- [Expert] (5.34*)", "ClariS - SHIORI -TV size mix- [Extra] (5.35*)", "Co shu Nie - asphyxia (TV edit) [Expert] (5.48*)", "Co shu Nie - asphyxia (TV edit) [Extra] (5.07*)", "Co shu Nie - asphyxia (TV edit) [Extreme] (6.01*)", "Co shu Nie - asphyxia (TV edit) [Insane] (5.11*)", "Co shu Nie - asphyxia (TV edit) [Light Insane] (4.14*)", "Co shu Nie - asphyxia (TV edit) [Schadenfreude] (6.12*)", "Co shu Nie - ZETTAI ZETSUMEI [Minerva] (6.79*)", "Creepy Nuts - Otonoke (TV Size) [Monstrata's A-L-I-E-N Expert] (5.82*)", "Dancing Dolls - monochrome(Asterisk Makina Remix) [Scythe] (5.79*)", "DAOKO x Kenshi Yonezu - Uchiage Hanabi [Pyrotechnic] (4.61*)", "dj TAKA - quaver [Monstrata's Ultimate Crescendo] (6.82*)", "EGOIST - KABANERI OF THE IRON FORTRESS (TV Edit) [Insane] (4.28*)", "EGOIST - KABANERI OF THE IRON FORTRESS (TV Edit) [Iron] (5.48*)", "Elmo and Cookie Monster - Cookie-Butter-Choco-Cookie [Cookie-Triangle-Spicy-Cookie] (4.50*)", "Elmo and Cookie Monster - Cookie-Butter-Choco-Cookie [Extra] (4.48*)", "Elmo and Cookie Monster - Cookie-Butter-Choco-Cookie [Insane] (4.19*)", "FLOW - GO!!! ~NARUTO OPENING MIX~ [Extra] (5.45*)", "FLOW - GO!!! ~NARUTO OPENING MIX~ [Fighting Dreamers] (5.97*)", "ginkiha - EOS (kamome sano rmx) [Stardust] (6.00*)", "KASAI HARCORES - Trinity Homerun [HOW2LOLI'S INSANE] (5.26*)", "KASAI HARCORES - Trinity Homerun [ICEKALT'S EXTRA] (7.23*)", "KASAI HARCORES - Trinity Homerun [STRIKE THREE] (9.05*)", "LiSA - ADAMAS (TV Size) [Monstrata's Insane] (4.51*)", "LiSA - ADAMAS (TV Size) [Monstrata's Night Sky] (5.76*)", "LiSA - Datte Atashi no Hero. -TV ver.- [Insane] (5.01*)", "LiSA - Datte Atashi no Hero. -TV ver.- [Plus Ultra] (5.71*)"]
+}

@@ -1,0 +1,32 @@
+{
+  "label": "Luscent (4+)",
+  "maps": 62,
+  "stars": { "median": 5.88, "min": 3.94, "max": 9.16 },
+  "bpm": 174,
+  "difficulty": { "HP": 5, "CS": 4, "OD": 8, "AR": 9, "SM": 1.7 },
+  "defaults": {
+    "jumpSpacing": 173,
+    "jumpShape": "sharp,triangle,square,wide,sharp,triangle,square,wide,sharp,triangle,sharp",
+    "shapeEvery": 4,
+    "accent": 1.41,
+    "jitter": 0.18,
+    "streamSpacing": 44,
+    "burstSpacing": 37,
+    "streamShape": "curved,linear,zigzag,curved,curved,curved,curved,curved,curved,curved",
+    "sliderShape": "curve,curve,curve,curve,curve,line,s,s,s,s",
+    "sv": 1,
+    "nc": "pattern",
+    "refSliders": "keep"
+  },
+  "measures": {
+    "objetsParSeconde": 5.15, "partSliders": 0.23, "partKickSliders": 0.09, "comboMoyen": 5.1,
+    "jumpPx_p25_p75_p90": [130, 220, 267],
+    "angles_aller-retour_triangle_carre_large_lineaire": [0.35, 0.29, 0.18, 0.15, 0.03], "rotationMemeSens": 0.64,
+    "streamLongueur_p50_p90": [3, 10], "plusLongStreamMedian": 17,
+    "rythme": "1/4 49%, 1/2 43%, 1/3 3%, 1/1 2%, autre 1%",
+    "cellules": "x.x. s--. xxxx s--- x.xx xxx. x.s- -.x. x... ---.",
+    "mesuresTypes": ["xxxx|xxxx|xxxx|xxxx", "x.x.|x.x.|x.x.|x.x.", "s--.|s--.|s--.|s--.", "xxxx|xxxx|xxxx|xxx.", "s---|-.x.|s--.|s--.", "xxxx|xxxx|xxx.|xxxx", "x.xx|x.xx|x.xx|x.xx", "s--.|xxx.|s--.|xxx."],
+    "styles": "stream 31, hybride 18, jump 8, tech 5"
+  },
+  "sources": ["25-ji, Nightcord de. x Hatsune Miku - Bad Apple!! feat. SEKAI [Luscent's Lunatic] (3.94*)", "-45 - Dogra Magra [AKUMA] (5.76*)", "-45 - Dogra Magra [Insane] (4.63*)", "455-38B - G e n g a o z o [A n o t h e r] (8.57*)", "455-38B - G e n g a o z o [B e g i n n e r] (8.33*)", "Asaka - Eternal Star [Eternity] (5.34*)", "Aso Natsuko - More-more LOVERS!! [CO!] (6.17*)", "BUTAOTOME - Masshiro na Kutsu [Expert] (6.67*)", "BUTAOTOME - Masshiro na Kutsu [Extra] (5.19*)", "BUTAOTOME - Tanoshii Sensou no Uta [Luscent's Extra Stage] (5.55*)", "Conagusuri - Karakasa Funtouki! ~Lactoferrin no Hate e~ [Luscent's Extra Stage] (5.54*)", "Cranky - Rave 2 Rave [luscent] (6.82*)", "dj TAKA feat. AiMEE - True Blue [Luscent's Insane] (5.20*)", "EPICA - Wings of Freedom [Alis Libertatis] (5.57*)", "Five Hammer - fffff [Forte fortissississimo] (7.91*)", "Gram vs. Yooh - Apocalypse [Ragnarok] (9.16*)", "GRANRODEO - Modern Strange Cowboy [39'C] (5.60*)", "Green Day - Bang Bang [Luscent's Extreme] (7.79*)", "HACHI - MATRYOSHKA [Expert] (7.38*)", "Hatsunetsumiko's - I Wish (2018 re-recording) [Lunatic] (5.15*)", "IOSYS - Heartful Nekoromancer (Edit ver.) [Lunatic] (4.58*)", "IOSYS - Hinarin no Yakui Kankei (Edit ver.) [Kuru-kurunatic] (7.11*)", "KINEMA106 - Crazy Soldier [Insane] (5.86*)", "Kinjishi - Nageki no Ki [Another] (5.16*)", "kors k - SigSig [Luscent's Insane] (4.59*)", "Kotone - PUNISHMENT [Collab Expert] (7.84*)", "Kucchi (DARKSIDE APPROACH) - Yakumo >>JOINT STRUGGLE (2019 Update) [Luscent's Boundary Extra] (6.67*)", "LamazeP - PoPiPo (Ryu* Remix) feat. Hatsune Miku [Vegetable Juice] (5.88*)", "Minstrel - Yotogibanashi no Kamikakushi [Evening Star] (8.30*)", "Morimori Atsushi - Txxs or get the fxxk out!! [Extra Stage] (7.62*)", "Rche - Todestrieb [Luscent's Insane] (5.26*)", "R-note - Desire Shooting [Lunatic] (5.18*)", "Ryu* - Plan 8 [Another] (6.29*)", "Ryu* - Plan 8 [Black Another] (7.07*)", "Sampling Masters MEGA - Rotter Tarmination [Another] (7.23*)", "senya - Kasoku Suru Koi wa Dare mo Tomerarenai [Lunatic] (4.97*)", "senya - Kimiiro Subliminal [Luscent's Lunatic] (5.38*)", "senya - Tokuiten no Kaibutsuteki Kanjou [Extra Stage] (5.44*)", "Shimotsuki Haruka - Rengoku [Purgatory] (5.52*)", "SHK - Flight of the Bumblebee (RST Classic) [Luscent's Extra] (6.41*)"]
+}

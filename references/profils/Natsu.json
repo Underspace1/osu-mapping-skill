@@ -1,0 +1,32 @@
+{
+  "label": "Natsu",
+  "maps": 81,
+  "stars": { "median": 4.21, "min": 1.56, "max": 8.57 },
+  "bpm": 195,
+  "difficulty": { "HP": 5, "CS": 4, "OD": 7, "AR": 8, "SM": 1.6 },
+  "defaults": {
+    "jumpSpacing": 158,
+    "jumpShape": "sharp,triangle,square,wide,sharp,triangle,sharp,triangle,sharp,triangle",
+    "shapeEvery": 4,
+    "accent": 1.20,
+    "jitter": 0.08,
+    "streamSpacing": 52,
+    "burstSpacing": 44,
+    "streamShape": "curved,linear,curved,curved,curved,curved,curved,curved,curved,curved",
+    "sliderShape": "curve,curve,curve,curve,curve,line,line,line,line,s",
+    "sv": 1,
+    "nc": "pattern",
+    "refSliders": "keep"
+  },
+  "measures": {
+    "objetsParSeconde": 2.82, "partSliders": 0.53, "partKickSliders": 0.07, "comboMoyen": 3.7,
+    "jumpPx_p25_p75_p90": [122, 195, 235],
+    "angles_aller-retour_triangle_carre_large_lineaire": [0.40, 0.40, 0.10, 0.07, 0.03], "rotationMemeSens": 0.62,
+    "streamLongueur_p50_p90": [3, 9], "plusLongStreamMedian": 3,
+    "rythme": "1/2 55%, 1/4 29%, 1/1 13%, 1/3 1%, 1/8 1%",
+    "cellules": "s--. s--- x.x. -... x... ---- -.s- ---. x.s- -.x.",
+    "mesuresTypes": ["s---|-...|s---|-...", "s--.|s--.|s--.|s--.", "s---|----|----|-...", "s---|----|-...|x...", "x.x.|x.x.|x.x.|x.x.", "s---|-.x.|s---|-...", "s---|-.s-|---.|x...", "x...|x...|x...|x..."],
+    "styles": "slider/flow 26, tech 15, stream 14, jump 10, hybride 9, standard 7"
+  },
+  "sources": ["AKINO from bless4 - MIIRO [Natsu's Normal] (2.56*)", "Aoi Eir - IGNITE (Shanditus Remix) [Natsu's Easy] (1.69*)", "Apink - U You [Easy] (1.73*)", "Apink - U You [Normal] (2.39*)", "Apink - U You [Our Pink World] (2.95*)", "BLACKPINK - AS IF IT'S YOUR LAST [Advanced] (2.63*)", "BLACKPINK - AS IF IT'S YOUR LAST [Hard] (3.67*)", "BLACKPINK - AS IF IT'S YOUR LAST [Insane] (5.10*)", "BLACKPINK - AS IF IT'S YOUR LAST [Normal] (1.86*)", "BLACKPINK - AS IF IT'S YOUR LAST [RIDE OR DIE] (6.31*)", "BLACKPINK - BOOMBAYAH [Advanced] (2.72*)", "BLACKPINK - BOOMBAYAH [Insane] (4.34*)", "BLACKPINK - BOOMBAYAH [Normal] (1.77*)", "BLACKPINK - BOOMBAYAH [OPPA] (7.57*)", "cosMo@Bousou-P feat.Otomachi Una - DETEIKEEEE!!!! [GET OUT!!!!] (8.57*)", "Dreamcatcher - Chase Me [Easy] (1.98*)", "Dreamcatcher - Chase Me [Extra] (5.08*)", "Dreamcatcher - Chase Me [Hard] (3.27*)", "Dreamcatcher - Chase Me [Insane] (4.31*)", "Dreamcatcher - Chase Me [Nightmare] (7.22*)", "Dreamcatcher - Chase Me [Normal] (2.46*)", "Dreamcatcher - Scar [Darkness] (7.99*)", "FELT - New World [Illusion] (7.16*)", "FELT - New World [Lunatic] (5.69*)", "FELT - New World [Normal] (2.38*)", "Foreground Eclipse - I Bet You'll Forget That Even If You Noticed That [Natsu's Easy] (1.94*)", "Girl's Day - Ring My Bell [Easy] (1.76*)", "Girl's Day - Ring My Bell [Expert] (5.57*)", "Girl's Day - Ring My Bell [Hard] (3.17*)", "Girl's Day - Ring My Bell [Insane] (4.43*)", "Girl's Day - Ring My Bell [Normal] (2.24*)", "Girl's Day - Ring My Bell [Ring Ring Ring] (6.94*)", "Girls' Generation - Gee [Advanced] (2.71*)", "Girls' Generation - Gee [Pink me up] (6.43*)", "Hanatan - Airman ga Taosenai (SOUND HOLIC Ver.) [Hard] (4.00*)", "Hanatan - Airman ga Taosenai (SOUND HOLIC Ver.) [Insane] (5.67*)", "Hanatan - Airman ga Taosenai (SOUND HOLIC Ver.) [Normal] (2.30*)", "Hanatan - Romeo and Cinderella [Natsu's Hard] (3.80*)", "Haruna Luna - Overfly [Natsu's Insane] (4.27*)", "Ito Kanako - Sky of Twilight [Stairway To Heaven] (7.64*)"]
+}

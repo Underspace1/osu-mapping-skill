@@ -1,0 +1,32 @@
+{
+  "label": "Hayakou",
+  "maps": 73,
+  "stars": { "median": 7.93, "min": 2.52, "max": 12.50 },
+  "bpm": 240,
+  "difficulty": { "HP": 4, "CS": 3.8, "OD": 10, "AR": 10, "SM": 2 },
+  "defaults": {
+    "jumpSpacing": 263,
+    "jumpShape": "sharp,triangle,sharp,triangle,sharp,triangle,sharp,sharp,sharp,sharp",
+    "shapeEvery": 4,
+    "accent": 1.18,
+    "jitter": 0.09,
+    "streamSpacing": 76,
+    "burstSpacing": 65,
+    "streamShape": "curved,zigzag,linear,curved,curved,curved,curved,curved,curved,curved",
+    "sliderShape": "curve,curve,curve,curve,line,line,line,line,line,s,s",
+    "sv": 1.01,
+    "nc": "half",
+    "refSliders": "keep"
+  },
+  "measures": {
+    "objetsParSeconde": 5.55, "partSliders": 0.30, "partKickSliders": 0.15, "comboMoyen": 2.7,
+    "jumpPx_p25_p75_p90": [205, 322, 366],
+    "angles_aller-retour_triangle_carre_large_lineaire": [0.70, 0.27, 0.02, 0.01, 0.00], "rotationMemeSens": 0.62,
+    "streamLongueur_p50_p90": [4, 14], "plusLongStreamMedian": 6,
+    "rythme": "1/2 63%, 1/4 27%, 1/1 4%, 1/3 2%, 2/3 1%",
+    "cellules": "x.x. s--. s--- xxxx s-s- x... ---- -.x. x.s- xxs-",
+    "mesuresTypes": ["x.x.|x.x.|x.x.|x.x.", "s--.|s--.|s--.|s--.", "s--.|x.x.|x.x.|x.x.", "s--.|s--.|x.x.|x.x.", "s--.|s--.|s--.|x.x.", "x.x.|x.x.|s--.|s--.", "x.x.|x.x.|x.x.|s--.", "s---|-.x.|x.x.|x.x."],
+    "styles": "jump 46, stream 12, hybride 6, tech 5, standard 2, slider/flow 2"
+  },
+  "sources": ["BlackY - ULT!MATE END [CATACLYSM] (12.50*)", "Camellia feat. Nanahira - Kizuitara Shunkashuutou (Cut Ver.) [Hayakou's Eternal] (8.25*)", "Dua Lipa - Good In Bed (Nightcore & Cut Ver.) [Hayakou's Bad In Bed] (7.17*)", "Gomitaro - Take A Hint (Nightcore Amen Edit & Cut Ver.) [CS 3.5] (7.75*)", "Gomitaro - Take A Hint (Nightcore Amen Edit & Cut Ver.) [Mentos] (7.97*)", "grizzlypng - haromachi clover [EX] (7.43*)", "Himeringo - Yotsuya-san ni Yoroshiku (Cut Ver.) [Hayakou's Extra] (6.22*)", "HO-KAGO TEA TIME - Fuwa Fuwa Time (TV Size) [Hayakou's Extra] (4.99*)", "HO-KAGO TEA TIME - Kira Kira Days (Hayakou Bootleg) [Hayakou's Extreme] (6.90*)", "HO-KAGO TEA TIME - Kira Kira Days (Hayakou Bootleg) [Shiawase!] (7.21*)", "Icon For Hire - Make a Move (Hayakou Bootleg) [Hayakou's Bootleg] (7.21*)", "IOSYS - Endless Tewi-ma Park [Endless Jumps] (8.34*)", "Iyowa feat. KAFU - Kyu-kurarin (Hayakou Bootleg) [CS 3.5] (8.40*)", "Iyowa feat. KAFU - Kyu-kurarin (Hayakou Bootleg) [Emptiness] (8.58*)", "katagiri - Songs Compilation [CS 3.5] (8.60*)", "katagiri - Songs Compilation [Marathon] (8.82*)", "kessoku band - ano band (yuuni Bootleg) [showtime cs 3.5] (9.59*)", "kessoku band - ano band (yuuni Bootleg) [showtime] (9.77*)", "kessoku band - ano band (yuuni Bootleg) [streamn't cs 3.5] (9.16*)", "kessoku band - ano band (yuuni Bootleg) [streamn't] (9.31*)", "kessoku band - Guitar to Kodoku to Aoi Hoshi (Hayakou Bootleg) [Expert] (5.97*)", "kessoku band - Guitar to Kodoku to Aoi Hoshi (Hayakou Bootleg) [Showtime!] (9.52*)", "kessoku band - Guitar to Kodoku to Aoi Hoshi (TV Size) [Showtime!] (6.60*)", "Knapsack - Difficulties Getting Out of Bed [I wanna sleep in] (8.41*)", "luminous2 - clarity rmx <cut ver.> (hayakou bootleg) [peder] (7.78*)", "lumious2 - clarity rmx (hayakou bootleg) (cut ver.) [hayakou's bootleg] (6.90*)", "lumious2 - clarity rmx <cut ver.> (hayakou bootleg) [hayakou] (6.78*)", "lumious2 - clarity rmx <cut ver.> (hayakou bootleg) [lord megatonr] (7.35*)", "lumious2 - clarity rmx <cut ver.> (hayakou bootleg) [omekyu forgot to take his meds] (8.97*)", "lumious2 - clarity rmx <cut ver.> (hayakou bootleg) [Shiggy] (6.79*)", "lumious2 - clarity rmx <cut ver.> (hayakou bootleg) [yary] (6.56*)", "MIMI feat. Hatsune Miku - Mizuoto to Curtain (Hayakou Bootleg) [CS 3.5] (6.21*)", "MIMI feat. Hatsune Miku - Mizuoto to Curtain (Hayakou Bootleg) [Dreams] (6.36*)", "Mio Yamazaki - Noise (Hayakou Bootleg) [Beautiful World] (8.30*)", "Mio Yamazaki - Noise (Hayakou Bootleg) [CS 3.5] (8.13*)", "Mrs. GREEN APPLE - Ao to Natsu (katagiri Bootleg) (Sped Up Ver.) [Hayakou's Extra] (5.95*)", "Mrs. GREEN APPLE - Ao to Natsu (katagiri Bootleg) (Sped Up Ver.) [Blue Summer] (7.90*)", "Mrs. GREEN APPLE - Ao to Natsu (katagiri Bootleg) (Sped Up Ver.) [CS 3.5] (7.72*)", "Mrs. GREEN APPLE - Inferno (Hayakou Bootleg) [Latom] (7.93*)", "Mrs. Green Apple - StaRt (Katagiri Remix) (Sped Up Ver.) [A Fresh StaRt] (7.44*)"]
+}

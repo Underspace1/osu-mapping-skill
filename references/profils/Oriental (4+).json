@@ -1,0 +1,32 @@
+{
+  "label": "Oriental (4+)",
+  "maps": 68,
+  "stars": { "median": 5.97, "min": 3.82, "max": 10.54 },
+  "bpm": 192,
+  "difficulty": { "HP": 2, "CS": 4, "OD": 8, "AR": 9, "SM": 1.6 },
+  "defaults": {
+    "jumpSpacing": 122,
+    "jumpShape": "wide,square,triangle,wide,square,wide,wide,wide,wide",
+    "shapeEvery": 4,
+    "accent": 1.23,
+    "jitter": 0.12,
+    "streamSpacing": 8,
+    "burstSpacing": 10,
+    "streamShape": "stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked",
+    "sliderShape": "curve,curve,curve,curve,curve,curve,curve,curve,line,s",
+    "sv": 1,
+    "nc": "measure",
+    "refSliders": "short-to-circles"
+  },
+  "measures": {
+    "objetsParSeconde": 11.24, "partSliders": 0.00, "partKickSliders": 0.03, "comboMoyen": 14.9,
+    "jumpPx_p25_p75_p90": [97, 143, 173],
+    "angles_aller-retour_triangle_carre_large_lineaire": [0.04, 0.14, 0.25, 0.57, 0.01], "rotationMemeSens": 0.65,
+    "streamLongueur_p50_p90": [129, 577], "plusLongStreamMedian": 593,
+    "rythme": "1/4 97%, 1/2 2%, 1/3 1%, 1/1 0%, >2 0%",
+    "cellules": "xxxx x... s--. s--- ---. x.x. ---- x.s- -.s- -.x.",
+    "mesuresTypes": ["xxxx|xxxx|xxxx|xxxx", "x...|x...|x...|x...", "x...|....|x...|....", "----|----|----|----", "x.x.|s--.|x.x.|s--.", "s---|-.s-|---.|x.x.", "s--.|x.s-|-.x.|x.x.", "xxxx|xxxx|xxxx|xxx."],
+    "styles": "stream 63, jump 2, slider/flow 2, tech 1"
+  },
+  "sources": ["Hommarju feat. Latte - masterpiece [Oriental's Insane] (4.95*)", "Kitamura Eri - Psychological Mental Health [Oriental's Hard] (3.82*)", "seatrus - Stargaze Station [Oriental's Light Insane] (4.08*)", "THE ORAL CIGARETTES - 5150 [Oriental's Hard] (3.88*)", "Various Artist - Oriental's Long Stream Practice & Training Maps [BPM135 Cling Cling] (4.30*)", "Various Artist - Oriental's Long Stream Practice & Training Maps [BPM140 Identity Part 4] (4.46*)", "Various Artist - Oriental's Long Stream Practice & Training Maps [BPM145 Video Game Girl (ft. viewtifulday)] (4.57*)", "Various Artist - Oriental's Long Stream Practice & Training Maps [BPM150 Tenkuu no Yoake] (4.74*)", "Various Artist - Oriental's Long Stream Practice & Training Maps [BPM155 Imademo...] (4.89*)", "Various Artist - Oriental's Long Stream Practice & Training Maps [BPM160 AXION] (5.05*)", "Various Artist - Oriental's Long Stream Practice & Training Maps [BPM163 Gimme! Gimme! Gimme! (Nightcore Mix)] (5.13*)", "Various Artist - Oriental's Long Stream Practice & Training Maps [BPM165 Red Zone] (5.20*)", "Various Artist - Oriental's Long Stream Practice & Training Maps [BPM167 HAELEQUIN] (5.25*)", "Various Artist - Oriental's Long Stream Practice & Training Maps [BPM168 MENDES] (5.28*)", "Various Artist - Oriental's Long Stream Practice & Training Maps [BPM170 Oblivion] (5.36*)", "Various Artist - Oriental's Long Stream Practice & Training Maps [BPM171 Light up My Love] (5.40*)", "Various Artist - Oriental's Long Stream Practice & Training Maps [BPM172 perditus paradisus] (5.43*)", "Various Artist - Oriental's Long Stream Practice & Training Maps [BPM173 FLOWER] (5.47*)", "Various Artist - Oriental's Long Stream Practice & Training Maps [BPM175 Tower Of Heaven (You Are Slaves)] (5.53*)", "Various Artist - Oriental's Long Stream Practice & Training Maps [BPM176 Hana Kagerou] (5.55*)", "Various Artist - Oriental's Long Stream Practice & Training Maps [BPM177 Force of Wind] (5.58*)", "Various Artist - Oriental's Long Stream Practice & Training Maps [BPM178 Almagest] (5.60*)", "Various Artist - Oriental's Long Stream Practice & Training Maps [BPM179 Arousing] (5.62*)", "Various Artist - Oriental's Long Stream Practice & Training Maps [BPM180 Neurotoxin] (5.66*)", "Various Artist - Oriental's Long Stream Practice & Training Maps 2 [BPM181 Sakura Reflection] (5.70*)", "Various Artist - Oriental's Long Stream Practice & Training Maps 2 [BPM182 Hanairo Biyori] (5.73*)", "Various Artist - Oriental's Long Stream Practice & Training Maps 2 [BPM183 Mind Mapping (kors k mix)] (5.77*)", "Various Artist - Oriental's Long Stream Practice & Training Maps 2 [BPM184 circles!] (5.80*)", "Various Artist - Oriental's Long Stream Practice & Training Maps 2 [BPM185 Akasha] (5.83*)", "Various Artist - Oriental's Long Stream Practice & Training Maps 2 [BPM186 Last Remote - Type gamma] (5.85*)", "Various Artist - Oriental's Long Stream Practice & Training Maps 2 [BPM187 Illumiscape] (5.88*)", "Various Artist - Oriental's Long Stream Practice & Training Maps 2 [BPM188 Claiomh Solais] (5.90*)", "Various Artist - Oriental's Long Stream Practice & Training Maps 2 [BPM189 Dynasty] (5.94*)", "Various Artist - Oriental's Long Stream Practice & Training Maps 2 [BPM190 Supernova] (5.97*)", "Various Artist - Oriental's Long Stream Practice & Training Maps 2 [BPM191 BLUE DRAGON] (6.00*)", "Various Artist - Oriental's Long Stream Practice & Training Maps 2 [BPM192 Akasagarbha] (6.03*)", "Various Artist - Oriental's Long Stream Practice & Training Maps 2 [BPM193 Shinsekai] (6.07*)", "Various Artist - Oriental's Long Stream Practice & Training Maps 2 [BPM194 caramel heaven] (6.10*)", "Various Artist - Oriental's Long Stream Practice & Training Maps 2 [BPM195 Be Back ON!] (6.13*)", "Various Artist - Oriental's Long Stream Practice & Training Maps 2 [BPM196 Oceanus] (6.17*)"]
+}

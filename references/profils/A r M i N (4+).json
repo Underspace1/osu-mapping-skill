@@ -1,0 +1,32 @@
+{
+  "label": "A r M i N (4+)",
+  "maps": 57,
+  "stars": { "median": 5.56, "min": 4.15, "max": 6.56 },
+  "bpm": 184,
+  "difficulty": { "HP": 5.8, "CS": 3.8, "OD": 9, "AR": 9.2, "SM": 1.8 },
+  "defaults": {
+    "jumpSpacing": 215,
+    "jumpShape": "sharp,triangle,sharp,triangle,sharp,triangle,sharp,triangle,sharp,sharp",
+    "shapeEvery": 4,
+    "accent": 1.16,
+    "jitter": 0.10,
+    "streamSpacing": 48,
+    "burstSpacing": 41,
+    "streamShape": "curved,linear,curved,curved,curved,curved,curved,curved,curved,curved",
+    "sliderShape": "curve,curve,curve,curve,curve,line,line,line,line,s",
+    "sv": 1,
+    "nc": "pattern",
+    "refSliders": "keep"
+  },
+  "measures": {
+    "objetsParSeconde": 3.95, "partSliders": 0.36, "partKickSliders": 0.05, "comboMoyen": 3.9,
+    "jumpPx_p25_p75_p90": [180, 250, 283],
+    "angles_aller-retour_triangle_carre_large_lineaire": [0.57, 0.38, 0.04, 0.00, 0.00], "rotationMemeSens": 0.65,
+    "streamLongueur_p50_p90": [3, 6], "plusLongStreamMedian": 5,
+    "rythme": "1/2 80%, 1/4 15%, autre 2%, 1/1 2%, 2/3 1%",
+    "cellules": "x.x. s--. s--- x.s- -.x. -.s- ---. x... xxxx ----",
+    "mesuresTypes": ["x.x.|x.x.|x.x.|x.x.", "s--.|s--.|x.x.|x.x.", "s--.|s--.|x.x.|s--.", "s---|-.x.|s--.|s--.", "s---|-.s-|---.|s--.", "s--.|s--.|s--.|s--.", "x.x.|s--.|x.x.|s--.", "s--.|x.x.|x.x.|x.x."],
+    "styles": "jump 48, hybride 4, stream 3, standard 1, tech 1"
+  },
+  "sources": ["96neko - Uso no Hibana [A r M i N's Ultra] (6.13*)", "A r M i N - Horrible Bits [01000011 01100001 01110100 01100001 01100011 01101100 01111001 01110011 01101101] (6.56*)", "Aitsuki Nakuru - Monochrome Butterfly [A r M i N's Expert] (5.18*)", "Amatsuki - DORAEMON [A r M i N's Extra] (5.48*)", "ASIAN KUNG-FU GENERATION - Blood Circulator [A r M i N's Extra] (5.56*)", "Clifton David Broadbridge - Metal Fusion Theme (TV Size) [A r M i N's Extra] (5.07*)", "dj TAKA - quaver [A r M i N's Extra] (6.17*)", "Fujijo Seitokai Shikkou-bu - Best FriendS (GoldenWolf Edit) [A r M i N's Extra] (4.96*)", "HAG - Colorful [A r M i N's Extra] (5.55*)", "Hana - Sakura no Uta [A r M i N's Extra] (5.56*)", "Ian LeFeuvre - Johnny Test Theme (TV Size) [A r M i N's Game Controller] (5.62*)", "Icon For Hire - Make a Move (Speed Up Ver.) [A r M i N's Extra] (5.90*)", "Jeff Williams feat. Casey Lee Williams - Time to Say Goodbye (TV Size) [A r M i N's Extreme] (6.42*)", "Jessie J - Domino (Whippa Hardstyle Remix) (Sped Up & Cut Ver.) [A r M i N's Extra] (5.37*)", "KANA-BOON - Silhouette [A r M i N's Extra] (5.48*)", "kessoku band - Guitar to Kodoku to Aoi Hoshi (TV Size) [Loneliness] (6.40*)", "kis-kis - ne uchi (Cut Ver.) [Insane] (4.54*)", "kis-kis - ne uchi (Cut Ver.) [stop feeding me all this content, my head feels bloated] (6.11*)", "kis-kis - tinder (Cut Ver.) [looking for my love] (4.48*)", "Krewella - Say Goodbye (Sped Up & Cut Ver.) [A r M i N's Nightmare] (5.78*)", "LiSA - ADAMAS (TV Size) [A r M i N's EXTRA] (5.85*)", "LiSA - Kimi ni Pierrot [Extreme] (5.57*)", "mimimemeMIMI - CANDY MAGIC (TV Size) [A r M i N's Extra] (4.97*)", "Nanamori-chu * Goraku-bu - Acchu~ma Seishun! (TV Size) [A r M i N's Extra] (5.83*)", "nano - Star light, Star bright (TV Size) [Destiny] (6.09*)", "nano - Star light, Star bright (TV Size) [Insane] (4.39*)", "Ni-Sokkususu - Blade Dance [A r M i N's Extra] (5.60*)", "Nogizaka46 - Yubi Bouenkyou [Extreme] (5.55*)", "ONE OK ROCK - 20/20 [Another] (4.82*)", "ONE OK ROCK - 20/20 [Insane] (4.53*)", "ONE OK ROCK - Bombs away [Another] (4.55*)", "ONE OK ROCK - Cry out [Expert] (5.18*)", "ONE OK ROCK - Cry out [Insane] (4.15*)", "ONE OK ROCK - One by One [A r M i N's Extra] (5.49*)", "ONE OK ROCK - Take me to the top [Extra] (5.87*)", "ONE OK ROCK - The Beginning [hs] (4.47*)", "ONE OK ROCK - The Beginning [Nostalgia] (5.67*)", "ONE OK ROCK - We Are (Cut Ver.) [Young & Hopeless] (4.55*)", "ONE OK ROCK feat. Koie from Crossfaith, MAH from SiM, Masato from coldrain - Skyfall (Cut Ver.) [A r M i N's Extreme] (5.74*)", "Parry Gripp - I Wanna Guinea Pig For Christmas [A r M i N's Extra] (5.70*)"]
+}

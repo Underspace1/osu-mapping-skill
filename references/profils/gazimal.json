@@ -1,0 +1,32 @@
+{
+  "label": "gazimal",
+  "maps": 78,
+  "stars": { "median": 6.90, "min": 2.20, "max": 9.37 },
+  "bpm": 180,
+  "difficulty": { "HP": 5, "CS": 4, "OD": 9, "AR": 9.4, "SM": 1.8 },
+  "defaults": {
+    "jumpSpacing": 184,
+    "jumpShape": "triangle,sharp,square,wide,triangle,sharp,triangle,sharp,triangle,sharp",
+    "shapeEvery": 4,
+    "accent": 1.43,
+    "jitter": 0.24,
+    "streamSpacing": 53,
+    "burstSpacing": 45,
+    "streamShape": "curved,stacked,linear,curved,curved,curved,curved,curved,curved,curved,curved",
+    "sliderShape": "curve,curve,curve,curve,curve,line,line,line,s,s",
+    "sv": 1.2,
+    "nc": "pattern",
+    "refSliders": "keep"
+  },
+  "measures": {
+    "objetsParSeconde": 5.30, "partSliders": 0.34, "partKickSliders": 0.37, "comboMoyen": 4.4,
+    "jumpPx_p25_p75_p90": [141, 230, 273],
+    "angles_aller-retour_triangle_carre_large_lineaire": [0.37, 0.40, 0.14, 0.08, 0.01], "rotationMemeSens": 0.62,
+    "streamLongueur_p50_p90": [4, 10], "plusLongStreamMedian": 25,
+    "rythme": "1/4 62%, 1/2 30%, 1/1 2%, 1/3 2%, 1/6 1%",
+    "cellules": "x.x. s--- xxxx s--. s-s- x.s- x... ---. x.xx s--x",
+    "mesuresTypes": ["xxxx|xxxx|xxxx|xxxx", "x.x.|x.x.|x.x.|x.x.", "s---|----|----|-...", "s-s-|s-s-|s-s-|s-s-", "s--.|x.x.|x.x.|x.x.", "x...|x...|x...|x...", "----|----|----|----", "s---|----|-...|x..."],
+    "styles": "stream 33, tech 19, hybride 18, jump 4, slider/flow 2, standard 2"
+  },
+  "sources": ["44teru-k - F.I [Crisis] (7.87*)", "44teru-k - F.I [ex] (7.40*)", "44teru-k - F.I [HS] (5.22*)", "Ado - RuLe [gazimal's ExTrA] (6.76*)", "Adust Rain - Misery Song [Collab Hard] (4.03*)", "Adust Rain - Misery Song [Misery] (7.33*)", "Amala feat. Kasane Teto - Lie [No solution] (7.56*)", "Asaka - Eternal Star [gazimal's Insane] (5.04*)", "Asriel - Chronus [Abyss] (8.04*)", "Asriel - Nights of Blood [Abyss] (7.58*)", "Ayane - Arrival of Tears [Scar of Lacrima] (7.15*)", "Ayane - Endless Tears... [Point of Arrival] (6.50*)", "Bridear - End Of Sorrow [Awakening] (7.64*)", "Chicala Lpis - Blackest Luxury Car [VIP] (5.95*)", "Coalamode. - Nanairo Symphony [Melody] (5.27*)", "Dragon Guardian - Ankoku Butoukai [Seraph] (6.73*)", "DystopiaGround - AugoEidEs [AbySs] (8.26*)", "EGOIST - Namae no Nai Kaibutsu [Encounter] (6.28*)", "ELFENSJoN - ARIADNE [Freezing tears SC22 Ver.] (6.98*)", "ELFENSJoN - ARIADNE [Freezing tears] (6.98*)", "ELFENSJoN - Gensou wa Aoki Tsuki to Narite [Luminus] (7.96*)", "FAKE TYPE. - FAKE LAND [ra ta ta ta ta ta ta ta ta] (7.12*)", "Fukunaga Yoru - Hitohira no, Daisuki o, [I wish,] (6.48*)", "gmtn. (witch's slave) - furioso melodia [Depth] (7.80*)", "halca - Darekare Scramble [gazimal's Extra] (6.59*)", "Hotaru Murasaki - Owarinaki Tsumi no Koukyoukyoku [gazimal's Extreme] (6.97*)", "i.o - Aoiro Step [gazimal's Expert] (6.03*)", "Iwami Takashi - ONE-MAN CIRCUS [gazimal's EXPERT] (6.00*)", "Kairiki bear feat. Hatsune Miku - Darling Dance (Hiiragi Magnetite Remix) [Darling Dirty Dummy] (7.00*)", "kessoku band - UNITE [gazimal's Extra] (6.67*)", "KINEMA106 - kiga-A [depth-K] (7.66*)", "Kitamura Eri - Psychological Mental Health [gazimal's Expert] (6.41*)", "konore - Kiga to Hougyoku [Everywhere with you!] (6.72*)", "KOTOKO - INFINITE SKY [Infinite Orbits] (7.20*)", "Kuro feat. Kasane Teto SV - Kyouka Ranman [SweeToxins] (7.13*)", "Maneki Kecak - Atashi no Nokori Zenbu Ageru [Epilogue] (7.37*)", "MARETU - Baby Eater Battle [Hitsounds] (4.73*)", "MARETU - Baby Eater Battle [Sacrilege] (8.28*)", "Metomate - Gaikan no Prominence [gazimal's Extra] (6.11*)", "MiddleIsland - Drastic [wring family Collab Extra] (7.60*)"]
+}

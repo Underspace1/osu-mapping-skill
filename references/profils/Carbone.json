@@ -1,0 +1,32 @@
+{
+  "label": "Carbone",
+  "maps": 93,
+  "stars": { "median": 8.15, "min": 5.43, "max": 9.74 },
+  "bpm": 138,
+  "difficulty": { "HP": 4, "CS": 4, "OD": 9.6, "AR": 9.8, "SM": 3 },
+  "defaults": {
+    "jumpSpacing": 425,
+    "jumpShape": "sharp,triangle,sharp,triangle,sharp,triangle,sharp,sharp,sharp,sharp",
+    "shapeEvery": 4,
+    "accent": 1.20,
+    "jitter": 0.12,
+    "streamSpacing": 361,
+    "burstSpacing": 307,
+    "streamShape": "curved,curved,curved,curved,curved,curved,curved,curved,curved,curved",
+    "sliderShape": "curve,curve,curve,curve,curve,line,line,line,s,s",
+    "sv": 1.13,
+    "nc": "half",
+    "refSliders": "keep"
+  },
+  "measures": {
+    "objetsParSeconde": 4.86, "partSliders": 0.23, "partKickSliders": 0.33, "comboMoyen": 3.3,
+    "jumpPx_p25_p75_p90": [356, 497, 540],
+    "angles_aller-retour_triangle_carre_large_lineaire": [0.68, 0.31, 0.01, 0.00, 0.00], "rotationMemeSens": 0.78,
+    "streamLongueur_p50_p90": [3, 15], "plusLongStreamMedian": 9,
+    "rythme": "1/2 55%, 1/4 41%, 1/3 2%, 1/1 1%, >2 0%",
+    "cellules": "x.x. xxxx s--. s--x s--- s-s- -.x. x... x.s- s-xx",
+    "mesuresTypes": ["x.x.|x.x.|x.x.|x.x.", "xxxx|xxxx|xxxx|xxxx", "s---|-.x.|x.x.|x.x.", "s--x|xxxx|xxxx|xxxx", "s--.|s--.|s--.|s--.", "s--.|x.x.|x.x.|x.x.", "x.x.|x.x.|s--.|s--.", "s--.|s--.|s---|-.x."],
+    "styles": "jump 46, stream 43, tech 3, hybride 1"
+  },
+  "sources": ["aespa - Better Things [Time Ticking] (8.60*)", "aespa - Hold On Tight [Twisted Fantasy] (9.33*)", "aespa - I'm Unhappy [Tell Me What You're Feeling] (7.05*)", "aespa - Supernova [Hyperstellar] (9.25*)", "aespa - Welcome To MY World [367pp] (6.53*)", "aespa - Welcome To MY World [AR8.5] (6.53*)", "aespa - Welcome To MY World [AR9] (6.53*)", "aespa - YEPPI YEPPI [Yeppi You Gonna Love] (8.48*)", "Apink - Boo [AR8.5] (5.55*)", "Apink - Boo [Love You. Love You.] (5.55*)", "Apink - Boo [Love You] (9.74*)", "APINK - NoNoNo [A Glimmer Of Hope] (8.48*)", "APRIL - LALALILALA [Dreaming] (8.74*)", "APRIL - Oh! my mistake [AR8.5] (6.51*)", "APRIL - Oh! my mistake [AR9] (6.51*)", "APRIL - Oh! my mistake [Love Way!] (6.51*)", "ARTMS - Virtual Angel [AR9] (7.53*)", "BABYMETAL - Divine Attack - Shingeki - [Move Forward] (8.52*)", "Baracuda - La Di Da (Nightcore Mix) [8.5] (7.28*)", "Baracuda - La Di Da (Nightcore Mix) [d[-_-]b] (7.28*)", "BLACKPINK - Lovesick Girls [Carbone's Born To Be Alone] (9.09*)", "CHUU - Howl [Mayday] (8.75*)", "CSR - Pop? Pop! [Popping] (8.46*)", "CSR - Shining Bright (Cut Ver.) [DELIGHT] (6.97*)", "Dreamcatcher - Chase Me [Dangerous] (7.34*)", "EL7Z UP - CHEEKY [Nothing You Can Do About It] (7.58*)", "fromis_9 - #menow [My World] (9.46*)", "fromis_9 - Feel Good (SECRET CODE) [Rainbow In The Sky] (8.84*)", "fromis_9 - LOVE BOMB [AR8.5] (7.32*)", "fromis_9 - LOVE BOMB [This Is What Real Aim Slop Looks Like] (7.32*)", "GFRIEND - Memoria [Blue Sky] (5.43*)", "ILLIT - Magnetic (Short Ver.) [Attraction] (9.23*)", "ILLIT - Magnetic (Short Ver.) [GranDSenpai] (6.33*)", "ILLIT - Midnight Fiction [diversion of the mind to imaginative activity as an escape from reality] (9.60*)", "ILLIT - Tick-Tack [Nice to see ya] (8.94*)", "ITZY - Bet On Me [Trust Me] (6.03*)", "ITZY - RINGO (Short Ver.) [I Am Gonna Be Free] (8.92*)", "ITZY - SNEAKERS [Put 'em Up] (8.44*)", "ITZY - WANNABE (Cut Ver.) [Just Wanna Be Me] (9.40*)", "IVE - Accendio [Spell] (9.07*)"]
+}

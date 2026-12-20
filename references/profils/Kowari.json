@@ -1,0 +1,32 @@
+{
+  "label": "Kowari",
+  "maps": 156,
+  "stars": { "median": 5.16, "min": 1.90, "max": 8.87 },
+  "bpm": 180,
+  "difficulty": { "HP": 5, "CS": 4, "OD": 8, "AR": 9, "SM": 1.7 },
+  "defaults": {
+    "jumpSpacing": 184,
+    "jumpShape": "sharp,triangle,square,wide,sharp,triangle,sharp,triangle,sharp,triangle",
+    "shapeEvery": 4,
+    "accent": 1.27,
+    "jitter": 0.13,
+    "streamSpacing": 47,
+    "burstSpacing": 40,
+    "streamShape": "curved,linear,curved,curved,curved,curved,curved,curved,curved",
+    "sliderShape": "curve,curve,curve,curve,curve,line,line,line,line,s",
+    "sv": 1,
+    "nc": "pattern",
+    "refSliders": "keep"
+  },
+  "measures": {
+    "objetsParSeconde": 3.75, "partSliders": 0.41, "partKickSliders": 0.10, "comboMoyen": 4.5,
+    "jumpPx_p25_p75_p90": [140, 227, 267],
+    "angles_aller-retour_triangle_carre_large_lineaire": [0.43, 0.39, 0.11, 0.06, 0.01], "rotationMemeSens": 0.64,
+    "streamLongueur_p50_p90": [3, 6], "plusLongStreamMedian": 5,
+    "rythme": "1/2 60%, 1/4 28%, 1/1 4%, 1/6 3%, 1/3 2%",
+    "cellules": "s--. x.x. s--- -.x. x.s- -.s- ---. x... x.xx xxxx",
+    "mesuresTypes": ["s---|-.x.|s--.|s--.", "s--.|s--.|s--.|s--.", "x.x.|x.x.|x.x.|x.x.", "s---|-.s-|---.|s--.", "s--.|s--.|x.x.|x.x.", "s---|-...|s---|-...", "s--.|s--.|x.x.|s--.", "s---|-.s-|---.|x..."],
+    "styles": "jump 62, stream 25, hybride 21, slider/flow 18, standard 17, tech 13"
+  },
+  "sources": ["Amatsuki - STARTRAiN [Kowari's Extra] (5.66*)", "Aoi Eir - INNOCENCE (TV Size) [Kowari's HARD] (3.64*)", "ATARASHII GAKKO! - SEISHUN WO KIRISAKU HADO [YOUTH] (7.58*)", "ave;new feat. Sakura Saori - Chouetsu Koi Shite Naisho*Mea!! -Saori no Tsuredesho? version- [Extreme (4WC ver.)] (7.83*)", "ave;new feat. Sakura Saori - Chouetsu Koi Shite Naisho*Mea!! -Saori no Tsuredesho? version- [Extreme] (7.94*)", "Avizura - Lucky Star [Stellarium] (6.11*)", "Brian Pickett feat. Graeme Cornies and Dawna Toews - Total Drama Island Theme Song (TV Size) [Kowari's Expert] (4.86*)", "BUTAOTOME - Heisei Kaisei Dottenshan [Kowari's Extra] (6.59*)", "BUTAOTOME - Tanoshii Sensou no Uta [iljaaz' Lunatic] (4.62*)", "BUTAOTOME - Tanoshii Sensou no Uta [Phantasm] (6.35*)", "Capi - Watashi, Idol Sengen [Kowari's Expert] (5.00*)", "Ceui - Hoshi Ori Yume Mirai [Celestial] (5.82*)", "Co shu Nie - ZETTAI ZETSUMEI (TV Size) [Kowari's Normal] (2.11*)", "Dempagumi.inc - Back! to the Future [Extreme] (8.39*)", "dj TAKA vs. TaQ - Colors - Trance Fusion Mix [Another] (6.82*)", "dj TAKA vs. TaQ - Colors - Trance Fusion Mix [Extra] (5.60*)", "dj TAKA vs. TaQ - Colors - Trance Fusion Mix [Extreme] (7.13*)", "dj TAKA vs. TaQ - Colors - Trance Fusion Mix [Hard] (3.78*)", "dj TAKA vs. TaQ - Colors - Trance Fusion Mix [Insane] (4.90*)", "dj TAKA vs. TaQ - Colors - Trance Fusion Mix [Normal] (2.27*)", "DJ TOTTO - Crystalia [Adularia] (8.87*)", "DJ TOTTO - Crystalia [Advanced] (2.86*)", "DJ TOTTO - Crystalia [Extra] (6.58*)", "DJ TOTTO - Crystalia [Extreme] (7.29*)", "DJ TOTTO - Crystalia [Hard] (3.62*)", "DJ TOTTO - Crystalia [Insane] (4.64*)", "DJ TOTTO - Crystalia [Normal] (2.04*)", "DJ TOTTO - Crystalia [Special] (8.30*)", "DM DOKURO - SAVE (Encore) [Kowari's Extra] (5.59*)", "DM DOKURO - SAVE (Encore) [Kowari's Extra] (5.59*)", "eyelis - Ginsekai [Hard] (3.90*)", "eyelis - Ginsekai [Insane] (4.96*)", "eyelis - Ginsekai [Normal] (2.49*)", "eyelis - Ginsekai [Shirayuki] (5.68*)", "FELT - Story [Lunatic] (5.31*)", "Fujiwara Chika (CV: Kohara Konomi) - Chikatto Chika Chika (TV Size) [Kowari's Normal] (2.39*)", "FujuniseikouyuuP - Sayonara Lechenaultia [Collab Hard] (3.87*)", "FujuniseikouyuuP - Sayonara Lechenaultia [Extra] (6.05*)", "Gesu no Kiwami Otome. - Otonatic [Kowari's Insane] (4.55*)", "Groove Coverage - Poison (Nightcore & Cut Ver.) [kowari's Insane] (4.79*)"]
+}

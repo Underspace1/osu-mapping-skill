@@ -1,0 +1,32 @@
+{
+  "label": "gwb",
+  "maps": 80,
+  "stars": { "median": 6.70, "min": 4.36, "max": 15.52 },
+  "bpm": 230,
+  "difficulty": { "HP": 4, "CS": 3.6, "OD": 9.4, "AR": 9.7, "SM": 1.7 },
+  "defaults": {
+    "jumpSpacing": 242,
+    "jumpShape": "sharp,triangle,sharp,triangle,sharp,triangle,sharp,sharp,sharp,sharp",
+    "shapeEvery": 4,
+    "accent": 1.20,
+    "jitter": 0.08,
+    "streamSpacing": 284,
+    "burstSpacing": 241,
+    "streamShape": "curved,zigzag,curved,curved,curved,curved,curved,curved,curved,curved",
+    "sliderShape": "curve,curve,curve,curve,line,line,line,s,s,s",
+    "sv": 1.06,
+    "nc": "half",
+    "refSliders": "keep"
+  },
+  "measures": {
+    "objetsParSeconde": 4.61, "partSliders": 0.40, "partKickSliders": 0.16, "comboMoyen": 3.4,
+    "jumpPx_p25_p75_p90": [194, 289, 335],
+    "angles_aller-retour_triangle_carre_large_lineaire": [0.67, 0.30, 0.02, 0.01, 0.00], "rotationMemeSens": 0.66,
+    "streamLongueur_p50_p90": [3, 10], "plusLongStreamMedian": 5,
+    "rythme": "1/2 68%, 1/4 25%, 1/1 3%, autre 1%, 1/8 1%",
+    "cellules": "s--. x.x. s--- -.x. ---. -.s- x.s- xxxx x... s-s-",
+    "mesuresTypes": ["x.x.|x.x.|x.x.|x.x.", "s---|-.x.|s--.|s--.", "s--.|s--.|s--.|s--.", "s---|-.s-|---.|s--.", "x.x.|x.x.|x.x.|s--.", "s---|-.x.|s---|-.x.", "s--.|x.x.|x.x.|x.x.", "s---|-.x.|s--.|x.x."],
+    "styles": "jump 56, stream 19, hybride 3, tech 2"
+  },
+  "sources": ["Ado - RuLe [gwb's Extra (w/ kippy)] (8.18*)", "APINK - NoNoNo (Sped Up & Cut Ver.) [grab my hand and run together] (7.72*)", "Bambee - Bumble Bee (Cut Ver.) [gwb's True Love for Atlas] (8.44*)", "BLACKPINK - JUMP (CUT VER.) [Oh look a jump map] (6.80*)", "Dua Lipa - Good In Bed (Nightcore & Cut Ver.) [wow] (7.77*)", "FLO - Cardboard Box (Happi Remix) (Sped Up & Cut Ver.) [Perfect Revenge] (6.17*)", "glass beach - bedroom community (Cut Ver.) [gwb's sitting alone on the floor of her bedroom] (8.06*)", "Hoang Thuy Linh - See Tinh (Sped Up & Cut Ver.) [nerf] (6.70*)", "Hoang Thuy Linh - See Tinh (Sped Up & Cut Ver.) [XD] (7.56*)", "i love you - my mother wants me dead (Sped Up and Cut Ver.) [gwb's pretty sure she wants me dead] (6.13*)", "Icon For Hire - Make a Move (Hayakou Bootleg) [gwb's Extra] (6.73*)", "ILLIT - Magnetic [Extreme] (6.24*)", "ILLIT - Magnetic [matcha latte] (7.83*)", "ILLIT - Magnetic (Short Ver.) [gwb's This song is goated] (8.53*)", "ITZY - Mafia In the morning (KOLEDJA Remix) [jump] (8.94*)", "ITZY - Mafia In the morning (KOLEDJA Remix) [nerf] (8.38*)", "IU - Good Day (Cut Ver.) [i'm in my dream] (8.91*)", "Iyowa feat. KAFU - Kyu-kurarin (Cut Ver.) [Serenity] (6.77*)", "Jeff Williams feat. Casey Lee Williams - Time to Say Goodbye (TV Size) [Expert] (5.52*)", "Jeff Williams feat. Casey Lee Williams - Time to Say Goodbye (TV Size) [Extra] (6.11*)", "Jeff Williams feat. Casey Lee Williams - Time to Say Goodbye (TV Size) [Extreme] (6.71*)", "Jeff Williams feat. Casey Lee Williams - Time to Say Goodbye (TV Size) [Ultra] (7.35*)", "Katakiri Rekka - Answer [gwb's Devilish Extra] (7.18*)", "Louis Cole - Blimp [gwb's ??????] (15.52*)", "Machico - TOMORROW (TV Size) [gwb's Let's face this unknown future together.] (8.21*)", "Meghan Trainor - Better When I'm Dancin' (Cut Ver.) [Expert] (6.16*)", "Meghan Trainor - Better When I'm Dancin' (Cut Ver.) [Extra] (6.22*)", "Meghan Trainor - Better When I'm Dancin' (Cut Ver.) [Extreme] (6.72*)", "Meghan Trainor - Better When I'm Dancin' (Cut Ver.) [Marathon] (7.12*)", "Michael Sembello - Maniac (Nightcore & Cut Ver.) [gwb's Extra] (5.48*)", "MORE MORE JUMP! x MEIKO - Kyu-kurarin [Serenity] (6.89*)", "Never Dull - Gypsy In My Mind (Disco Rave Edit 2022) (Sped Up & Cut Ver.) [gwb's insane] (4.52*)", "NewJeans - OMG [gwb's i'm going crazy, right?] (9.17*)", "Niji no Conquistador - Zutto Summer de Koishiteru (Cut Ver.) [gwb's Extravaganza] (7.34*)", "NMIXX - Blue Valentine [gwb's Insane] (4.46*)", "OxT - Clattanoia (TV Size) [browiec clone] (5.90*)", "Red Velvet - Ice Cream Cake (Cut Ver.) [Expert] (5.28*)", "Red Velvet - Ice Cream Cake (Cut Ver.) [Insane] (4.65*)", "Reol - No title -10 Years Later Edition- (Cut Ver.) [gwb's Extra] (5.52*)", "Shiggy Jr. - oyasumi [for korn osu [buffed]] (5.87*)"]
+}

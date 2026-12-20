@@ -1,0 +1,32 @@
+{
+  "label": "toybot",
+  "maps": 68,
+  "stars": { "median": 5.55, "min": 1.69, "max": 8.57 },
+  "bpm": 199,
+  "difficulty": { "HP": 5, "CS": 4, "OD": 8, "AR": 9.1, "SM": 1.7 },
+  "defaults": {
+    "jumpSpacing": 168,
+    "jumpShape": "sharp,triangle,square,wide,sharp,triangle,sharp,triangle,sharp",
+    "shapeEvery": 4,
+    "accent": 1.41,
+    "jitter": 0.19,
+    "streamSpacing": 48,
+    "burstSpacing": 41,
+    "streamShape": "curved,linear,zigzag,curved,curved,curved,curved,curved,curved,curved",
+    "sliderShape": "curve,curve,curve,curve,curve,line,line,line,s,s",
+    "sv": 1.03,
+    "nc": "pattern",
+    "refSliders": "keep"
+  },
+  "measures": {
+    "objetsParSeconde": 3.93, "partSliders": 0.48, "partKickSliders": 0.15, "comboMoyen": 3.8,
+    "jumpPx_p25_p75_p90": [128, 212, 265],
+    "angles_aller-retour_triangle_carre_large_lineaire": [0.40, 0.33, 0.15, 0.10, 0.02], "rotationMemeSens": 0.60,
+    "streamLongueur_p50_p90": [3, 7], "plusLongStreamMedian": 9,
+    "rythme": "1/2 52%, 1/4 34%, 1/1 8%, 1/3 2%, autre 1%",
+    "cellules": "s--- s--. x.x. x... -.x. x.s- ---. -... ---- -.s-",
+    "mesuresTypes": ["x.x.|x.x.|x.x.|x.x.", "s---|-.s-|---.|s--.", "s---|-.x.|s--.|s--.", "s---|-...|s---|-...", "s---|----|-...|....", "s--.|s--.|s--.|s--.", "s---|----|-...|x...", "s---|----|----|-..."],
+    "styles": "tech 18, jump 17, slider/flow 13, stream 10, hybride 7, standard 3"
+  },
+  "sources": ["32ki feat. Hatsune Miku & Kasane Teto - Mesmerizer [toybot's extra] (6.71*)", "32ki feat. Hatsune Miku & Kasane Teto - Mesmerizer [toybot's normal] (2.43*)", "AAAA vs. Frums - beepbit * futures [fast * forward] (7.92*)", "Aimer - twoface [insane] (4.49*)", "Aimer - twoface [normal] (2.47*)", "Aimer - twoface [unequal] (6.27*)", "Alfakyun. x Camellia - calling [toybot's Largo] (2.38*)", "Alkome - Mind Disorder [toybot's Expert] (6.15*)", "Astral Trip - Saigetsu (Koko & Satsuki ga Tenkomori's Sagyou Bougai Remix) [GOBLIN BONANZA] (7.08*)", "Ayalis - Ai o Chikaishi Hime Kazari [toybot's Insane] (5.22*)", "Ayaponzu* - Streaming Heart [toybot's Extra] (5.75*)", "Camellia - NUCLEAR-STAR [toybot's EXTRA] (6.59*)", "ClariS - Hitorigoto [toybot's Normal] (2.37*)", "ClariS - SHIORI [toybot's Insane] (5.36*)", "C-Show - On the FM [toybot's Extra] (6.21*)", "DECO*27 - Rabbit Hole feat. Hatsune Miku [*****] (7.65*)", "DECO*27 - Rabbit Hole feat. Hatsune Miku [Collab Hard] (3.70*)", "DECO*27 - Rabbit Hole feat. Hatsune Miku [Easy] (1.69*)", "DECO*27 - Rabbit Hole feat. Hatsune Miku [Normal] (2.39*)", "dj TAKA - V -conclusion- [Another] (4.87*)", "fhana - Wonder Stella [Starlight] (5.95*)", "Goose house - Hikaru nara [toybot's Normal] (2.53*)", "Hasegawa Daisuke - Uragirimono no Requiem (TV Size) [toybot's Insane] (5.22*)", "Jeff Williams - I'm The One (feat. Casey Lee Williams) [toybot's Extra] (5.70*)", "Kabocha - Draw me a map, Let me feel the tap [Extreme] (7.41*)", "Kabocha - Draw me a map, Let me feel the tap [Hard] (3.15*)", "kamome sano - Searchlight [toybot's Insane] (4.80*)", "keyyoung - Rainy Abyss [Scarlet] (8.03*)", "Krewella - Say Goodbye (Sped Up & Cut Ver.) [toybot's Insane] (4.47*)", "lasah - MOTHER [toybot's Another] (5.27*)", "LiSA - Gurenge feat. Un3h [ dj-Jo Remix ] TV Size [toybot's Expert] (5.18*)", "Lite Show Magic - TRICKL4SH 220 [toybot's 4NOTHER] (5.25*)", "Luschka - Kami no Kotoba [toybot's Insane] (5.63*)", "Maeda Jun x yanaginagi - Muteki no Soldier [Sacrifice] (7.64*)", "MIOYAMAZAKI - Noise [Collab Extra] (5.52*)", "MIOYAMAZAKI - Noise [Easy] (2.10*)", "MIOYAMAZAKI - Noise [Hard] (3.74*)", "MIOYAMAZAKI - Noise [Twilight] (6.54*)", "mirai akari - mirai to mirai [?] (7.70*)", "mirai akari - mirai to mirai [200bpm] (7.97*)"]
+}

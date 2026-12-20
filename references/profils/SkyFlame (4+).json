@@ -1,0 +1,32 @@
+{
+  "label": "SkyFlame (4+)",
+  "maps": 64,
+  "stars": { "median": 7.10, "min": 3.72, "max": 8.64 },
+  "bpm": 193,
+  "difficulty": { "HP": 5.4, "CS": 4, "OD": 9.2, "AR": 9.6, "SM": 1.9 },
+  "defaults": {
+    "jumpSpacing": 221,
+    "jumpShape": "sharp,triangle,square,sharp,triangle,sharp,triangle,sharp,triangle,sharp",
+    "shapeEvery": 4,
+    "accent": 1.23,
+    "jitter": 0.12,
+    "streamSpacing": 52,
+    "burstSpacing": 44,
+    "streamShape": "curved,linear,curved,curved,curved,curved,curved,curved,curved,curved",
+    "sliderShape": "curve,curve,curve,curve,curve,curve,line,line,line,s",
+    "sv": 1.02,
+    "nc": "pattern",
+    "refSliders": "keep"
+  },
+  "measures": {
+    "objetsParSeconde": 4.84, "partSliders": 0.30, "partKickSliders": 0.18, "comboMoyen": 4.2,
+    "jumpPx_p25_p75_p90": [171, 268, 313],
+    "angles_aller-retour_triangle_carre_large_lineaire": [0.46, 0.43, 0.08, 0.03, 0.00], "rotationMemeSens": 0.65,
+    "streamLongueur_p50_p90": [3, 7], "plusLongStreamMedian": 10,
+    "rythme": "1/2 66%, 1/4 29%, 1/1 3%, 1/3 1%, autre 0%",
+    "cellules": "x.x. s--. s--- x.s- -.x. xxxx x... -.s- ---. s-s-",
+    "mesuresTypes": ["x.x.|x.x.|x.x.|x.x.", "s---|-.x.|s--.|s--.", "xxxx|xxxx|xxxx|xxxx", "s--.|s--.|s--.|s--.", "s---|-.x.|x.x.|x.x.", "s--.|s--.|x.x.|x.x.", "x.x.|x.x.|x.x.|x.s-", "s---|-.x.|s---|-.x."],
+    "styles": "jump 29, hybride 24, slider/flow 5, stream 3, tech 3"
+  },
+  "sources": ["AliA - impulse [Emotions] (6.92*)", "AliA - impulse [Hard] (3.89*)", "angela - Otome no Route wa Hitotsu Janai! [Affection] (6.46*)", "angela - Otome no Route wa Hitotsu Janai! [SkyFlame's Affection] (6.46*)", "Aqours - Aozora Jumping Heart [Sunshine] (6.73*)", "Aqours - Kimeta yo Hand in Hand [SkyFlame's Unity] (7.44*)", "Aqours - Kimeta yo Hand in Hand [Unity] (7.44*)", "AZKi - Fake.Fake.Fake [Falsehood.] (8.18*)", "BUTAOTOME - Mesen [LOOKING] (8.05*)", "BUTAOTOME - Mesen [-Tourney EDIT Ver.-] (7.55*)", "Camellia - K.Y.A.F.A. [Massacre] (8.64*)", "DECO*27 - First Storm -Japanese Version- [Arigatou] (7.39*)", "Demetori - Shoujo Satori ~ Innumerable Eyes [SkyFlame's Lunatic] (5.47*)", "DragonForce - Razorblade Meltdown [Legend] (7.55*)", "Getty - METEOR BURST (Extend Mix) [Astral Explosion] (7.39*)", "Kawada Mami - Serment [Hard] (4.19*)", "Kurosaki Maon - Setsuna no Kajitsu [Utopia] (7.10*)", "Kusunoki Arisu (CV: Horinaka Yuki) - Owaranai Marionette [Destiny] (7.89*)", "Ling Yuan yousa - Shen De Sui Bo Zhu Liu [thank you, everyone] (7.43*)", "LIP x LIP - Chiisana Lion feat. Minami (CV: Toyonaga Toshiyuki) [SkyFlame's Extra] (5.97*)", "LiSA - confidence driver [Assurance] (6.93*)", "LiSA - EGOiSTiC SHOOTER [Aim Cup] (7.73*)", "LiSA - EGOiSTiC SHOOTER [Vainglorious] (7.14*)", "LiSA - Thrill, Risk, Heartless [Collab Hard] (3.72*)", "LiSA - Thrill, Risk, Heartless [Lethality OWC HR1 [cs4 edit]] (7.53*)", "LiSA - Thrill, Risk, Heartless [Lethality] (7.73*)", "livetune - glare (feat. Hatsune Miku) [SkyFlame's Extra] (6.94*)", "Mia REGINA - My Sweet Maiden [Incandescence] (8.32*)", "MIMI feat. Hatsune Miku & KAFU - Kuu ni Naru [MIKU SLIDERS] (8.49*)", "MIMI feat. Hatsune Miku & KAFU - Kuu ni Naru [Sorrows] (6.02*)", "Minamotoya feat. Kuroa* - Hana Kagerou (original extend) [Cherry Blossom Dream] (6.58*)", "MY FIRST STORY - Shuuen Requiem [cs4 [edit]] (6.64*)", "MY FIRST STORY - Shuuen Requiem [Expressionless] (6.71*)", "Nakanoke no Itsutsugo - Gotoubun no Katachi (TV Size) [SkyFlame's Insane] (4.81*)", "Nakanoke no Itsutsugo - Gotoubun no Kimochi [Extra: Nino] (6.20*)", "*namirin - Sakurairo Time Capsule [Eternal Sakura] (6.48*)", "Nanahoshi Kangengakudan - IMAGINARY LIKE THE JUSTICE [BURNING] (7.39*)", "Nino Nakano (CV: Ayana Taketatsu) - Suki yo ~Two Hearts~ [Affection] (5.14*)", "nonoc - Relive [Testament] (7.18*)", "Numakura Manami - Sakebe [Outcry] (7.35*)"]
+}

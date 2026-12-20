@@ -1,0 +1,32 @@
+{
+  "label": "Kuki (4+)",
+  "maps": 68,
+  "stars": { "median": 5.25, "min": 4.00, "max": 7.51 },
+  "bpm": 188,
+  "difficulty": { "HP": 5, "CS": 3.8, "OD": 9, "AR": 9.2, "SM": 1.8 },
+  "defaults": {
+    "jumpSpacing": 212,
+    "jumpShape": "sharp,triangle,sharp,triangle,sharp,triangle,sharp,triangle,sharp,sharp",
+    "shapeEvery": 4,
+    "accent": 1.13,
+    "jitter": 0.07,
+    "streamSpacing": 100,
+    "burstSpacing": 85,
+    "streamShape": "curved,zigzag,linear,curved,zigzag,curved,curved,curved,curved,curved,curved",
+    "sliderShape": "curve,curve,curve,curve,curve,line,line,line,line,s",
+    "sv": 0.95,
+    "nc": "pattern",
+    "refSliders": "keep"
+  },
+  "measures": {
+    "objetsParSeconde": 3.87, "partSliders": 0.41, "partKickSliders": 0.05, "comboMoyen": 4.2,
+    "jumpPx_p25_p75_p90": [172, 255, 291],
+    "angles_aller-retour_triangle_carre_large_lineaire": [0.61, 0.36, 0.03, 0.01, 0.00], "rotationMemeSens": 0.65,
+    "streamLongueur_p50_p90": [3, 6], "plusLongStreamMedian": 3,
+    "rythme": "1/2 79%, 1/4 14%, 1/1 2%, autre 2%, 2/3 1%",
+    "cellules": "s--. x.x. s--- -.x. x.s- -.s- ---. x... ---- xxxx",
+    "mesuresTypes": ["x.x.|x.x.|x.x.|x.x.", "s--.|s--.|x.x.|s--.", "s--.|s--.|x.x.|x.x.", "s--.|s--.|s--.|s--.", "s---|-.x.|s--.|s--.", "s---|-.x.|s--.|x.x.", "s--.|s--.|s---|-.x.", "s---|-.s-|---.|s--."],
+    "styles": "jump 59, stream 3, tech 2, hybride 2, slider/flow 1, standard 1"
+  },
+  "sources": ["A r M i N - Horrible Bits [Kuki's Extra] (5.98*)", "Aimer - SPARK-AGAIN (TV Size) [Kuki's Insane] (4.37*)", "Aitsuki Nakuru - Monochrome Butterfly (Cut Ver.) [Kuki's Colorful] (5.60*)", "Altermis & takehirotei & Violet Delta - Christmas Slop [Kuki's Expert+] (5.25*)", "AmaLee - Santa Senpai (Cut Ver.) [Kuki's Extra] (5.27*)", "Amatsuki - DORAEMON [Kuki's Insane ft. browiec] (4.34*)", "Apollo - Brazil [Kuki's Extra] (6.17*)", "Avril Lavigne - Break Of A Heartache [Kuki's Extreme] (6.62*)", "Bowling For Soup - Today is Gonna be a Great Day (TV Size) [Kuki's Extra] (5.10*)", "Brad Breeck - Gravity Falls Theme Song (TV Size) [Kuki's Extra] (4.70*)", "Bridgit Mendler, Adam Hicks, Naomi Scott and Hayley Kiyoko - Determinate (Nightcore & Cut Ver.) [Kuki's Expert] (4.84*)", "Carly Rae Jepsen - I Really Like You (sped up ver.) [Kuki's Extra] (7.45*)", "carolesdaughter - My Mother Wants Me Dead [Kuki's Extra] (5.22*)", "chano & 40mP - Natsukoi Hanabi (Sped Up Ver.) [Kuki's Insane] (4.17*)", "Chloe Adams - Last Christmas (Nightcore Mix) [Kuki's Expert] (4.46*)", "ChouCho - BLESS YoUr NAME (TV Size) [Kuki's Extra] (5.50*)", "Demi Lovato - Heart Attack (Rock Ver.) (Nightcore & Cut Ver.) [Kuki's Extreme] (6.02*)", "DIALOGUE+ - Hajimete no Kakumei! (TV Size) [Kuki's Expert!] (5.46*)", "Dizzy Sunfist - Decided (TV Size) [Kuki's Extra] (5.95*)", "DM DOKURO - SAVE (Encore) [Kuki's Extra] (5.10*)", "Drop - Granat [Kuki's Expert] (4.86*)", "Geri Halliwell - It's Raining Men [Kuki's Got News For You!] (6.98*)", "Groove Coverage - Poison (Nightcore & Cut Ver.) [Kuki's Extra] (5.23*)", "Hechizeros Band x Koji Kondo - El Sonidito x Athletic Theme (DitzyFlama Mashup) [Kuki's CHEESY ENCHILADAS] (5.57*)", "Himeringo - Yotsuya-san ni Yoroshiku (Cut Ver.) [Kuki's Extra] (7.00*)", "HoneyWorks - Miraizu feat. Aida Miou (CV: Toyosaki Aki) (Cut Ver.) [Kuki's Extra] (5.15*)", "Hoshi Syoko (CV: Matsuda Satsumi) - Zettai Tokken Shuchou Shimasu! Hoshi Syoko Solo Remix (Cut Ver.) [Kuki's Privilege!] (6.51*)", "Ian LeFeuvre - Johnny Test Theme (TV Size) [Kuki's Lab Rat] (5.20*)", "Ito Kashitaro - Setsuna Plus [Kuki's Melody] (4.48*)", "Jeff Williams feat. Casey Lee Williams - Time to Say Goodbye (TV Size) [Kuki's Extreme] (6.77*)", "KANA-BOON - Song of the Dead (TV Size) [Kuki's Living Dead] (5.18*)", "Kano - Cherry Pop (Cut Ver.) [Kuki's Extra] (5.21*)", "katagiri - Reso*nyan*ce Fever [Kuki's Hard] (4.00*)", "Kawada Mami - u/n (Cut Ver.) [Kuki's Extra] (5.48*)", "Last Note. feat. mirin - Fake out [Kuki's Extreme] (6.62*)", "Linkin Park - The Emptiness Machine (Cut Ver.) [Kuki's Extra] (5.29*)", "LVTHER - Some Kind Of Magic (feat. MYZICA) (Cut Ver.) [Kuki's Promises] (4.64*)", "Mayu Maeshima - No Man's Dawn (TV Size) [Kuki's Colors of Evening Sky] (5.10*)", "Michael Sembello - Maniac (Nightcore & Cut Ver.) [Kuki's Expert] (4.87*)", "mimimemeMIMI - Harebare Fanfare (TV Size) [Kuki's Happiness] (5.28*)"]
+}

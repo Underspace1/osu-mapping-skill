@@ -1,0 +1,32 @@
+{
+  "label": "Smoke (4+)",
+  "maps": 40,
+  "stars": { "median": 5.46, "min": 4.12, "max": 6.58 },
+  "bpm": 190,
+  "difficulty": { "HP": 5.4, "CS": 3.8, "OD": 9, "AR": 9.2, "SM": 1.8 },
+  "defaults": {
+    "jumpSpacing": 208,
+    "jumpShape": "sharp,triangle,sharp,triangle,sharp,triangle,sharp,sharp,sharp",
+    "shapeEvery": 4,
+    "accent": 1.16,
+    "jitter": 0.08,
+    "streamSpacing": 169,
+    "burstSpacing": 144,
+    "streamShape": "curved,zigzag,curved,curved,curved,curved,curved,curved,curved,curved",
+    "sliderShape": "curve,curve,curve,curve,curve,line,line,line,s,s",
+    "sv": 0.96,
+    "nc": "pattern",
+    "refSliders": "keep"
+  },
+  "measures": {
+    "objetsParSeconde": 3.87, "partSliders": 0.49, "partKickSliders": 0.06, "comboMoyen": 4.4,
+    "jumpPx_p25_p75_p90": [170, 253, 301],
+    "angles_aller-retour_triangle_carre_large_lineaire": [0.60, 0.33, 0.04, 0.03, 0.00], "rotationMemeSens": 0.64,
+    "streamLongueur_p50_p90": [3, 5], "plusLongStreamMedian": 3,
+    "rythme": "1/2 76%, 1/4 14%, autre 6%, 1/1 2%, 2/3 1%",
+    "cellules": "s--. x.x. s--- -.x. x.s- ---. -.s- ---- -... s--x",
+    "mesuresTypes": ["s--.|s--.|s--.|s--.", "s---|-.x.|s--.|s--.", "s--.|s--.|x.x.|s--.", "x.x.|x.x.|x.x.|x.x.", "s--.|s--.|x.s-|-.x.", "s--.|s--.|x.x.|x.x.", "s---|s--.|s---|s--.", "s---|s---|x.s-|-.x."],
+    "styles": "jump 36, stream 2, tech 1, slider/flow 1"
+  },
+  "sources": ["Aimer - SPARK-AGAIN (TV Size) [Smoke's Extra] (5.11*)", "Altermis & takehirotei & Violet Delta - Christmas Slop [Smoke's Extra+] (5.75*)", "Aqua Timez - Saigo made II (TV Size) [Insane] (4.79*)", "Aqua Timez - Saigo made II (TV Size) [Shiroyasha] (5.59*)", "Bowling For Soup - Today is Gonna be a Great Day (TV Size) [Insane] (4.33*)", "Bowling For Soup - Today is Gonna be a Great Day (TV Size) [Turtle Unicorn] (5.46*)", "Demi Lovato - Heart Attack (Rock Ver.) (Nightcore & Cut Ver.) [Broken Love] (6.22*)", "Halo at Yojohan - Naraku (TV Size) [Awaken] (5.57*)", "Halo at Yojohan - Naraku (TV Size) [Extra] (5.09*)", "Halo at Yojohan - Naraku (TV Size) [Insane] (4.42*)", "Ian LeFeuvre - Johnny Test Theme (TV Size) [Smoke's Turbocharged Backpack] (5.87*)", "Ikimonogakari - Blue Bird (TV Size) [Blue Sky] (4.46*)", "ILLENIUM - Eyes Wide Shut (with Avril Lavigne & Travis Barker) (Cut Ver.) [Smoke's Extra] (4.87*)", "James Sharp - Kickin' It With You (TV Size) [Smoke's Extra] (5.81*)", "Jeff Williams feat. Casey Lee Williams - Time to Say Goodbye (TV Size) [Smoke's Extreme] (6.23*)", "Juice WRLD - Wishing Well [999] (4.12*)", "Middle Kids - R U 4 Me? (Cut Ver.) [expert] (5.27*)", "Middle Kids - R U 4 Me? (Cut Ver.) [extra] (5.58*)", "Middle Kids - R U 4 Me? (Cut Ver.) [extreme] (6.01*)", "Middle Kids - R U 4 Me? (Cut Ver.) [i feel so far from the people who are nearest] (6.58*)", "Middle Kids - R U 4 Me? (Cut Ver.) [insane] (4.69*)", "NateWantsToBattle - Chug Jug With You, but i can't anymore [Victory Royale] (6.04*)", "NateWantsToBattle - Silhouette [Expert] (5.31*)", "NateWantsToBattle - Silhouette [Insane] (4.77*)", "ONE OK ROCK - Songs Compilation [Broken Thread] (5.98*)", "PELICAN FANCLUB - Desire (TV Size) [Inferno] (5.58*)", "PELICAN FANCLUB - Desire (TV Size) [Insane] (4.65*)", "Reol - No title -10 Years Later Edition- (Cut Ver.) [Smoke's Extra] (5.52*)", "Set It Off - Fake Ass Friends (Cut Ver.) [Social Camouflage] (5.18*)", "Set It Off - Parasite (Cut Ver.) [Delusional Pest] (6.19*)", "Set It Off - Parasite (Cut Ver.) [Vermin] (6.19*)", "SmokyThrill77 - Congrathalations! (Cut Ver.) [Congrat-halations] (5.37*)", "toby fox - Sentou! Battle Tower [Smoke's Insane] (4.82*)", "toby fox - Song That Might Play When You Fight Sans [Expert] (5.14*)", "toby fox - Song That Might Play When You Fight Sans [Genocide] (6.53*)", "toby fox - Song That Might Play When You Fight Sans [Light Insane] (4.25*)", "TrySail - adrenaline!!! (TV Size) [Smoke's Extra] (6.10*)", "Yamajet feat. Hiura Masako - Sunglow (Cut Ver.) [Brightness] (5.45*)", "Yamajet feat. Hiura Masako - Sunglow (Cut Ver.) [Insane] (4.47*)", "Yousei Teikoku - Kuusou Mesorogiwi (TV Size) [Smoke's Extreme] (6.15*)"]
+}

@@ -1,0 +1,32 @@
+{
+  "label": "Reform",
+  "maps": 113,
+  "stars": { "median": 5.19, "min": 1.99, "max": 8.04 },
+  "bpm": 184,
+  "difficulty": { "HP": 5, "CS": 3.8, "OD": 9, "AR": 9.2, "SM": 1.72 },
+  "defaults": {
+    "jumpSpacing": 209,
+    "jumpShape": "sharp,triangle,sharp,triangle,sharp,triangle,sharp,triangle,sharp,sharp",
+    "shapeEvery": 4,
+    "accent": 1.19,
+    "jitter": 0.11,
+    "streamSpacing": 48,
+    "burstSpacing": 41,
+    "streamShape": "curved,linear,curved,linear,curved,linear,curved,curved,curved,curved",
+    "sliderShape": "curve,curve,curve,curve,curve,curve,curve,curve,line,s",
+    "sv": 1,
+    "nc": "pattern",
+    "refSliders": "keep"
+  },
+  "measures": {
+    "objetsParSeconde": 3.82, "partSliders": 0.45, "partKickSliders": 0.06, "comboMoyen": 4.3,
+    "jumpPx_p25_p75_p90": [174, 247, 283],
+    "angles_aller-retour_triangle_carre_large_lineaire": [0.56, 0.39, 0.04, 0.00, 0.00], "rotationMemeSens": 0.66,
+    "streamLongueur_p50_p90": [3, 5], "plusLongStreamMedian": 4,
+    "rythme": "1/2 74%, 1/4 18%, 1/1 3%, autre 1%, 1/6 1%",
+    "cellules": "s--. x.x. s--- -.x. x.s- -.s- ---. ---- x... -...",
+    "mesuresTypes": ["s--.|s--.|x.x.|s--.", "s---|-.x.|s--.|s--.", "x.x.|x.x.|x.x.|x.x.", "s--.|s--.|s--.|s--.", "s--.|s--.|x.x.|x.x.", "s---|----|-.x.|s--.", "s---|-.s-|---.|s--.", "x.x.|s--.|x.x.|s--."],
+    "styles": "jump 87, hybride 10, stream 6, slider/flow 5, tech 4, standard 1"
+  },
+  "sources": ["Ado - Daidai Genome [Reform's Insane] (3.94*)", "Aimer - SPARK-AGAIN (TV Size) [Reform's Expert] (5.32*)", "Altermis & takehirotei & Violet Delta - Christmas Slop [Reform's Extreme+] (6.39*)", "AmaLee - Santa Senpai (Cut Ver.) [Reform's Expert] (5.21*)", "Aoi Eir - IGNITE (TV Size) [Reform's PHANTOM BULLET] (5.55*)", "BAD NERVES - ANTIDOTE [Reform's EXTRA] (6.30*)", "Bentham - Chicago [Reform's Extreme] (6.40*)", "Bridgit Mendler, Adam Hicks, Naomi Scott and Hayley Kiyoko - Determinate (Nightcore & Cut Ver.) [Reform's Expert] (4.99*)", "Cady Groves - This Little Girl (Nightcore & Cut Ver.) [Reform's Extra] (5.08*)", "Camellia - FLYING OUT TO THE SKY (covered by Nanahira, moimoi, Nana Takahashi) [Reform's EXTREME] (8.04*)", "Camellia - Newspapers for Magicians [Reform's Insane] (5.05*)", "Camellia feat. Nanahira - Tsukitourou [Reform's Extra] (5.91*)", "Capi - Watashi, Idol Sengen [Reform's Extra] (4.87*)", "carolesdaughter - My Mother Wants Me Dead [Reform's Expert] (5.20*)", "Chloe Adams - Last Christmas (Nightcore Mix) [Reform's Merry Extra] (5.12*)", "Chris Wallace - Remember When (Nightcore & Cut Ver.) [Reform's Insane] (3.95*)", "Demi Lovato - Heart Attack (Rock Ver.) (Nightcore & Cut Ver.) [Reform's Extra] (5.86*)", "denk!girls - two-Dimension's Love (TV Size) [Reform's Expert] (5.21*)", "DISH// - FLAME (TV Size) [Reform's Expert] (5.11*)", "DJ Fresh - Gold Dust [Reform's Expert] (4.76*)", "dj TAKA - quaver [Reform's Extra] (5.56*)", "dj TAKA - quaver [Reform's Insane] (4.76*)", "DJ TOTTO - Crystalia [Reform's Extra] (6.10*)", "DM DOKURO - SAVE (Encore) [Reform's Extra] (5.18*)", "DM DOKURO - SAVE (Encore) [Reform's Expert] (5.12*)", "Drop - Granat [Reform's Insane] (4.51*)", "flowerovlove - erase u (sped up & cut ver.) [Reform's Extra] (5.77*)", "Getter Jaani - Rockefeller Street (Nightcore Mix) [Reform's Expert] (4.75*)", "Groove Coverage - God is a Girl (Nightcore & Cut Ver.) [Reform's Extra] (5.31*)", "Groove Coverage - Poison (Nightcore & Cut Ver.) [Reform's Extra] (5.19*)", "HAG - Colorful [Reform's Insane] (4.65*)", "HO-KAGO TEA TIME - Kira Kira Days (Cut Ver.) [Reform's Expert] (5.07*)", "HO-KAGO TEA TIME - Tenshi ni Fureta yo! (Asterisk DnB Remix) [Reform's Insane] (5.19*)", "Hoshimachi Suisei - Ranbu no Melody (Cut Ver.) [Reform's Extra] (5.86*)", "Ian LeFeuvre - Johnny Test Theme (TV Size) [Reform's Talking Dog] (5.34*)", "ichigo from KISIDA KYODAN & THE AKEBOSI ROCKETS - STONE OCEAN (TV Size) [Reform's INSANE] (4.47*)", "Inoue Joe - CLOSER (TV Size) [Reform's Expert] (4.82*)", "Ito Kanako - Fatima (TV Size) [Reform's Insane] (4.53*)", "Jaxomy x Agatino Romero x Raffaella Carra - Pedro (Cut Ver.) [Reform's Expert] (4.43*)", "Jeff Williams feat. Casey Lee Williams - Time to Say Goodbye (TV Size) [Reform's Extreme] (6.96*)"]
+}

@@ -1,0 +1,32 @@
+{
+  "label": "Smoke",
+  "maps": 72,
+  "stars": { "median": 4.46, "min": 1.89, "max": 6.58 },
+  "bpm": 180,
+  "difficulty": { "HP": 5, "CS": 3.7, "OD": 8.2, "AR": 8.8, "SM": 1.6 },
+  "defaults": {
+    "jumpSpacing": 197,
+    "jumpShape": "sharp,triangle,square,sharp,triangle,sharp,triangle,sharp,sharp,sharp",
+    "shapeEvery": 4,
+    "accent": 1.15,
+    "jitter": 0.07,
+    "streamSpacing": 183,
+    "burstSpacing": 155,
+    "streamShape": "curved,stacked,curved,stacked,curved,curved,curved,curved,curved,curved",
+    "sliderShape": "curve,curve,curve,curve,curve,line,line,line,line,s,s",
+    "sv": 0.96,
+    "nc": "pattern",
+    "refSliders": "keep"
+  },
+  "measures": {
+    "objetsParSeconde": 3.51, "partSliders": 0.51, "partKickSliders": 0.05, "comboMoyen": 4.6,
+    "jumpPx_p25_p75_p90": [145, 244, 292],
+    "angles_aller-retour_triangle_carre_large_lineaire": [0.57, 0.31, 0.07, 0.05, 0.00], "rotationMemeSens": 0.64,
+    "streamLongueur_p50_p90": [3, 5], "plusLongStreamMedian": 3,
+    "rythme": "1/2 68%, 1/4 15%, 1/1 9%, autre 6%, 2/3 1%",
+    "cellules": "s--. s--- x.x. -.x. x... x.s- -.s- ---. -... s-s-",
+    "mesuresTypes": ["s--.|s--.|s--.|s--.", "s---|-.x.|s--.|s--.", "s--.|s--.|x.x.|s--.", "s---|-.s-|---.|x...", "s---|-.x.|s--.|x.x.", "x.x.|x.x.|x.x.|x.x.", "s--.|s--.|x.s-|-.x.", "s---|-...|s---|-..."],
+    "styles": "jump 36, standard 15, slider/flow 15, stream 5, tech 1"
+  },
+  "sources": ["Aimer - SPARK-AGAIN (TV Size) [Smoke's Extra] (5.11*)", "Altermis & takehirotei & Violet Delta - Christmas Slop [Smoke's Extra+] (5.75*)", "Aqua Timez - Saigo made II (TV Size) [Easy] (2.03*)", "Aqua Timez - Saigo made II (TV Size) [Hard] (3.49*)", "Aqua Timez - Saigo made II (TV Size) [Insane] (4.79*)", "Aqua Timez - Saigo made II (TV Size) [Normal] (2.52*)", "Aqua Timez - Saigo made II (TV Size) [Shiroyasha] (5.59*)", "Bowling For Soup - Today is Gonna be a Great Day (TV Size) [Hard] (3.28*)", "Bowling For Soup - Today is Gonna be a Great Day (TV Size) [Insane] (4.33*)", "Bowling For Soup - Today is Gonna be a Great Day (TV Size) [Normal] (2.50*)", "Bowling For Soup - Today is Gonna be a Great Day (TV Size) [Turtle Unicorn] (5.46*)", "Demi Lovato - Heart Attack (Rock Ver.) (Nightcore & Cut Ver.) [Broken Love] (6.22*)", "Halo at Yojohan - Naraku (TV Size) [Awaken] (5.57*)", "Halo at Yojohan - Naraku (TV Size) [Easy] (2.17*)", "Halo at Yojohan - Naraku (TV Size) [Extra] (5.09*)", "Halo at Yojohan - Naraku (TV Size) [Hard] (3.60*)", "Halo at Yojohan - Naraku (TV Size) [Insane] (4.42*)", "Halo at Yojohan - Naraku (TV Size) [Normal] (2.49*)", "Ian LeFeuvre - Johnny Test Theme (TV Size) [Smoke's Turbocharged Backpack] (5.87*)", "Ikimonogakari - Blue Bird (TV Size) [Blue Sky] (4.46*)", "Ikimonogakari - Blue Bird (TV Size) [Easy] (1.89*)", "Ikimonogakari - Blue Bird (TV Size) [Hard] (3.50*)", "Ikimonogakari - Blue Bird (TV Size) [Normal] (2.22*)", "ILLENIUM - Eyes Wide Shut (with Avril Lavigne & Travis Barker) (Cut Ver.) [Smoke's Extra] (4.87*)", "James Sharp - Kickin' It With You (TV Size) [Smoke's Extra] (5.81*)", "Jeff Williams feat. Casey Lee Williams - Time to Say Goodbye (TV Size) [Smoke's Extreme] (6.23*)", "Juice WRLD - Wishing Well [999] (4.12*)", "Juice WRLD - Wishing Well [Hard] (3.11*)", "Juice WRLD - Wishing Well [Insane] (3.85*)", "Juice WRLD - Wishing Well [Normal] (2.18*)", "Middle Kids - R U 4 Me? (Cut Ver.) [advanced] (3.04*)", "Middle Kids - R U 4 Me? (Cut Ver.) [expert] (5.27*)", "Middle Kids - R U 4 Me? (Cut Ver.) [extra] (5.58*)", "Middle Kids - R U 4 Me? (Cut Ver.) [extreme] (6.01*)", "Middle Kids - R U 4 Me? (Cut Ver.) [hard] (3.63*)", "Middle Kids - R U 4 Me? (Cut Ver.) [i feel so far from the people who are nearest] (6.58*)", "Middle Kids - R U 4 Me? (Cut Ver.) [insane] (4.69*)", "Middle Kids - R U 4 Me? (Cut Ver.) [normal] (2.74*)", "NateWantsToBattle - Chug Jug With You, but i can't anymore [hs] (3.61*)", "NateWantsToBattle - Chug Jug With You, but i can't anymore [Victory Royale] (6.04*)"]
+}

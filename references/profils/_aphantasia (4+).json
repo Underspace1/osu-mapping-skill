@@ -1,0 +1,32 @@
+{
+  "label": "_aphantasia (4+)",
+  "maps": 98,
+  "stars": { "median": 6.69, "min": 4.06, "max": 10.44 },
+  "bpm": 182,
+  "difficulty": { "HP": 3.6, "CS": 3.5, "OD": 9.3, "AR": 9.6, "SM": 1.7 },
+  "defaults": {
+    "jumpSpacing": 269,
+    "jumpShape": "sharp,triangle,sharp,triangle,sharp,triangle,sharp,sharp,sharp,sharp",
+    "shapeEvery": 4,
+    "accent": 1.20,
+    "jitter": 0.11,
+    "streamSpacing": 230,
+    "burstSpacing": 195,
+    "streamShape": "curved,zigzag,linear,curved,curved,curved,curved,curved,curved,curved",
+    "sliderShape": "curve,curve,curve,curve,curve,line,line,line,line,s",
+    "sv": 1,
+    "nc": "pattern",
+    "refSliders": "keep"
+  },
+  "measures": {
+    "objetsParSeconde": 5.10, "partSliders": 0.25, "partKickSliders": 0.15, "comboMoyen": 3.6,
+    "jumpPx_p25_p75_p90": [208, 339, 390],
+    "angles_aller-retour_triangle_carre_large_lineaire": [0.65, 0.31, 0.03, 0.00, 0.00], "rotationMemeSens": 0.69,
+    "streamLongueur_p50_p90": [4, 10], "plusLongStreamMedian": 4,
+    "rythme": "1/2 78%, 1/4 18%, 1/1 1%, 1/3 1%, autre 1%",
+    "cellules": "x.x. s--. s--- xxxx x.s- s-s- -.x. x.xx ---- x...",
+    "mesuresTypes": ["x.x.|x.x.|x.x.|x.x.", "x.x.|x.x.|x.x.|s--.", "s--.|s--.|s--.|s--.", "x.x.|x.x.|s--.|x.x.", "x.x.|x.x.|s--.|s--.", "s--.|s--.|x.x.|x.x.", "s--.|x.x.|x.x.|x.x.", "x.x.|s--.|x.x.|x.x."],
+    "styles": "jump 76, stream 13, hybride 7, tech 2"
+  },
+  "sources": ["4/44/4444 - in and out of love [ephemeral] (9.07*)", "4/44/4444 - UNCOMPARABLE [you're irreplaceable] (8.62*)", "4get - in and out of love [ephemeral] (9.11*)", "4get - UNCOMPARABLE [you're irreplaceable] (8.62*)", "ABSENT191 - holdme [hold me tight and never let me go] (7.63*)", "AmbVsh - Bubblegum Bitch [Steal me with a kiss] (5.84*)", "angst - Shootout [On Your Side] (4.17*)", "Angu - All Around Me [Echoing Sweet Nothings] (7.77*)", "ANGUISH, EXILED, elfass - Gulyayu [Dawn] (5.89*)", "ANGUISH, ily - i like the way you kiss me [uh.] (6.31*)", "ANGUISH, Lieless, taja iz hentaja, ily - Navsegda [I'm Yours Forevermore] (6.97*)", "ANGUISH, Lieless, Veranze, ily - Stradaniya [stay by my side and fight til' the end of time] (5.99*)", "Aquestion - Anoyo-iki no Bus ni Notte Saraba [this song is very loud] (9.33*)", "Baarz - Hung Up [Silly] (8.96*)", "BalanceBreaker - Harumachi Clover [Maximum PP Overdose!!] (6.41*)", "BalanceBreaker - Words I Never Said [Regret] (8.24*)", "beansclub - DERAIL [BENCHMARK] (7.08*)", "Braindeadly - Washing Machine Heart [<3] (5.07*)", "Colin Hennerz - Untouched [Dainty] (6.57*)", "Colmen, Hexagelis - Bad Piggies [eg] (5.55*)", "Dipper - MINE [overly possessive of you] (5.26*)", "DJ SPIZDIL - mne malo malo malo tebya [zyzzBass] (7.18*)", "DJKurara - Noise Of Yandere [SO] (9.47*)", "Envy - ANGELDUST [dustbunnies] (4.08*)", "Envy - ANGELDUST [EUPHORIA] (4.06*)", "Envy - ARSONIST [CRIMINAL] (5.70*)", "Envy - CHIPI CHIPI CHAPA CHAPA [MENTAL ILLNESS] (7.56*)", "Envy - Little Poor Me (2024 Rework) [GO INSANE!] (7.42*)", "Envy - Otpusti Menya [I'm Yours Nevermore] (6.09*)", "Envy - STITCHES [i'll make it out alive] (6.51*)", "Envy - Teo [Motto!] (7.53*)", "Envy - WHEN YOU SEEK GWENDOLYN [Twirl] (6.69*)", "felino - HOW DO YOU DO [you're cute] (5.42*)", "FINESYA - IT'S NOT FAIR [SILHOUETTE] (8.19*)", "Flerian - i wanna fly away.. [awaaaaaaaaaaay] (7.17*)", "Folder - bring love back into fashion [corrupt purity] (6.14*)", "frillume, Dipper - Legyetek jok ha tudtok [Once more] (6.27*)", "heartless - clouds [<- ->] (6.10*)", "HFO - Indigo Night [we all sing about the pleasures of life during an indigo night] (9.40*)", "ily - My Mother Wants Me Dead [she wants me dead] (7.29*)"]
+}

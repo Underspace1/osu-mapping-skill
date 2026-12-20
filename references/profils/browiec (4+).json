@@ -1,0 +1,32 @@
+{
+  "label": "browiec (4+)",
+  "maps": 95,
+  "stars": { "median": 5.20, "min": 4.09, "max": 8.16 },
+  "bpm": 185,
+  "difficulty": { "HP": 5.4, "CS": 3.8, "OD": 9, "AR": 9.2, "SM": 1.8 },
+  "defaults": {
+    "jumpSpacing": 218,
+    "jumpShape": "sharp,triangle,sharp,triangle,sharp,triangle,sharp,triangle,sharp,sharp",
+    "shapeEvery": 4,
+    "accent": 1.12,
+    "jitter": 0.07,
+    "streamSpacing": 73,
+    "burstSpacing": 62,
+    "streamShape": "curved,linear,curved,curved,curved,curved,curved,curved,curved",
+    "sliderShape": "curve,curve,curve,line,line,line,line,line,s,s",
+    "sv": 0.96,
+    "nc": "pattern",
+    "refSliders": "keep"
+  },
+  "measures": {
+    "objetsParSeconde": 3.70, "partSliders": 0.43, "partKickSliders": 0.07, "comboMoyen": 4.1,
+    "jumpPx_p25_p75_p90": [175, 258, 291],
+    "angles_aller-retour_triangle_carre_large_lineaire": [0.58, 0.41, 0.02, 0.00, 0.00], "rotationMemeSens": 0.65,
+    "streamLongueur_p50_p90": [3, 6], "plusLongStreamMedian": 4,
+    "rythme": "1/2 76%, 1/4 19%, 1/1 2%, autre 1%, 2/3 1%",
+    "cellules": "s--. x.x. s--- -.x. x.s- -.s- ---. ---- xxxx -...",
+    "mesuresTypes": ["s--.|s--.|x.x.|s--.", "x.x.|x.x.|x.x.|x.x.", "s---|-.x.|s--.|s--.", "s---|-.s-|-.x.|s--.", "s--.|s--.|s--.|s--.", "s--.|s--.|x.x.|x.x.", "---.|s--.|x.x.|x.s-", "---.|s--.|x.x.|s--."],
+    "styles": "jump 79, stream 9, hybride 6, standard 1"
+  },
+  "sources": ["Aimer - SPARK-AGAIN (TV Size) [browiec's Extreme] (5.39*)", "Amatsuki - DORAEMON [Best Friend] (5.04*)", "Apollo - Brazil [browiec's Extra] (6.22*)", "Aqours - Kimeta yo Hand in Hand (TV Size) [Expert] (5.02*)", "Aqours - Kimeta yo Hand in Hand (TV Size) [Happiness] (5.54*)", "Aqours - Kimeta yo Hand in Hand (TV Size) [Insane] (4.44*)", "Aqua Timez - Saigo made II (TV Size) [browiec's Extra] (5.10*)", "Avril Lavigne - Break Of A Heartache [Don't Ruin My Life] (6.95*)", "Bowling For Soup - Today is Gonna be a Great Day (TV Size) [browiec's Something That Doesn't Exist] (5.37*)", "Cartoon - C U Again feat. Mikk Mae (Cartoon vs. Futuristik VIP) (Cut Ver.) [browiec's Expert] (4.44*)", "Cartoon - On & On (feat. Daniel Levi) (Cut Ver.) [browiec's Expert] (4.47*)", "chano & 40mP - Natsukoi Hanabi (Sped Up Ver.) [browiec's Extra] (5.09*)", "ClariS - border (TV Size) [Insane] (4.56*)", "ClariS - border (TV Size) [Yotsugi] (5.41*)", "ClariS - SHIORI (TV Size) [Ougi] (4.99*)", "DIALOGUE+ - Hajimete no Kakumei! (TV Size) [browiec's Extra!] (5.47*)", "DJ SHARPNEL - FAKE PROMISE [ULTIMATE NISEMONO] (7.04*)", "DM DOKURO - SAVE (Encore) [Extreme] (5.55*)", "DM DOKURO - SAVE (Encore) [browiec's Extra] (5.55*)", "Farhan feat. GUMI - Dandelion [browiec's Flower] (5.37*)", "Goku Rakujo-kai - Oato ga Yoroshikutte... yo! (TV Size) [Extra!] (5.14*)", "Goku Rakujo-kai - Oato ga Yoroshikutte... yo! (TV Size) [Insane!] (4.56*)", "Goku Rakujo-kai - Oato ga Yoroshikutte... yo! (TV Size) [Yoi!] (5.75*)", "Hana - Sakura no Uta [Bloom] (5.58*)", "Hana - Sakura no Uta [Extra] (5.11*)", "Hana - Sakura no Uta [Insane] (4.47*)", "hololive English - Mind Craft [Start from Here!] (8.16*)", "Ian LeFeuvre - Johnny Test Theme (TV Size) [browiec's Super Busy Mom] (5.74*)", "ILLENIUM - Eyes Wide Shut (with Avril Lavigne & Travis Barker) (Cut Ver.) [Insane] (4.50*)", "ILLENIUM - Eyes Wide Shut (with Avril Lavigne & Travis Barker) (Cut Ver.) [Misery '25] (5.01*)", "ILLENIUM - Eyes Wide Shut (with Avril Lavigne & Travis Barker) (Cut Ver.) [Misery] (5.34*)", "i*Ris - Re:Call (TV Size) [browiec's Extra] (5.12*)", "JENNIE - SOLO [browiec's Insane] (4.11*)", "Kano - Dear Brave (TV Size) [Fearless] (5.48*)", "Kano - Dear Brave (TV Size) [Insane] (4.49*)", "Kawada Mami - Hishoku no Sora (TV Size) [Expert] (4.81*)", "Kawada Mami - Hishoku no Sora (TV Size) [Insane] (4.42*)", "Kawada Mami - u/n (Cut Ver.) [Crimson] (5.77*)", "Kawada Mami - u/n (Cut Ver.) [Odd Extra] (6.26*)", "Konohana-tei Nakai no Kai - Haru Urara, Kimi to Sakihokoru (TV Size) [Insane] (4.48*)"]
+}

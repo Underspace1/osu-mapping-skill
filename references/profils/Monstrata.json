@@ -1,0 +1,32 @@
+{
+  "label": "Monstrata",
+  "maps": 114,
+  "stars": { "median": 5.08, "min": 1.20, "max": 12.12 },
+  "bpm": 175,
+  "difficulty": { "HP": 5, "CS": 4, "OD": 8, "AR": 9, "SM": 1.7 },
+  "defaults": {
+    "jumpSpacing": 160,
+    "jumpShape": "sharp,triangle,square,wide,sharp,triangle,sharp,triangle,sharp,triangle",
+    "shapeEvery": 4,
+    "accent": 1.28,
+    "jitter": 0.14,
+    "streamSpacing": 53,
+    "burstSpacing": 45,
+    "streamShape": "curved,linear,zigzag,curved,curved,curved,curved,curved,curved,curved",
+    "sliderShape": "curve,curve,curve,curve,line,line,line,line,line,s",
+    "sv": 1,
+    "nc": "pattern",
+    "refSliders": "keep"
+  },
+  "measures": {
+    "objetsParSeconde": 3.66, "partSliders": 0.56, "partKickSliders": 0.20, "comboMoyen": 4.1,
+    "jumpPx_p25_p75_p90": [131, 193, 242],
+    "angles_aller-retour_triangle_carre_large_lineaire": [0.44, 0.37, 0.11, 0.07, 0.01], "rotationMemeSens": 0.62,
+    "streamLongueur_p50_p90": [3, 6], "plusLongStreamMedian": 7,
+    "rythme": "1/2 45%, 1/4 41%, 1/1 7%, 1/3 3%, autre 2%",
+    "cellules": "s--. x.x. s--- s-s- -... -.x. x... xxxx x.s- ----",
+    "mesuresTypes": ["s---|----|-...|x...", "s--.|s--.|s--.|s--.", "x.x.|x.x.|x.x.|x.x.", "s---|-...|s---|-...", "s---|-.x.|s--.|s--.", "s---|-.s-|---.|s--.", "s--.|x.s-|-.x.|s--.", "s---|-...|x...|x..."],
+    "styles": "slider/flow 30, jump 29, stream 21, hybride 16, tech 14, standard 4"
+  },
+  "sources": ["Akeboshi - Wind [Easy] (1.63*)", "Akeboshi - Wind [Hard] (2.91*)", "Akeboshi - Wind [Hidden Leaf] (3.59*)", "Akeboshi - Wind [Normal] (2.29*)", "Asterisk - Rain [Monsoon] (5.90*)", "BABYMETAL - Road of Resistance [Rebellion] (7.83*)", "BABYMETAL - Tales of The Destinies [Predator] (8.29*)", "BLUE ENCOUNT - HOPE [AKITOSHI'S NORMAL] (2.68*)", "BLUE ENCOUNT - HOPE [INSANE] (5.69*)", "BLUE ENCOUNT - HOPE [M A R V O L L O'S EASY] (1.89*)", "BLUE ENCOUNT - HOPE [MILAN-'S HARD] (3.77*)", "BLUE ENCOUNT - HOPE [NINO'S EXTRA] (7.03*)", "BLUE ENCOUNT - HOPE [SURVIVOR] (7.84*)", "Brian The Sun - Lonely Go! (TV Size) [Monstrata's Insane] (4.55*)", "Camellia - Chimera Dragons [DRAGON] (12.12*)", "CHiCO with HoneyWorks - Pride Kakumei [Collab Normal] (2.38*)", "CHiCO with HoneyWorks - Pride Kakumei [Darkness] (5.63*)", "CHiCO with HoneyWorks - Pride Kakumei [Insane] (4.58*)", "Chihara Minori - Aitakatta Sora [Dream World] (5.45*)", "ClariS - SHIORI -TV size mix- [Apex] (5.24*)", "ClariS - SHIORI -TV size mix- [Expert] (5.34*)", "ClariS - SHIORI -TV size mix- [Extra] (5.35*)", "Co shu Nie - asphyxia (TV edit) [Easy] (1.66*)", "Co shu Nie - asphyxia (TV edit) [Expert] (5.48*)", "Co shu Nie - asphyxia (TV edit) [Extra] (5.07*)", "Co shu Nie - asphyxia (TV edit) [Extreme] (6.01*)", "Co shu Nie - asphyxia (TV edit) [Hard] (3.40*)", "Co shu Nie - asphyxia (TV edit) [Insane] (5.11*)", "Co shu Nie - asphyxia (TV edit) [Light Insane] (4.14*)", "Co shu Nie - asphyxia (TV edit) [Normal] (2.10*)", "Co shu Nie - asphyxia (TV edit) [Schadenfreude] (6.12*)", "Co shu Nie - ZETTAI ZETSUMEI [Hard] (3.22*)", "Co shu Nie - ZETTAI ZETSUMEI [Minerva] (6.79*)", "Creepy Nuts - Otonoke (TV Size) [Monstrata's A-L-I-E-N Expert] (5.82*)", "Dancing Dolls - monochrome(Asterisk Makina Remix) [Scythe] (5.79*)", "DAOKO x Kenshi Yonezu - Uchiage Hanabi [Pyrotechnic] (4.61*)", "dj TAKA - quaver [Monstrata's Ultimate Crescendo] (6.82*)", "DragonForce - Dawn Over a New World [Ultra Legend] (1.20*)", "EGOIST - KABANERI OF THE IRON FORTRESS (TV Edit) [Insane] (4.28*)", "EGOIST - KABANERI OF THE IRON FORTRESS (TV Edit) [Iron] (5.48*)"]
+}

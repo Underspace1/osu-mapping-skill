@@ -1,0 +1,32 @@
+{
+  "label": "quantumvortex",
+  "maps": 117,
+  "stars": { "median": 8.20, "min": 3.91, "max": 14.04 },
+  "bpm": 192,
+  "difficulty": { "HP": 4.6, "CS": 4, "OD": 9.5, "AR": 9.7, "SM": 1.8 },
+  "defaults": {
+    "jumpSpacing": 298,
+    "jumpShape": "sharp,triangle,sharp,triangle,sharp,triangle,sharp,triangle,sharp,sharp",
+    "shapeEvery": 4,
+    "accent": 1.18,
+    "jitter": 0.10,
+    "streamSpacing": 242,
+    "burstSpacing": 206,
+    "streamShape": "curved,linear,zigzag,curved,curved,curved,curved,curved,curved,curved,curved",
+    "sliderShape": "curve,curve,curve,curve,curve,line,line,line,s,s",
+    "sv": 1.17,
+    "nc": "half",
+    "refSliders": "keep"
+  },
+  "measures": {
+    "objetsParSeconde": 5.07, "partSliders": 0.28, "partKickSliders": 0.25, "comboMoyen": 3.4,
+    "jumpPx_p25_p75_p90": [224, 369, 427],
+    "angles_aller-retour_triangle_carre_large_lineaire": [0.56, 0.39, 0.04, 0.01, 0.00], "rotationMemeSens": 0.74,
+    "streamLongueur_p50_p90": [4, 10], "plusLongStreamMedian": 6,
+    "rythme": "1/2 56%, 1/4 36%, 1/3 3%, 1/1 1%, autre 1%",
+    "cellules": "x.x. s--. s--- xxxx x.s- s-s- -.x. ---- ---. -.s-",
+    "mesuresTypes": ["x.x.|x.x.|x.x.|x.x.", "s--.|x.x.|x.x.|x.x.", "xxxx|xxxx|xxxx|xxxx", "x.x.|x.x.|x.x.|s--.", "s--.|s--.|s--.|s--.", "x.x.|x.x.|s--.|s--.", "s--.|s--.|x.x.|x.x.", "-.x.|x.x.|x.x.|x.x."],
+    "styles": "jump 69, stream 30, hybride 8, tech 8, standard 1, slider/flow 1"
+  },
+  "sources": ["65daysofstatic - Retreat! Retreat! (Cut Ver.) [Unstoppable] (9.13*)", "AAAH!BBA - Lay All Your Love On Me (Cut Ver.) [Bloodthirsty] (9.15*)", "As My Life Falls Apart - yoruldum (Cut Ver.) [Exhaustion] (7.67*)", "AUON - Eldborg [Hellfire] (10.60*)", "bilbordy - risuyu krov'yu (ANGUISH Frenchcore & DnB Bootleg) (Sped Up and Cut Ver.) [Bloody] (7.36*)", "Billy Cobb - Dumb Song for Virgins to Cry To [Sleepless Nights] (6.69*)", "Blur - Song 2 [Pins and Needles] (5.33*)", "brakence - intellectual greed [expert] (5.78*)", "Camellia - WYSI (When You See It) [most sane NM2 mapper] (6.90*)", "Car Seat Headrest - Nervous Young Inhumans (Cut Ver.) [art gets what it deserves] (10.60*)", "Carly Rae Jepsen - I Really Like You (sped up ver.) [quantumvortex's Crush] (8.94*)", "Carly Rae Jepsen - Run Away With Me (Speed Up Ver.) [quantumvortex's Escape] (9.28*)", "Dance Gavin Dance - The Backwards Pumpkin Song [Hard] (3.91*)", "Dance Gavin Dance - The Backwards Pumpkin Song [Insane] (4.91*)", "Dead Kennedys - When Ya Get Drafted [War] (8.49*)", "Death Ohagi - Dennou Shoujo wa Utahime no Yume o Miru ka? (feat. Kasane Teto) (Cut Ver.) [Dreams] (8.31*)", "Demetori - Seijouki no Pierrot ~ The MadPiero Laughs [Ultra] (8.31*)", "DimierLisb - Crimson Throne [Crown] (8.59*)", "DIVELA feat. Hatsune Miku - DITHER TUNE [Extreme] (7.64*)", "ECCO2K + Thaiboy Digital + bladee - Western Union [Expert] (5.70*)", "Eminem - Godzilla (feat. Juice WRLD) (Cut Ver.) [Monster] (11.61*)", "Eminem - Lucky You (feat. Joyner Lucas) [Lyrical Miracle] (10.91*)", "ericdoa - victim [extra] (6.53*)", "FRASER EDWARDS - The Haymaker [Insane] (5.20*)", "Geordie Greep - Holy, Holy [Holy Collab] (7.08*)", "glass beach - bedroom community [restful sleep] (9.26*)", "glass beach - bedroom community [restless extra] (6.25*)", "glass beach - bedroom community [tired insane] (4.58*)", "glass beach - bedroom community (tv size) [quantumvortex's wasting time] (8.92*)", "glass beach - classic j dies and goes to hell pt. 1 [floating into the abyss] (9.29*)", "Gomitaro - Take A Hint (Nightcore Amen Edit) [Ultra] (9.61*)", "Hakushi Hasegawa - Watashi o Mite [Rebirth] (7.33*)", "Hana - Sakura no Uta (Sped Up Ver.) [quantumvortex's Thousand Cherry Blossoms] (8.08*)", "Harry Styles - As It Was (Cut Ver.) [Expert] (6.80*)", "HARU NEMURI - MAKE MORE NOISE OF YOU [SCREAM] (8.47*)", "HARU NEMURI - Trust Nothing But Love (Cut Ver.) [Everlasting Love] (9.78*)", "Heccra - Brain Damage Is My Friend [Rewind] (10.34*)", "hitorie - Imperfection [Agitation] (9.42*)", "Imagine Dragons - Warriors (Jiyagi Bootleg) (Cut Ver.) [Challenger] (7.97*)", "JANK - Ouran Highschool Toast Club [Bummer] (8.32*)"]
+}

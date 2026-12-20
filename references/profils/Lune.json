@@ -1,0 +1,32 @@
+{
+  "label": "Lune",
+  "maps": 69,
+  "stars": { "median": 3.20, "min": 1.58, "max": 7.07 },
+  "bpm": 133,
+  "difficulty": { "HP": 4, "CS": 3.6, "OD": 5, "AR": 7, "SM": 1.45 },
+  "defaults": {
+    "jumpSpacing": 104,
+    "jumpShape": "wide,square,triangle,sharp,linear,wide,square,triangle,wide,square,triangle",
+    "shapeEvery": 4,
+    "accent": 1.37,
+    "jitter": 0.07,
+    "streamSpacing": 57,
+    "burstSpacing": 48,
+    "streamShape": "curved,stacked,zigzag,curved,stacked,curved,curved,curved,curved",
+    "sliderShape": "curve,curve,curve,curve,curve,line,line,line,s,s",
+    "sv": 1.14,
+    "nc": "pattern",
+    "refSliders": "keep"
+  },
+  "measures": {
+    "objetsParSeconde": 2.42, "partSliders": 0.51, "partKickSliders": 0.10, "comboMoyen": 4.6,
+    "jumpPx_p25_p75_p90": [96, 145, 197],
+    "angles_aller-retour_triangle_carre_large_lineaire": [0.08, 0.25, 0.29, 0.32, 0.06], "rotationMemeSens": 0.55,
+    "streamLongueur_p50_p90": [3, 5], "plusLongStreamMedian": 3,
+    "rythme": "1/2 36%, 1/4 29%, 1/1 14%, 1/3 12%, 1/6 2%",
+    "cellules": "s--- x... s--. -... x.x. -.x. ---- s--x x.s- s-s-",
+    "mesuresTypes": ["s---|----|-...|x...", "s---|-...|s---|-...", "s---|-...|x...|x...", "s---|-.x.|s---|-...", "x...|s---|----|-...", "x...|x...|x...|x.x.", "s---|----|----|-...", "x...|x...|s---|-..."],
+    "styles": "standard 27, slider/flow 14, tech 13, stream 12, jump 2, hybride 1"
+  },
+  "sources": ["(G)I-DLE - Wife [Lune's Normal] (2.09*)", "aespa - Armageddon (Cut Ver.) [Hard] (3.42*)", "aespa - Armageddon (Cut Ver.) [Normal] (2.31*)", "aespa - Black Mamba (cut ver.) [Easy] (1.67*)", "aespa - Black Mamba (cut ver.) [Hard] (2.95*)", "aespa - Black Mamba (cut ver.) [Insane] (3.70*)", "aespa - Black Mamba (cut ver.) [Normal] (2.55*)", "aespa - Jingle Bell Rock [Hard] (3.52*)", "BLACKPINK - Pretty Savage [Lune's Hard] (3.17*)", "fromis_9 - Supersonic [Heat] (5.49*)", "HUNTR/X - Golden [Easy] (1.67*)", "HUNTR/X - Golden [Hard] (3.11*)", "ISEGYE IDOL - ELEVATE (Cut Ver.) [Easy] (1.58*)", "ISEGYE IDOL - ELEVATE (Cut Ver.) [Hard] (3.34*)", "ISEGYE IDOL - ELEVATE (Cut Ver.) [Normal] (2.11*)", "IVE - FLU [Lune's Normal] (2.05*)", "IVE - REBEL HEART [HARD] (3.07*)", "IVE - REBEL HEART [KYZZO'S INSANE] (4.99*)", "IVE - REBEL HEART [LUNEVERSIBLE'S EMPATHY] (6.09*)", "IVE - REBEL HEART [NORMAL] (2.69*)", "IZ*ONE - Airplane [Lune's Easy] (1.97*)", "Kep1er - Shooting Star [Lune's Hard] (3.95*)", "Kep1er - Shooting Star [Lune's Normal] (2.46*)", "LE SSERAFIM - Eve, Psyche & The Bluebeard's wife (Cut Ver.) [HARD] (3.47*)", "LE SSERAFIM - Eve, Psyche & The Bluebeard's wife (Cut Ver.) [HITSOUNDS] (3.20*)", "LE SSERAFIM - Eve, Psyche & The Bluebeard's wife (Cut Ver.) [MESS] (4.54*)", "LE SSERAFIM - Eve, Psyche & The Bluebeard's wife (Cut Ver.) [NORMAL] (2.63*)", "LE SSERAFIM - Impurities [Lune's Hard] (3.24*)", "Loossemble - TTYL [Hard] (3.69*)", "Loossemble - TTYL [Normal] (2.00*)", "Loossemble - TTYL [Orbit] (7.07*)", "Masayoshi Soken feat. Paula Kaye Gerhold - Bee My Honey (Cut Ver.) [Lune's Hard] (3.83*)", "NewJeans - Cool With You [Lune's Hard] (3.58*)", "NewJeans - ETA [Lune's Hard] (3.74*)", "NewJeans - Hype Boy [Attraction] (4.32*)", "NewJeans - Hype Boy [Hard] (3.66*)", "NewJeans - Hype Boy [Normal] (2.17*)", "NMIXX - Blue Valentine [Hard] (3.51*)", "NMIXX - Blue Valentine [hs] (3.28*)", "sokoninaru - Shinsekai Yori [Lune's Normal] (2.53*)"]
+}
