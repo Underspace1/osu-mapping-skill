@@ -1,3 +1,40 @@
+# osu-mapping V6 · Du ressenti au geste
+
+[Guide du dialogue et commandes](references/dialogue-v6.md) · [Fiche audio de démonstration](examples/Retour.html) · [Comparer trois difficultés](examples/Retouches-A-B.osz) · [Galerie locale](examples/fonds/index.html)
+
+Décompresser le dossier complet et charger SKILL.md dans un agent compatible. Les utilitaires V6 utilisent Python 3.10+ et Pillow pour les fonds. Pour démarrer sans installation, ouvrir la fiche HTML dans un navigateur. Les anciennes commandes restent disponibles.
+
+# osu-mapping V5 · Composer et vérifier
+
+[Guide de relecture](references/relecture-v5.md) · [Étude des maps](research/rapport-v5.md) · [Démo à quatre difficultés](examples/Quatre-lectures.osz) · [Brief de démonstration](examples/voix-v5.json)
+
+Extraire le dossier entier, y compris les index. Relancer PowerShell dans une session neuve après remplacement des sources C#. Les modes se sélectionnent par styles.py. Le contrôle géométrique fonctionne directement dans le moteur. Le contrôle musical séparé utilise FFmpeg, NumPy et SciPy. Pour reproduire la démo, créer le plan avec medley.py à partir de examples/medley/mix.json, puis utiliser styles.py spread sur ce plan et examples/voix-v5.json. Générer avec osu.ps1 spread et ajouter les deux ressources du storyboard comme dans le guide V4.
+
+# osu-mapping V4 · Jeu et compilations
+
+[Mesures](research/rapport-v4.md) · [Guide de jeu](references/jeu-v4.md) · [Montage et storyboards](references/compilations.md) · [Démo originale](examples/Lignes-de-nuit.osz)
+
+Extraire le dossier entier. Les index V3 et V4 se complètent. La démo contient trois extraits synthétiques, une difficulté, un storyboard et son audio. Le guide de montage comprend les dépendances, les commandes et les limites. Les chapitres suivants conservent l'historique du projet.
+
+# osu-mapping V3 • Styles
+
+[Guide du skill](references/styles-v3.md) · [Méthode](research/styles.md) · [Index des mappers](research/mappers.csv) · [Démo à quatre difficultés](examples/Atelier-styles.osz)
+
+Version expérimentale. Utiliser le dossier entier, y compris les deux nouveaux scripts C# modifiés, les index compressés et scripts/styles.py. Le brief examples/voix.json et les mesures examples/sources.json accompagnent la démo. Les sections suivantes décrivent les versions précédentes.
+
+# Édition expérimentale Atelier
+
+
+**Atlas de patterns** · [Résultats](research/rapport.md) · [Études de cas](research/cas.md) · [Sources et moteur de recherche](research/README.md)
+Adaptation du commit 8242f7d de [Underspace1](https://github.com/Underspace1/osu-mapping-skill). Licence MIT conservée. Le moteur PowerShell/C# d'origine est inchangé.
+
+- Pour utiliser le skill, extraire le dossier osu-mapping dans le répertoire de skills de l'assistant, en conservant SKILL.md à sa racine. Garder une copie de toute installation précédente.
+- Pour discuter d'une phrase, consulter [le guide Atelier](references/atelier.md). Il contient aussi les commandes Python et les limites de l'analyse.
+- Pour jouer la comparaison, importer [Atelier.osz](examples/Atelier.osz) dans osu! et comparer Flow et Alt dès 5 secondes. Le signal est synthétique, commencer à volume modéré.
+- Pour refaire le test, voir scripts/test_atelier.py, examples/choix.json et examples/lecture.json.
+
+La suite est le README du projet d'origine.
+
 # osu-mapping — un skill Claude Code qui mappe pour osu!
 
 Un **skill pour [Claude Code](https://claude.com/claude-code)** qui crée des beatmaps **osu!standard** jouables (`.osu` / `.osz`) à partir d'une simple demande :

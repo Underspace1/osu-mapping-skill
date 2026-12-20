@@ -264,7 +264,10 @@ namespace OsuMapping
             int run = 0;
             for (int i = 0; i < planned.Count; i++)
             {
-                bool cont = i > 0 && planned[i].GapBeats <= 0.27 && planned[i - 1].Kind == 'c' && planned[i].Section == planned[i - 1].Section;
+                bool cont = i > 0 && planned[i].GapBeats <= 0.27 && planned[i - 1].Kind == 'c' &&
+                    (planned[i].Section == planned[i - 1].Section ||
+                     (J.B(spec, "continueRuns", false) && planned[i].GapBeats > 0 &&
+                      planned[i].Kind != 's' && !J.B(secParams[planned[i].Section], "cutEntry", false)));
                 if (!cont) { // fermer le run precedent
                     run = 0;
                 }
@@ -369,6 +372,27 @@ namespace OsuMapping
 
             Last = bm;
             if (J.B(spec, "_noWrite", false)) return "";
+            // V5: bounded geometry search, without writing intermediate maps.
+            var review = Review.Check(bm);
+            int attempts = Math.Max(1, Math.Min(12, (int)J.D(spec, "qualityTrials", 1)));
+            int initialSeed = (int)J.D(spec, "seed", 1), chosen = initialSeed;
+            if (attempts > 1 && review.Cost > 0) {
+                double oldStars=StarCalc.Compute(bm).Stars;
+                var baseline=bm;
+                spec["_noWrite"]=true;
+                for(int trial=1;trial<attempts && review.Cost>0;trial++){
+                    spec["seed"]=initialSeed+trial;
+                    var alt=new Generator();alt.Generate(js.Serialize(spec),specDir);
+                    if(!Review.SameRhythm(baseline,alt.Last))continue;
+                    var candidate=Review.Check(alt.Last);
+                    if(candidate.Errors>review.Errors || candidate.Cost>=review.Cost)continue;
+                    if(Math.Abs(StarCalc.Compute(alt.Last).Stars-oldStars)>J.D(spec,"qualityStarTolerance",.12))continue;
+                    review=candidate;bm=alt.Last;chosen=initialSeed+trial;
+                }
+                spec.Remove("_noWrite");spec["seed"]=chosen;Last=bm;
+            }
+            Log.Add("V5 seed retenu : "+chosen);
+            if(review.Errors>0 && J.B(spec,"strictReview",false))throw new Exception(review.Summary());
             // ---- ecriture ----
             string outPath = J.S(spec, "output", null);
             if (string.IsNullOrEmpty(outPath)) outPath = Path.Combine(specDir, Sanitize(bm.Metadata["Artist"] + " - " + bm.Metadata["Title"] + " (" + bm.Metadata["Creator"] + ") [" + bm.Metadata["Version"] + "].osu"));
@@ -398,7 +422,7 @@ namespace OsuMapping
                 Log.Add("osz : " + osz);
             }
             var check = OsuParser.ParseLines(text.Split(new[] { "\r\n" }, StringSplitOptions.None), outPath);
-            Log.Add(Report.Summary(check));
+            Log.Add(Report.Summary(check)); Log.Add(Review.Check(check).Summary());
             return string.Join("\r\n", Log.ToArray());
         }
 

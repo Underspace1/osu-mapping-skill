@@ -37,7 +37,7 @@
             pour depasser un plafond d'etoiles en gardant le rythme de la reference
 #>
 param(
-    [Parameter(Position = 0, Mandatory = $true)][ValidateSet('find', 'list', 'inspect', 'analyze', 'stars', 'profile', 'mapper', 'mappers', 'generate', 'spread', 'preview', 'library', 'calibrate', 'online', 'fetch', 'audio', 'align', 'densify', 'patterns', 'bg', 'libindex', 'bursts', 'remap', 'jumpstyle', 'joueur')][string]$Command,
+    [Parameter(Position = 0, Mandatory = $true)][ValidateSet('review', 'find', 'list', 'inspect', 'analyze', 'stars', 'profile', 'mapper', 'mappers', 'generate', 'spread', 'preview', 'library', 'calibrate', 'online', 'fetch', 'audio', 'align', 'densify', 'patterns', 'bg', 'libindex', 'bursts', 'remap', 'jumpstyle', 'joueur')][string]$Command,
     [string]$Id,
     [string]$Ref,
     [double]$MinBpm = 120,
@@ -71,7 +71,7 @@ if (-not $OutDir) { $OutDir = Join-Path $projectRoot 'osu-mapping-workspace' }
 
 if (-not ('OsuMapping.Spread' -as [type])) {
     Add-Type -AssemblyName System.IO.Compression, System.IO.Compression.FileSystem, System.Web.Extensions, System.Drawing
-    $src = 'OsuCore', 'OsuAnalyzer', 'OsuInspect', 'OsuGenerator', 'OsuPreview', 'OsuDb', 'OsuStars', 'OsuProfile', 'OsuSpread', 'OsuAudio', 'OsuPatterns', 'OsuLibrary', 'OsuRemap', 'OsuJumpStyle', 'OsuCompose', 'OsuPlayer' | ForEach-Object { Join-Path $here "$_.cs" }
+    $src = 'OsuReview', 'OsuCore', 'OsuAnalyzer', 'OsuInspect', 'OsuGenerator', 'OsuPreview', 'OsuDb', 'OsuStars', 'OsuProfile', 'OsuSpread', 'OsuAudio', 'OsuPatterns', 'OsuLibrary', 'OsuRemap', 'OsuJumpStyle', 'OsuCompose', 'OsuPlayer' | ForEach-Object { Join-Path $here "$_.cs" }
     Add-Type -Path $src -ReferencedAssemblies System.Web.Extensions, System.IO.Compression, System.IO.Compression.FileSystem, System.Core, System.Drawing -IgnoreWarnings
 }
 [OsuMapping.StarCalc]::LoadCalibration($here)
@@ -146,6 +146,7 @@ switch ($Command) {
             Sort-Object Count -Descending | Select-Object -First $n |
             ForEach-Object { $s = $_.Group | Where-Object { -not [double]::IsNaN($_.Stars) } | ForEach-Object Stars | Sort-Object; "{0,-22} {1,4} diffs  {2:0.0}-{3:0.0}*" -f $_.Name, $_.Count, $s[0], $s[-1] }
     }
+    'review' { [OsuMapping.Review]::FileReport((Resolve-Path -LiteralPath $Path).Path) }
     'generate' {
         $g = New-Object OsuMapping.Generator
         $g.Generate([IO.File]::ReadAllText($Path), $OutDir)

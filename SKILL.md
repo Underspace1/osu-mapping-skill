@@ -1,43 +1,56 @@
 ---
 name: osu-mapping
-description: Crée des maps (beatmaps) osu!standard jouables (.osu / .osz) à la demande — jump maps, stream maps, hybrides, tech, flow, de Easy à Extreme, plus ou moins agressives, une seule diff ou un mapset complet visant des étoiles précises (ex. « de 2 à 10 étoiles ») — en imitant au besoin le style d'une map envoyée par l'utilisateur ou d'un mappeur connu (Sotarks, Lasse, Monstrata, browiec, DeviousPanda…) — à partir des sons présents dans le dossier Songs d'osu! ou de n'importe quel mp3 envoyé (le timing est alors repris de maps publiées trouvées en ligne et calées sur le fichier, ou détecté dans l'audio), en s'appuyant sur une analyse de la bibliothèque osu! de l'utilisateur (statistiques par niveau, par mappeur et par pattern). Contient la théorie du mapping (BPM, snaps, distance spacing, types de jumps, d'aim et de streams, spaced/linear/cut streams, bursts, stamina, kick/buzz sliders, SV, new combos) des profils de style de 30 mappeurs, un calcul d'étoiles calibré sur osu!.db, et des outils PowerShell pour trouver un son, lire sa structure, profiler un style, générer, contrôler et prévisualiser une map. Utilise ce skill dès que l'utilisateur parle de mapper, créer/générer une map ou une diff osu, d'un pattern osu (jumps, streams, triangles, aller-retours, deathstream…), d'analyser une map osu, un mappeur ou ses propres maps (« analyse toutes mes maps », « mon profil de joueur », « mappe pour moi »), de s'inspirer d'une map ou du style d'un mappeur, de faire plusieurs difficultés / un spread / des étoiles, ou d'expliquer le mapping, même s'il ne dit pas « skill » ou écrit « maps sous »/« map au-dessous » (dictée vocale de « maps osu »).
+description: Traduire une phrase simple en choix de mapping, proposer des fonds et retoucher une difficulté par passage. Créer des compilations, des storyboards et des profils de stamina. Discuter et analyser des beatmaps osu!standard, du choix de couche musicale aux patterns jouables, streams, jumps, sliders, timing, style de mapper, spread, contrôle et export .osu ou .osz. Utiliser aussi pour comparer deux lectures d’un passage ou étudier un profil de joueur.
 ---
 
 # osu-mapping
 
 Ce skill fabrique des beatmaps osu!standard à partir d'une demande en langage naturel (« fais-moi une jump map brutale sur INTERNET YAMERO, niveau Extra »). Réponds à l'utilisateur en français.
 
-Le point clé à garder en tête : **tu n'entends pas la musique**. Une bonne map suit la musique, donc tout le travail rythmique passe par une *map existante du même son* (la « référence », dans le dossier Songs ou trouvée en ligne) : elle donne le timing exact, la structure (intro, couplets, refrains en kiai, pauses) et un rythme déjà calé sur les sons. Le skill réutilise ou réécrit ce rythme, et recalcule toute la géométrie selon le style demandé.
+## Priorité V6 · dialogue et retouches
+
+Lire [le guide V6](references/dialogue-v6.md) dès la demande. Traduire les sensations en gestes par section. Si une ambiguïté change la jouabilité, poser directement une question à choix avec l’outil interactif disponible. Si la demande est claire, avancer. Pour un retour, reprendre la dernière difficulté choisie, verrouiller le reste et proposer une comparaison réversible. Pour le fond, proposer les bibliothèques V6. Ces règles remplacent les questionnaires systématiques et les anciens choix de source par défaut.
+
+## Priorité V5 · composer, comparer et contrôler
+
+Lire [Relecture V5](references/relecture-v5.md) avant toute production ou critique. Pour les façons de jouer, les pools et les références courtes, consulter [le rapport V5](research/rapport-v5.md) et utiliser scripts/tournoi.py et scripts/styles.py. Les totaux antérieurs concernent leurs versions respectives.
+
+Avant la génération, écrire le rôle de chaque phrase, choisir les accents et une sortie. Traiter les reprises et les tenues avec une intention explicite. Après chaque génération, lire le diagnostic V5. Utiliser review pour un fichier existant et scripts/ecoute.py avec le son disponible. Si CORRIGER, réparer la cause et relancer avant livraison. Si À REVOIR, inspecter chaque famille de signalements et justifier les exceptions. Réviser la grille quand le problème est musical et la géométrie quand le problème est spatial. Vérifier les transitions et conserver la version antérieure pour comparaison. Ne pas transformer une longue chaîne volontaire en sliders arbitraires. Indiquer les tests indisponibles.
+
+## Atelier V4 · consignes prioritaires
+
+Pour les maps anciennes et récentes, les transitions, le rythme et la difficulté, lire [Jeu V4](references/jeu-v4.md) et [Étude V4](research/rapport-v4.md). Lancer scripts/lecture.py sur chaque .osu disponible, scripts/charge.py pour le débit et les fenêtres, et lire charge dans les profils. Contrôler les entrées et sorties rapides, la longueur réelle des runs, les passages de récupération et chaque spinner. La bibliothèque V4 complète les profils V3. Les nombres de l'ancienne documentation décrivent ses propres échantillons.
+
+Pour compilation, medley, montage de plusieurs sons, conditions ou fond animé, suivre [Compilations](references/compilations.md). Exécuter le montage et la génération quand les sources sont disponibles. Rendre le .osz, les crédits, les coupes et les limites de validation. Sur un morceau seul, proposer une tenue ou un spinner ponctuel uniquement quand la phrase le justifie. Ne pas confondre temps calme et obligation de spinner. Le storyboard est optionnel sauf demande explicite.
+
+## Styles V3, consignes prioritaires pour les références et les sets
+
+Lis [le guide V3](references/styles-v3.md) et [la méthode](research/styles.md) dès qu'un titre sert de modèle, qu'un mapper est cité ou qu'une direction tech est demandée. Utilise scripts/styles.py. Plusieurs noms de mappers donnent par défaut une difficulté par personne. Garde le morceau cible et son timing. Fais préciser une diff ambiguë en présentant les options. Les règles V3 priment sur les variantes B et C historiques ci-dessous. Les anciens profils et la bibliothèque locale restent utiles pour contrôler les résultats. En discussion, montrer un choix de geste avec son coût joueur et une alternative.
+
+## Atelier musical prioritaire
+
+Pour les choix de style, comparaisons de diffs et recherches de patterns, consulte d’abord [le protocole de recherche](research/README.md), [les résultats](research/rapport.md) et [les études de cas](research/cas.md). Lance scripts/chercher.py avec les contraintes connues. Cite ID, fenêtre et métrique pertinente. Compare un exemple et un contre-exemple. Si la question porte sur une chanson précise, privilégie son timing et sa structure. Les statistiques agrégées donnent des pistes, jamais une prescription.
+
+
+Lis `references/atelier.md` pour tout travail musical. En discussion, propose deux gestes situés sur une phrase si le choix est ouvert. Si le son manque, montre un exemple explicitement fictif. Si l'utilisateur veut directement une map, applique ses préférences et documente les arbitrages. Ne bloque pas sur les détails secondaires.
+
+Distingue les mesures audio, les choix de la référence et tes hypothèses. Pour du 4/4 constant vérifié, utilise `scripts/atelier.py` pour confronter la référence au signal ou construire un brouillon autonome. Pour une grille complexe, garde le moteur natif. La méthode ci-dessous concerne surtout le flux avec référence et bibliothèque locale. Ignore les commandes locales indisponibles, signale les contrôles non réalisés.
 
 ## Méthode simple (à suivre pour chaque demande, même en une phrase)
 
-0. **Profil du joueur** : lis `<dossier de travail>\osu-mapping-workspace\profil-joueur.md` s'il existe. Il contient son niveau réel (étoiles qu'il joue et réussit), ses réglages (AR/CS/OD), les patterns qu'il recherche par rapport à sa bibliothèque, ses mappeurs préférés et, s'il mappe, son propre style. Sers-t'en pour les choix par défaut et pour ordonner les options de tes questions : ses mappeurs préférés en premier, l'option « recommandé » selon ses goûts. Il ne remplace jamais ce qu'il demande. Si le fichier n'existe pas, a plus de 30 jours, ou si l'utilisateur demande « analyse toutes mes maps / mon profil », lance `joueur` (1–3 min) et résume-lui le profil en 5–6 lignes.
+0. **Profil du joueur** : lis `<dossier de travail>\osu-mapping-workspace\profil-joueur.md` s'il existe. Il contient son niveau réel (étoiles qu'il joue et réussit), ses réglages (AR/CS/OD), les patterns qu'il recherche par rapport à sa bibliothèque, ses mappeurs préférés et, s'il mappe, son propre style. Sers-t'en pour les choix par défaut et pour ordonner les options de tes questions : ses mappeurs préférés en premier, l'option « recommandé » selon ses goûts. Il ne remplace jamais ce qu'il demande. Si l'utilisateur demande « analyse toutes mes maps / mon profil », lance `joueur` (1–3 min) et résume-lui le profil en 5–6 lignes.
 
-1. **Poser les questions qui manquent** (voir ci-dessous) — une seule fois, avec des choix.
+1. Appliquer le dialogue V6 si une décision reste ouverte.
 2. **Timing d'abord** : trouver la référence (Songs → `find` ; sinon en ligne → `online`/`fetch`/`align`). Rien n'est placé tant que BPM, offset et temps fort ne sont pas vérifiés (`references/wiki-osu.md` §1).
 3. **Écouter avec les yeux** : `inspect` sur la référence → découper en sections (intro, couplet, montée, refrain/kiai, cassure, outro) et noter quels sons chaque section suit.
 4. **Une référence par niveau** : diff légère existante pour Normal/Hard, diff dense pour Insane+, `densify` au-delà du plafond. Jamais de grilles uniformes inventées.
 5. **Placement appris, style par section** : le générateur place chaque mesure **par l'exemple** (`"patterning": "library"`, par défaut) — il reprend la géométrie de vraies mesures de la bibliothèque qui ont exactement le même rythme, au même niveau : c'est ce qui donne des sliders de la bonne taille au bon endroit, des sauts qui partent du bout des sliders, des lignes/triangles/étoiles là où les mappeurs les mettent pour ce rythme. Ne pas inventer la géométrie à la main. Le style demandé se règle **par section** avec `libPrefer` (ex. drops `"linear,triangle"`), `sv` (sliders lents dans les passages calmes, plus rapides dans les drops) et `"nc": "library"` ; règles du tier respectées (`references/wiki-osu.md` §2). Si `library-mesures.tsv` n'existe pas, lancer `libindex` d'abord.
-6. **Fond d'écran** : `bg -Query` avec 2–3 mots-clés tirés du son (genre, ambiance, couleurs, univers de l'artiste), proposer 3 images à l'utilisateur (question à choix, avec le lien de chaque page), puis `bg -Id <choix>` et `"background"` dans le plan. Citer la page source dans la description de la map.
+6. Choisir le fond selon le guide V6 et conserver les crédits.
 7. **Contrôler puis livrer** : `patterns -Path <map>` doit ressembler à la ligne du même niveau dans `osu-mapping-workspace\patterns-report.md` (notamment la part de notes près des bords) ; étoiles, 0 hors écran, chevauchements ≈ 0, `preview` regardé ; dire honnêtement ce qui est incertain (temps fort, offset à ±20 ms) et ce qu'il faut tester en jeu.
 
 ### Questions à poser quand la demande est courte
 
-Si l'outil de questions à choix (`AskUserQuestion`) est disponible, l'utiliser **avant de commencer**, en un seul appel (4 questions maximum, 2–4 choix chacune, l'option recommandée en premier avec « (recommandé) »). Ne demander que ce que le message ne dit pas ; ce que l'utilisateur a déjà précisé ne se redemande pas. Sans cet outil, poser les mêmes questions en liste numérotée avec des choix.
-
-**L'utilisateur préfère qu'on lui pose des questions plutôt qu'on devine.** Dès qu'un choix artistique n'est pas tranché par sa demande, demande-lui avant de mapper : type de jumps, ressemblance avec la map d'inspiration, voix de mappeur par diff, traitement des passages calmes, streams. Une deuxième série de questions est acceptable si la première ouvre de nouveaux choix. Formule les questions et les choix avec le **vocabulaire osu!** de `references/vocabulaire-patterns.md` §6 (aller-retours, échelles, linéaires, cross-screen, étoiles, carrés, speed jumps, spaced streams, cut streams, kick sliders…). Chaque choix dit en une ligne à quoi il ressemble et cite un mappeur qui le fait, chiffres mesurés à l'appui (par ex. « Carbone : 73 % de cross-screen »). Si une map existante du même son a plusieurs diffs, mesure-les d'abord avec `jumpstyle` pour proposer des voix réelles.
-
-Questions types (en choisir au plus 4, les plus utiles) :
-- **Difficulté** — « Une seule diff ou un set ? » : *Un set complet Normal → Expert (recommandé)* / *Une diff Insane (~5★)* / *Une diff Extra (~6★)* / *Une diff Extreme (7★+)*. Si l'utilisateur donne déjà des étoiles, ne pas demander.
-- **Style** — « Quel genre de map ? » : *Jumps (sauts sur les temps forts)* / *Streams (suites de notes rapides)* / *Hybride jumps + streams (recommandé pour une chanson énergique)* / *Flow / sliders (confortable)*.
-- **Intensité** — « Quelle agressivité ? » : *Standard (recommandé)* / *Douce* / *Agressive* / *Brutale (cross-screen, longues chaînes)*.
-- **Timing / BPM** (seulement si le son n'est pas dans Songs) — d'abord lancer `audio` pour proposer le BPM détecté : « J'ai détecté 174 BPM. Comment caler la map ? » : *Reprendre le timing d'une map publiée du même son (recommandé)* / *Utiliser le BPM détecté* / *Je donne BPM et offset (éditeur osu!, F6)*.
-- **Portion** (chanson longue) — *Chanson entière (recommandé)* / *Refrain / drop seulement* / *Version courte (~1:30)*.
-- **Style tech** (si l'utilisateur parle de tech ou de sliders travaillés) — *Tech léger : formes et angles tech, vitesses de sliders constantes (recommandé)* / *Tech complet : vitesses de sliders variables (points verts)* / *Pas de tech*. → `libPrefer: "tech"`, plus `libSv: true` pour le tech complet.
-- **Type de sauts** (si l'utilisateur veut une jump map sans préciser) — *Formes variées : triangles, aller-retours, carrés (recommandé)* / *Aller-retours gauche-droite / haut-bas* / *Sauts longs et linéaires* / *Étoiles et carrés croisés (agressif)*.
-- **Fond d'écran** (posée après la recherche `bg -Query`, sur les 3 meilleures images) — *Image 1 (recommandé)* / *Image 2* / *Image 3* / *Garder le fond de la référence*. Télécharger une image demande l'accord de l'utilisateur : son choix dans cette question vaut accord pour cette image.
-
-Après les réponses, annoncer en 2–3 lignes le plan retenu (son, référence, diffs visées, style par section), puis enchaîner sans redemander.
+Appliquer le dialogue V6. Demander uniquement ce qui change réellement le résultat.
 
 ## Contraintes de l'utilisateur
 
@@ -90,7 +103,7 @@ Toutes les commandes : `& "<chemin du skill>\scripts\osu.ps1" <commande> ...` (c
 ## Déroulé
 
 ### 1. Comprendre la demande
-Repère : le son, le niveau visé (Hard / Insane / Extra / Extreme ou étoiles approximatives), le style (jump, stream, hybride, tech, flow, alt, stamina), l'agressivité (douce → brutale), la portion (map entière, refrain seulement…), et d'éventuels désirs précis (cross-screen, deathstream, kick sliders, CS…). Ce qui manque parmi difficulté, style, intensité et timing se demande **une fois**, avec les questions à choix de la « Méthode simple » ; les petits détails restants (CS, SV…), choisis-les toi-même et annonce-les.
+Repère : le son, le niveau visé (Hard / Insane / Extra / Extreme ou étoiles approximatives), le style (jump, stream, hybride, tech, flow, alt, stamina), l'agressivité (douce → brutale), la portion (map entière, refrain seulement…), et d'éventuels désirs précis (cross-screen, deathstream, kick sliders, CS…).
 
 ### 2. Trouver le son et la référence
 `find -Query`. Choisis la référence selon la cible :
@@ -103,8 +116,8 @@ Si le son **n'est pas dans Songs** (ex. un mp3 de Téléchargements), ne mappe p
 `inspect` sur la référence. Repère :
 - les **kiai** (refrains/drops) et les mesures à forte densité → sections intenses ;
 - les mesures vides ou très légères → intro, ponts, pauses ;
-- les grilles répétées → motifs musicaux (même grille = même phrase musicale → même famille de pattern) ;
-- les `xxxx` longs dans la référence = vrais roulements/streams dans la musique ; les `x.x.` = pulsation en croches ; les `o---` = sons tenus.
+- les grilles répétées suggèrent un rappel. Compare aussi timbre, harmonie et fonction avant de reprendre le motif.
+- les `xxxx` décrivent le tapping de la référence. Vérifie si la musique justifie une chaîne, une sélection d’accents ou une tenue.
 Découpe le son en sections (en mesures `mXXX`). Évite de couper au milieu d'une phrase : les sections commencent en général sur des multiples de 4 ou 8 mesures, ou au début d'un kiai.
 
 ### 4. Choisir les réglages
@@ -119,8 +132,8 @@ Pour chaque section, décide :
 - **la courbe d'intensité** : intro/couplets plus calmes, montée, pic au kiai, retombée. Varier les formes entre sections évite la monotonie ; répéter la même forme sur les phrases qui se répètent rend la map lisible.
 
 **Règles de qualité (à respecter même sur un prompt très court)** — une demande comme « map axée long jumps et linear jumps, de 2,5 à 7,77★ » décrit l'*accent* de la map, pas une recette à appliquer à chaque note :
-- **Le rythme vient toujours d'une vraie map du son** (Songs, sinon en ligne : section « Son absent de Songs »). Ne jamais remplir une chanson de grilles uniformes (`x.x.` partout) écrites à la main : c'est ce qui donne une map « full jump » mal rythmée. Les grilles écrites ne servent qu'à retoucher une référence (densifier un kiai, ajouter un triple sur un fill) ou en tout dernier recours.
-- **Les sliders restent sur les sons tenus** de la référence (`refSliders: "keep"`), avec `nc: "reference"` et `hitsounds: "reference"` : les NC et les claps/finishes du mappeur suivent la musique. `refSliders: "circles"` seulement si l'utilisateur veut explicitement une map sans sliders.
+- **Justifie chaque grille** par les appuis du son. Une référence constitue une lecture possible. Vérifie tout ajout ou retrait et évite les remplissages uniformes.
+- En mode référence, pars de `refSliders: "keep"` et vérifie que les fins, NC et hitsounds restent pertinents après réécriture.
 - **Le style demandé se règle par section** : les sauts longs/linéaires vont sur les drops, les refrains et les sections en noires (« hands up », temps forts), avec `accent` sur les temps forts ; intro, cassures et ponts restent plus calmes (`flow`, `wide`, sliders en courbe). C'est le contraste qui fait ressentir les sauts.
 - **Une référence par niveau** dans un spread : diff légère d'un mappeur pour Hard/Insane, diff dense pour Extra+, version densifiée (`densify`) au-delà du plafond. Filtrer une jump map en `halfs` pour faire une Hard garde une densité d'Insane.
 - **Contrôler la cohérence avant de livrer** : étoiles, sauts médians plausibles pour le tier (§8 de la théorie : une 7–8★ n'a pas besoin de 400 px de médiane), 0 hors terrain, chevauchements ≈ 0, et `preview` regardé sur un kiai.

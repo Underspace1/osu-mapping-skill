@@ -72,7 +72,7 @@ namespace OsuMapping
         public TimingPoint RedAt(double t)
         {
             TimingPoint best = null;
-            foreach (var tp in Timing) { if (!tp.Uninherited) continue; if (best == null) best = tp; if (tp.Time <= t + 1) best = tp; else break; }
+            foreach (var tp in Timing) { if (!tp.Uninherited) continue; if (best == null) best = tp; if (tp.Time <= t + 0.001) best = tp; else break; }
             return best;
         }
         public double SvAt(double t)
@@ -81,7 +81,7 @@ namespace OsuMapping
             double sv = 1.0; TimingPoint red = null;
             foreach (var tp in Timing)
             {
-                if (tp.Time > t + 1) break;
+                if (tp.Time > t + 0.001) break;
                 if (tp.Uninherited) { red = tp; sv = 1.0; } else sv = tp.SvMultiplier;
             }
             return sv;
