@@ -30,6 +30,10 @@ Claude pose d'abord les questions qui manquent (style de jumps, ressemblance, vo
   - sliders : kick, buzz, SV.
   
   Chaque terme a des chiffres par niveau et par mappeur.
+- **Un profil du joueur** avec la commande `joueur` :
+  - Claude lit toute ta bibliothèque en lecture seule : maps jouées et récentes, notes obtenues, collections perso, tes propres maps si tu mappes ;
+  - il en déduit ton niveau réel, tes réglages, les patterns que tu recherches et tes mappeurs préférés ;
+  - il s'en sert ensuite pour mapper **pour toi** et pour mettre en premier, dans ses questions, les options qui te ressemblent.
 - **Fonds d'écran** cherchés sur wallhaven.cc (tout public), redimensionnés aux normes osu!.
 - **Aperçus PNG** des patterns, pour vérifier visuellement.
 
@@ -73,6 +77,14 @@ Le générateur apprend le placement sur **ta** bibliothèque. Indexe-la une foi
 & "$env:USERPROFILE\.claude\skills\osu-mapping\scripts\osu.ps1" libindex
 ```
 
+Puis, pour que Claude mappe **pour toi**, dis-lui « analyse toutes mes maps ». Il lance alors la commande suivante, qui prend 1 à 3 minutes :
+
+```powershell
+& "$env:USERPROFILE\.claude\skills\osu-mapping\scripts\osu.ps1" joueur
+```
+
+Il écrit `profil-joueur.md`, que Claude relit avant chaque map.
+
 Optionnel, après avoir ajouté beaucoup de maps : `calibrate` (recalibre les étoiles) et `jumpstyle` sans argument (remesure le vocabulaire sur ta bibliothèque).
 
 ## Utilisation
@@ -83,6 +95,8 @@ Parle simplement à Claude, en français ou en anglais :
 - « Mappe ce mp3 : `C:\...\son.mp3`, 5 diffs de 8 à 10★, inspiré de https://osu.ppy.sh/beatmapsets/1232750#osu/2562794. »
 - « Analyse les jumps de cette map et dis-moi ce qui la rend lisible. »
 - « Refais Blue Zenith à la Sotarks, de 3 à 9★. »
+- « Analyse toutes mes maps et dis-moi quel type de joueur je suis. »
+- « Mappe-moi une diff faite pour moi sur ce son. »
 - « Quelle est la différence entre un stream espacé et un cut stream ? »
 
 Claude pose ses questions, annonce son plan, mappe, contrôle, puis te donne le chemin du `.osz`. **Double-clique** sur le `.osz` : osu! l'importe, et les diffs apparaissent avec « Claude » comme créateur.
@@ -95,6 +109,7 @@ Toutes les commandes passent par `scripts\osu.ps1 <commande>`. Claude les lance 
 |---|---|
 | `find -Query "…"` / `list` / `inspect` | trouver un son dans Songs, lire ses diffs, voir la grille rythmique mesure par mesure |
 | `analyze` / `stars` | résumé des patterns, étoiles estimées |
+| `joueur` | **ton profil de joueur** (niveau, réglages, patterns préférés, mappeurs, tes propres maps) → `profil-joueur.md` |
 | `jumpstyle -Path map.osu` | grammaire des sauts d'une map (1/4 compris) + consignes pour s'en inspirer |
 | `jumpstyle` (sans `-Path`) | vocabulaire mesuré sur toute la bibliothèque → `vocabulaire-report.md` |
 | `online` / `fetch` / `align` | trouver des maps du son en ligne, télécharger les `.osu`, les caler sur ton mp3 |

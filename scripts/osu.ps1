@@ -15,6 +15,8 @@
             miroirs aux bords, CS/AR/OD) pour viser des etoiles -> un .osz ; a preferer quand la map existe deja
   jumpstyle -Path  "map.osu"              GRAMMAIRE DES SAUTS d'une map envoyee (1/4 compris) : formes, paires, echelles, ecran, NC
             + consignes a recopier dans le brief ; obligatoire avant de s'inspirer d'une map
+  joueur    [-Limit 1500] [-Name pseudo]   PROFIL DU JOUEUR : analyse toute la bibliotheque, les maps jouees, les notes, les collections
+            et ses propres maps -> osu-mapping-workspace\profil-joueur.md (+ .json) ; a lire avant de mapper pour lui
   preview   -Path  "map.osu" -From ms [-To ms] [-Measures 1] [-Out x.png]   dessine les patterns
   library   [-Limit N]                     re-analyse toute la bibliotheque (statistiques par tier d'AR)
   calibrate [-Limit N]                     recalibre le calcul d'etoiles sur osu!.db
@@ -35,7 +37,7 @@
             pour depasser un plafond d'etoiles en gardant le rythme de la reference
 #>
 param(
-    [Parameter(Position = 0, Mandatory = $true)][ValidateSet('find', 'list', 'inspect', 'analyze', 'stars', 'profile', 'mapper', 'mappers', 'generate', 'spread', 'preview', 'library', 'calibrate', 'online', 'fetch', 'audio', 'align', 'densify', 'patterns', 'bg', 'libindex', 'bursts', 'remap', 'jumpstyle')][string]$Command,
+    [Parameter(Position = 0, Mandatory = $true)][ValidateSet('find', 'list', 'inspect', 'analyze', 'stars', 'profile', 'mapper', 'mappers', 'generate', 'spread', 'preview', 'library', 'calibrate', 'online', 'fetch', 'audio', 'align', 'densify', 'patterns', 'bg', 'libindex', 'bursts', 'remap', 'jumpstyle', 'joueur')][string]$Command,
     [string]$Id,
     [string]$Ref,
     [double]$MinBpm = 120,
@@ -69,7 +71,7 @@ if (-not $OutDir) { $OutDir = Join-Path $projectRoot 'osu-mapping-workspace' }
 
 if (-not ('OsuMapping.Spread' -as [type])) {
     Add-Type -AssemblyName System.IO.Compression, System.IO.Compression.FileSystem, System.Web.Extensions, System.Drawing
-    $src = 'OsuCore', 'OsuAnalyzer', 'OsuInspect', 'OsuGenerator', 'OsuPreview', 'OsuDb', 'OsuStars', 'OsuProfile', 'OsuSpread', 'OsuAudio', 'OsuPatterns', 'OsuLibrary', 'OsuRemap', 'OsuJumpStyle', 'OsuCompose' | ForEach-Object { Join-Path $here "$_.cs" }
+    $src = 'OsuCore', 'OsuAnalyzer', 'OsuInspect', 'OsuGenerator', 'OsuPreview', 'OsuDb', 'OsuStars', 'OsuProfile', 'OsuSpread', 'OsuAudio', 'OsuPatterns', 'OsuLibrary', 'OsuRemap', 'OsuJumpStyle', 'OsuCompose', 'OsuPlayer' | ForEach-Object { Join-Path $here "$_.cs" }
     Add-Type -Path $src -ReferencedAssemblies System.Web.Extensions, System.IO.Compression, System.IO.Compression.FileSystem, System.Core, System.Drawing -IgnoreWarnings
 }
 [OsuMapping.StarCalc]::LoadCalibration($here)
@@ -147,6 +149,14 @@ switch ($Command) {
     'generate' {
         $g = New-Object OsuMapping.Generator
         $g.Generate([IO.File]::ReadAllText($Path), $OutDir)
+    }
+    'joueur' {
+        # profil du joueur : toute la bibliotheque + parties jouees, notes, collections, ses propres maps (lecture seule)
+        $osuDir = Split-Path -Parent $OsuDb
+        $pname = $Name
+        if (-not $pname) { $cfg = Get-ChildItem -LiteralPath $osuDir -Filter 'osu!.*.cfg' -ErrorAction SilentlyContinue | Select-Object -First 1; if ($cfg) { $pname = $cfg.Name -replace '^osu!\.(.+)\.cfg$', '$1' } }
+        $n = if ($Limit -gt 0) { $Limit } else { 1500 }
+        [OsuMapping.Player]::Run($Songs, $OsuDb, (Join-Path $osuDir 'collection.db'), $OutDir, $pname, $n)
     }
     'jumpstyle' {
         if (-not $Path) { $n = if ($Limit -gt 0) { $Limit } else { 3000 }; [OsuMapping.JumpStyle]::Library($Songs, $OsuDb, (Join-Path $OutDir 'vocabulaire-report.md'), $n); break }
