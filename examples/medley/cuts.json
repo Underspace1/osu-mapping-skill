@@ -1,0 +1,128 @@
+[
+  {
+    "file": "part1.wav",
+    "credit": "Étude 1 · Cadence",
+    "sourceMs": 2500.0,
+    "targetMs": 1000.0,
+    "endMs": 9000.0,
+    "bpm": 120.0,
+    "bars": [
+      {
+        "m": 0,
+        "ms": 1000,
+        "role": "pulse",
+        "observed": "................",
+        "grid": "o------------...",
+        "sv": 0.65
+      },
+      {
+        "m": 1,
+        "ms": 3000,
+        "role": "pulse",
+        "observed": "x.x.x.x.x.x.x.x.",
+        "grid": "x.x.x.x.x.x.x.x.",
+        "sv": 1
+      },
+      {
+        "m": 2,
+        "ms": 5000,
+        "role": "pulse",
+        "observed": "x.x.x.x.x.x.x.x.",
+        "grid": "x.x.x.x.x.x.x.x.",
+        "sv": 1
+      },
+      {
+        "m": 3,
+        "ms": 7000,
+        "role": "spinner",
+        "observed": "x...............",
+        "grid": "s------------...",
+        "sv": 1
+      }
+    ]
+  },
+  {
+    "file": "part2.wav",
+    "credit": "Étude 2 · Cadence",
+    "sourceMs": 2000.0,
+    "targetMs": 9500.0,
+    "endMs": 15500.0,
+    "bpm": 160.0,
+    "bars": [
+      {
+        "m": 0,
+        "ms": 9500,
+        "role": "pulse",
+        "observed": "..x.xxx.x.x.xxx.",
+        "grid": "x.x.xxx.x.x.xxx.",
+        "sv": 1
+      },
+      {
+        "m": 1,
+        "ms": 11000,
+        "role": "pulse",
+        "observed": "x.x.xxx.x.x.xxx.",
+        "grid": "x.x.x.x.x.x.x.x.",
+        "sv": 1
+      },
+      {
+        "m": 2,
+        "ms": 12500,
+        "role": "pulse",
+        "observed": "x.x.xxx.x.x.xxx.",
+        "grid": "x.x.x.x.x.x.x.x.",
+        "sv": 1
+      },
+      {
+        "m": 3,
+        "ms": 14000,
+        "role": "pulse",
+        "observed": "x.x.xxx.x.x.xxx.",
+        "grid": "x.x.xxx.x...o--.",
+        "sv": 1
+      }
+    ]
+  },
+  {
+    "file": "part3.wav",
+    "credit": "Étude 3 · Cadence",
+    "sourceMs": 1833.333,
+    "targetMs": 15500.0,
+    "endMs": 20833.333,
+    "bpm": 180.0,
+    "bars": [
+      {
+        "m": 0,
+        "ms": 15500,
+        "role": "pulse",
+        "observed": "..x.x.x.x.x.x.x.",
+        "grid": "..x.x.x.x.x.x.x.",
+        "sv": 1
+      },
+      {
+        "m": 1,
+        "ms": 16833,
+        "role": "roulement",
+        "observed": "xxxxxxxxxxxxxxxx",
+        "grid": "xxxxxxxxxxxxxxxx",
+        "sv": 1
+      },
+      {
+        "m": 2,
+        "ms": 18167,
+        "role": "roulement",
+        "observed": "xxxxxxxxxxxxxxxx",
+        "grid": "xxxxxxxxxxxxxxxx",
+        "sv": 1
+      },
+      {
+        "m": 3,
+        "ms": 19500,
+        "role": "pulse",
+        "observed": "x.x.x.x.x.x.x.x.",
+        "grid": "x...x.x.o----...",
+        "sv": 1
+      }
+    ]
+  }
+]

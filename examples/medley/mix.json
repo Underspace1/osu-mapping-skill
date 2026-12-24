@@ -1,0 +1,13 @@
+{
+ "title":"Lignes de nuit","artist":"Cadence","creator":"Atelier","version":"Trois mouvements",
+ "style":{"jumpShape":"wide","jumpSpacing":140,"streamSpacing":37,"streamShape":"curved"},
+ "rules":[{"roles":["roulement"],"minBpm":175,"minRun":8,"set":{"streamSpacing":31,"streamTurn":15}}],
+ "clips":[
+ {"file":"part1.wav","credit":"Étude 1 · Cadence","bpm":120,"startMs":2500,"bars":4,"gapMs":500,
+ "edits":{"0":{"rhythm":"o---|----|----|-...","sv":0.65},"3":{"spinner":true}}},
+ {"file":"part2.wav","credit":"Étude 2 · Cadence","bpm":160,"startMs":2000,"bars":4,
+ "edits":{"0":{"rhythm":"x.x.|xxx.|x.x.|xxx."},"3":{"rhythm":"x.x.|xxx.|x...|o--."}}},
+ {"file":"part3.wav","credit":"Étude 3 · Cadence","bpm":180,"startMs":1833.333,"bars":4,
+ "edits":{"1":{"rhythm":"xxxx|xxxx|xxxx|xxxx","streamSpacing":32},"2":{"rhythm":"xxxx|xxxx|xxxx|xxxx","streamSpacing":32},"3":{"rhythm":"x...|x.x.|o---|-..."}}}
+ ]
+}
