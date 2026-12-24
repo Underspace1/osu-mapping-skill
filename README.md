@@ -1,6 +1,6 @@
 # osu-mapping V6 · Du ressenti au geste
 
-[Guide du dialogue et commandes](references/dialogue-v6.md) · [Fiche audio de démonstration](examples/Retour.html) · [Comparer trois difficultés](examples/Retouches-A-B.osz) · [Galerie locale](examples/fonds/index.html)
+[Guide du dialogue et commandes](references/dialogue-v6.md) · [Fiche audio de démonstration](examples/Retour.html) · [Comparer trois difficultés](examples/Retouches-A-B.osz) · [Galerie locale](examples/fonds/index.html) · [Toutes les nouveautés](CHANGELOG.md)
 
 Décompresser le dossier complet et charger SKILL.md dans un agent compatible. Les utilitaires V6 utilisent Python 3.10+ et Pillow pour les fonds. Pour démarrer sans installation, ouvrir la fiche HTML dans un navigateur. Les anciennes commandes restent disponibles.
 
@@ -76,7 +76,8 @@ Claude pose d'abord les questions qui manquent (style de jumps, ressemblance, vo
 
 ## Prérequis
 
-- **Windows** avec **Windows PowerShell 5.1**, déjà installé. Le C# est compilé à la volée : pas de Python, pas de Node, rien à installer.
+- **Windows** avec **Windows PowerShell 5.1**, déjà installé. Le C# est compilé à la volée : les commandes `osu.ps1` ne demandent rien à installer.
+- **Python 3.10+** pour les outils ajoutés depuis l'édition Atelier (`scripts/*.py`). `styles.py`, `chercher.py`, `brief.py`, `charge.py` et `tournoi.py` n'ont besoin de rien d'autre. Les outils audio et les compilations demandent aussi FFmpeg, NumPy et SciPy, les fonds et les storyboards Pillow.
 - **osu! (stable)** installé, avec son dossier `Songs` et `osu!.db` (par défaut `%LOCALAPPDATA%\osu!`).
 - **Claude Code**, en ligne de commande, dans l'application de bureau ou dans un IDE.
 
@@ -211,7 +212,7 @@ What it does:
 - It builds each difficulty in a distinct mapper "voice". It modifies existing maps rather than regenerating them, and recomposes a few sections into readable linear or rotating cross-screen patterns.
 - It checks the result (stars, off-screen notes, overlaps, previews), then hands you an `.osz` to double-click.
 
-Requirements: Windows with PowerShell 5.1, osu! stable, and Claude Code.
+Requirements: Windows with PowerShell 5.1, osu! stable, and Claude Code. The Python tools in `scripts/` need Python 3.10+; the audio and image ones also need FFmpeg, NumPy, SciPy or Pillow.
 
 Install:
 1. Clone the repo into `%USERPROFILE%\.claude\skills\osu-mapping`.

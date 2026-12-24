@@ -55,7 +55,7 @@ Appliquer le dialogue V6. Demander uniquement ce qui change réellement le résu
 ## Contraintes de l'utilisateur
 
 - Tous les fichiers vont dans le **dossier de travail** : `%OSU_MAPPING_HOME%` s'il est défini, sinon `Documents\osu-mapping`. Les maps générées vont dans `<dossier de travail>\osu-maps-generees\`, les plans et essais dans `<dossier de travail>\osu-mapping-workspace\`. Rien n'est créé ailleurs. Le dossier Songs (`%LOCALAPPDATA%\osu!\Songs`) se lit mais ne s'écrit pas, sauf demande explicite.
-- Pas de Python/Node sur la machine : tout passe par `scripts/osu.ps1` (Windows PowerShell 5.1 + C# compilé à la volée).
+- Le moteur passe par `scripts/osu.ps1` (Windows PowerShell 5.1 + C# compilé à la volée). Les scripts `scripts/*.py` demandent Python 3.10+ : vérifier sa présence avant de les lancer. S'il manque, le dire, proposer de l'installer et continuer avec les commandes `osu.ps1`.
 
 ## Outils
 
