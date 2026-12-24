@@ -1,0 +1,146 @@
+[
+  {
+    "m": 0,
+    "ms": 1000,
+    "grid": "x...............",
+    "db": -21.6,
+    "continuity": 0.71,
+    "high": 0.02,
+    "offgrid_ms": [],
+    "delta_db": 0.0,
+    "run": 1,
+    "echo": null,
+    "hypothese": "tenue",
+    "options": {
+      "legato": "o------.........",
+      "ponctuation": "x..............."
+    },
+    "choix": "legato",
+    "retenu": "o-----------....",
+    "chaine_cercles_max": 0,
+    "appuis": 1,
+    "appuis_4_mesures": 1,
+    "a_revoir": []
+  },
+  {
+    "m": 1,
+    "ms": 3000,
+    "grid": "x...x...x...x...",
+    "db": -22.8,
+    "continuity": 0.0,
+    "high": 0.02,
+    "offgrid_ms": [],
+    "delta_db": -1.2,
+    "run": 1,
+    "echo": null,
+    "hypothese": "pulse",
+    "options": {
+      "pulse": "x...x...x...x...",
+      "accents": "x...x...x...x...",
+      "detail": "x...x...x...x..."
+    },
+    "choix": "pulse",
+    "retenu": "x...x...x...x...",
+    "chaine_cercles_max": 1,
+    "appuis": 4,
+    "appuis_4_mesures": 5,
+    "a_revoir": []
+  },
+  {
+    "m": 2,
+    "ms": 5000,
+    "grid": "xxxxxxxxxxxxxxxx",
+    "db": -16.8,
+    "continuity": 0.03,
+    "high": 0.1,
+    "offgrid_ms": [],
+    "delta_db": 6.0,
+    "run": 16,
+    "echo": null,
+    "hypothese": "roulement",
+    "options": {
+      "flow": "xxxxxxxxxxxxxxxx",
+      "spaced": "xxxxxxxxxxxxxxxx",
+      "alt": "x.x.x.x.x.x.x.x."
+    },
+    "choix": "spaced",
+    "retenu": "xxxxxxxxxxxxxxxx",
+    "chaine_cercles_max": 16,
+    "appuis": 16,
+    "appuis_4_mesures": 21,
+    "a_revoir": []
+  },
+  {
+    "m": 3,
+    "ms": 7000,
+    "grid": "xxxxxxxxxxxxxxxx",
+    "db": -16.8,
+    "continuity": 0.03,
+    "high": 0.95,
+    "offgrid_ms": [],
+    "delta_db": 0.0,
+    "run": 16,
+    "echo": null,
+    "hypothese": "aigus",
+    "options": {
+      "pulse": "x.x.x.x.x.x.x.x.",
+      "accents": "x...x...x...x...",
+      "detail": "xxxxxxxxxxxxxxxx"
+    },
+    "choix": "accents",
+    "retenu": "x...x...x...x...",
+    "chaine_cercles_max": 17,
+    "appuis": 4,
+    "appuis_4_mesures": 25,
+    "a_revoir": [
+      "Vérifier endurance et sortie",
+      "Confirmer la couche aiguë avant de densifier"
+    ]
+  },
+  {
+    "m": 4,
+    "ms": 9000,
+    "grid": "................",
+    "db": -120.0,
+    "continuity": 0.0,
+    "high": 0.01,
+    "offgrid_ms": [],
+    "delta_db": -103.2,
+    "run": 0,
+    "echo": null,
+    "hypothese": "vide",
+    "options": {
+      "pause": "................"
+    },
+    "choix": "pause",
+    "retenu": "................",
+    "chaine_cercles_max": 0,
+    "appuis": 0,
+    "appuis_4_mesures": 24,
+    "a_revoir": []
+  },
+  {
+    "m": 5,
+    "ms": 11000,
+    "grid": "x...x...x...x...",
+    "db": -22.8,
+    "continuity": 0.0,
+    "high": 0.02,
+    "offgrid_ms": [],
+    "delta_db": 97.2,
+    "run": 1,
+    "echo": 1,
+    "hypothese": "pulse",
+    "options": {
+      "pulse": "x...x...x...x...",
+      "accents": "x...x...x...x...",
+      "detail": "x...x...x...x..."
+    },
+    "choix": "pulse",
+    "retenu": "x...x...x...x...",
+    "chaine_cercles_max": 1,
+    "appuis": 4,
+    "appuis_4_mesures": 24,
+    "a_revoir": []
+  }
+]

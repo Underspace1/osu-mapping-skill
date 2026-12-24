@@ -1,0 +1,38 @@
+{
+  "qualityTrials": 6,
+  "peaks": [
+    5,
+    9,
+    10
+  ],
+  "calm": [
+    0,
+    3
+  ],
+  "diffs": [
+    {
+      "name": "precision",
+      "source": "mode:precision",
+      "stars": 4.8,
+      "ar": 9
+    },
+    {
+      "name": "spaced-stream",
+      "source": "mode:spaced-stream",
+      "stars": 4.8,
+      "ar": 9
+    },
+    {
+      "name": "burst-control",
+      "source": "mode:burst-control",
+      "stars": 4.8,
+      "ar": 9
+    },
+    {
+      "name": "marathon",
+      "source": "mode:marathon",
+      "stars": 4.8,
+      "ar": 9
+    }
+  ]
+}

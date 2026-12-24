@@ -1,0 +1,452 @@
+[
+  {
+    "name": "Impulse",
+    "mode": null,
+    "source": "mapper:Sotarks",
+    "gestures": {
+      "2": [
+        {
+          "family": "backforth",
+          "votes": 3,
+          "example": {
+            "id": 2349543,
+            "ms": 49071,
+            "bins": "444",
+            "flips": 0,
+            "occurrences": 2
+          }
+        },
+        {
+          "family": "triangle",
+          "votes": 1,
+          "example": {
+            "id": 1115622,
+            "ms": 2799,
+            "bins": "334",
+            "flips": 0,
+            "occurrences": 1
+          }
+        },
+        {
+          "family": "zigzag",
+          "votes": 1,
+          "example": {
+            "id": 2168649,
+            "ms": 3811,
+            "bins": "124",
+            "flips": 3,
+            "occurrences": 1
+          }
+        }
+      ],
+      "4": [
+        {
+          "family": "curved",
+          "votes": 10,
+          "example": {
+            "id": 1870441,
+            "ms": 104756,
+            "bins": "111",
+            "flips": 0,
+            "occurrences": 5
+          }
+        },
+        {
+          "family": "cut",
+          "votes": 9,
+          "example": {
+            "id": 5384443,
+            "ms": 31870,
+            "bins": "333",
+            "flips": 0,
+            "occurrences": 3
+          }
+        },
+        {
+          "family": "wave",
+          "votes": 1,
+          "example": {
+            "id": 4846044,
+            "ms": 9744,
+            "bins": "222",
+            "flips": 2,
+            "occurrences": 8
+          }
+        }
+      ]
+    },
+    "examples": [
+      5384443,
+      3608801,
+      4846044,
+      1205029,
+      1495498,
+      4870842,
+      4960484,
+      1178184,
+      1937552,
+      1822108,
+      4739532,
+      2349543,
+      5370073,
+      1347710,
+      1413113,
+      2168649,
+      1115622,
+      1609590,
+      3899780,
+      2316005,
+      1317992,
+      2316964,
+      1870441,
+      1769309
+    ],
+    "support": "plusieurs sets",
+    "metrics": {
+      "quarter": 0.246,
+      "half": 0.032,
+      "peak": 10.5,
+      "sliders": 0.471,
+      "repeat": 0.038,
+      "svdev": 0.242,
+      "linear": 0.0,
+      "reverse": 0.443,
+      "wide": 0.134,
+      "combo": 0.231,
+      "length": 103.459,
+      "gap4": 97.403,
+      "gap2": 195.438,
+      "turn4": 100.601,
+      "speed": 1.066
+    },
+    "defaults": {
+      "jumpShape": "backforth,triangle,zigzag",
+      "shapeEvery": 4,
+      "jumpSpacing": 195,
+      "streamShape": "curved,cut,wave",
+      "streamSpacing": 90,
+      "streamTurn": 38,
+      "sv": 1.07,
+      "sliderShape": "curve",
+      "sliderTurn": 40
+    }
+  },
+  {
+    "name": "Orbit",
+    "mode": null,
+    "source": "mapper:Monstrata",
+    "gestures": {
+      "2": [
+        {
+          "family": "square",
+          "votes": 4,
+          "example": {
+            "id": 1468467,
+            "ms": 33495,
+            "bins": "222",
+            "flips": 0,
+            "occurrences": 2
+          }
+        },
+        {
+          "family": "backforth",
+          "votes": 3,
+          "example": {
+            "id": 1922693,
+            "ms": 44043,
+            "bins": "444",
+            "flips": 0,
+            "occurrences": 2
+          }
+        },
+        {
+          "family": "triangle",
+          "votes": 2,
+          "example": {
+            "id": 1255789,
+            "ms": 27935,
+            "bins": "343",
+            "flips": 0,
+            "occurrences": 4
+          }
+        }
+      ],
+      "4": [
+        {
+          "family": "curved",
+          "votes": 13,
+          "example": {
+            "id": 1468467,
+            "ms": 19185,
+            "bins": "111",
+            "flips": 0,
+            "occurrences": 10
+          }
+        },
+        {
+          "family": "linear",
+          "votes": 4,
+          "example": {
+            "id": 1255789,
+            "ms": 5810,
+            "bins": "000",
+            "flips": 0,
+            "occurrences": 14
+          }
+        },
+        {
+          "family": "cut",
+          "votes": 3,
+          "example": {
+            "id": 1387259,
+            "ms": 256947,
+            "bins": "444",
+            "flips": 0,
+            "occurrences": 3
+          }
+        }
+      ]
+    },
+    "examples": [
+      1459621,
+      1933528,
+      2851929,
+      1046487,
+      1627723,
+      1709151,
+      1110281,
+      1570183,
+      2128243,
+      815857,
+      4699298,
+      1896862,
+      1922693,
+      1468467,
+      5209942,
+      1801973,
+      1716386,
+      1211828,
+      1636388,
+      1594713,
+      1559974,
+      1255789,
+      1387259,
+      2289074
+    ],
+    "support": "plusieurs sets",
+    "metrics": {
+      "quarter": 0.132,
+      "half": 0.027,
+      "peak": 9.0,
+      "sliders": 0.599,
+      "repeat": 0.021,
+      "svdev": 0.165,
+      "linear": 0.0,
+      "reverse": 0.25,
+      "wide": 0.083,
+      "combo": 0.232,
+      "length": 93.916,
+      "gap4": 67.747,
+      "gap2": 191.243,
+      "turn4": 55.547,
+      "speed": 0.855
+    },
+    "defaults": {
+      "jumpShape": "square,backforth,triangle",
+      "shapeEvery": 4,
+      "jumpSpacing": 191,
+      "streamShape": "curved,linear,cut",
+      "streamSpacing": 68,
+      "streamTurn": 38,
+      "sv": 0.85,
+      "sliderShape": "curve",
+      "sliderTurn": 40
+    }
+  },
+  {
+    "name": "Alloy",
+    "mode": "steeltech",
+    "source": "mapper:DeviousPanda",
+    "gestures": {
+      "2": [
+        {
+          "family": "backforth",
+          "votes": 4,
+          "example": {
+            "id": 1947059,
+            "ms": 1029,
+            "bins": "434",
+            "flips": 1,
+            "occurrences": 1
+          }
+        },
+        {
+          "family": "triangle",
+          "votes": 1,
+          "example": {
+            "id": 3783131,
+            "ms": 70515,
+            "bins": "333",
+            "flips": 0,
+            "occurrences": 1
+          }
+        },
+        {
+          "family": "wide",
+          "votes": 1,
+          "example": {
+            "id": 3558555,
+            "ms": 9787,
+            "bins": "101",
+            "flips": 0,
+            "occurrences": 1
+          }
+        }
+      ],
+      "4": [
+        {
+          "family": "curved",
+          "votes": 18,
+          "example": {
+            "id": 1947059,
+            "ms": 19831,
+            "bins": "111",
+            "flips": 0,
+            "occurrences": 108
+          }
+        },
+        {
+          "family": "cut",
+          "votes": 6,
+          "example": {
+            "id": 3783131,
+            "ms": 14452,
+            "bins": "030",
+            "flips": 0,
+            "occurrences": 2
+          }
+        }
+      ]
+    },
+    "examples": [
+      1897497,
+      3613816,
+      2689460,
+      4489728,
+      4336217,
+      4084958,
+      3970838,
+      1947059,
+      3832921,
+      4091819,
+      4045995,
+      3069381,
+      4153459,
+      2708997,
+      2852981,
+      4284781,
+      3783131,
+      3400087,
+      3022592,
+      2613061,
+      1856048,
+      3530608,
+      3558555,
+      2063642
+    ],
+    "support": "plusieurs sets",
+    "metrics": {
+      "quarter": 0.273,
+      "half": 0.031,
+      "peak": 10.5,
+      "sliders": 0.397,
+      "repeat": 0.04,
+      "svdev": 0.375,
+      "linear": 0.069,
+      "reverse": 0.224,
+      "wide": 0.098,
+      "combo": 0.355,
+      "length": 99.529,
+      "gap4": 56.543,
+      "gap2": 154.919,
+      "turn4": 56.151,
+      "speed": 1.186
+    },
+    "defaults": {
+      "jumpShape": "backforth,triangle,wide",
+      "shapeEvery": 4,
+      "jumpSpacing": 155,
+      "streamShape": "curved,cut",
+      "streamSpacing": 57,
+      "streamTurn": 38,
+      "sv": 1.19,
+      "sliderShape": "curve",
+      "sliderTurn": 65
+    }
+  },
+  {
+    "name": "Arc",
+    "mode": null,
+    "source": "id:2249059",
+    "gestures": {
+      "2": [
+        {
+          "family": "triangle",
+          "votes": 1,
+          "example": {
+            "id": 2249059,
+            "ms": 62613,
+            "bins": "334",
+            "flips": 2,
+            "occurrences": 3
+          }
+        }
+      ],
+      "4": [
+        {
+          "family": "curved",
+          "votes": 1,
+          "example": {
+            "id": 2249059,
+            "ms": 27513,
+            "bins": "111",
+            "flips": 0,
+            "occurrences": 295
+          }
+        }
+      ]
+    },
+    "examples": [
+      2249059
+    ],
+    "support": "diff unique",
+    "metrics": {
+      "quarter": 0.524,
+      "half": 0.119,
+      "peak": 73.0,
+      "sliders": 0.226,
+      "repeat": 0.062,
+      "svdev": 0.219,
+      "linear": 0.008,
+      "reverse": 0.319,
+      "wide": 0.033,
+      "combo": 0.135,
+      "length": 105.736,
+      "gap4": 39.614,
+      "gap2": 183.015,
+      "turn4": 28.032,
+      "speed": 1.119
+    },
+    "defaults": {
+      "jumpShape": "triangle",
+      "shapeEvery": 4,
+      "jumpSpacing": 183,
+      "streamShape": "curved",
+      "streamSpacing": 40,
+      "streamTurn": 28,
+      "sv": 1.12,
+      "sliderShape": "curve",
+      "sliderTurn": 40
+    }
+  }
+]

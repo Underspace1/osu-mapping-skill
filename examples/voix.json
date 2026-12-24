@@ -1,0 +1,53 @@
+{
+  "calm": [
+    0,
+    4
+  ],
+  "peaks": [
+    2,
+    3
+  ],
+  "diffs": [
+    {
+      "name": "Impulse",
+      "stars": 2.2,
+      "source": "mapper:Sotarks",
+      "edits": {
+        "2": {
+          "rhythm": "x.x.|x.x.|x.x.|x.x."
+        }
+      },
+      "ar": 9.4
+    },
+    {
+      "name": "Orbit",
+      "stars": 2.7,
+      "source": "mapper:Monstrata",
+      "ar": 9.4,
+      "adapt": true
+    },
+    {
+      "name": "Alloy",
+      "stars": 3.0,
+      "source": "mapper:DeviousPanda",
+      "mode": "steeltech",
+      "edits": {
+        "3": {
+          "rhythm": "o--.|x...|o--.|x..."
+        }
+      },
+      "ar": 9.4
+    },
+    {
+      "name": "Arc",
+      "stars": 2.8,
+      "source": "id:2249059",
+      "ar": 9.4
+    }
+  ],
+  "manualSpacing": true,
+  "scale": [
+    0.94,
+    1.08
+  ]
+}
